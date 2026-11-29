@@ -6106,53 +6106,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio": {
-  "first_seen": "2026-11-11",
-  "first_seen_ts": "2026-11-11T14:50:26.384792-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "d2e788b3b31c",
-  "fisio_linhas": [],
-  "salario_max_texto": 2662.0,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Fiscal de Posturas (8 vagas)",
-    "Carpinteiro (2 vagas)",
-    "Encanador (2 vagas)",
-    "Jardineiro (3 vagas)",
-    "Marceneiro (2 vagas)",
-    "Pedreiro (6 vagas)",
-    "Servente (10 vagas)"
-   ],
-   "arquivos_edital": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLICADO Nº 03/2026",
-    "EDITAL DE PROCESSO SELETIVO SIMPLICADO Nº 04/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Processo Seletivo / Temporário",
-   "beneficios": "Auxílio-transporte proporcional aos dias trabalhados",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Não haverá cobrança de taxa de inscrição.",
-   "taxa_inscricao": "Gratuita (sem taxa de inscrição)",
-   "taxa_min": 0.0,
-   "taxa_max": 0.0,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {
-    "niveis fundamental e medio": 2662.0,
-    "fiscal de posturas": 2662.0,
-    "encanador": 1792.0,
-    "pedreiro": 1792.0,
-    "servente": 1792.0
-   },
-   "faixa_salarial": "R$ 1.792,00 a R$ 2.662,00",
-   "salario_min_texto": 1792.0,
-   "salario_max_texto": 2662.0
-  }
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-itu-sp-abre-concurso-publico-com-vagas-para-cuidador-e-educador-social": {
   "first_seen": "2026-11-11",
   "first_seen_ts": "2026-11-11T14:50:26.384792-03:00",
