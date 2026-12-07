@@ -4080,40 +4080,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-sandovalina-sp-abre-concurso-publico-para-tecnicos-de-enfermagem": {
-  "first_seen": "2026-11-09",
-  "first_seen_ts": "2026-11-09T17:38:08.507551-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "7bf39a865e42",
-  "fisio_linhas": [],
-  "salario_max_texto": 1365.13,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Técnico de Enfermagem (4 vagas)"
-   ],
-   "arquivos_edital": [
-    "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 002/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "20/12/2026",
-   "regime": "Estatutário",
-   "beneficios": "Cartão-alimentação de R$ 1.050,00. A seleção ocorrerá por meio de prova objetiva · Cartão-alimentação de R$ 1.050,00 por mês",
-   "beneficios_total": 1050.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-branca-sp-abre-concurso-publico-com-salarios-de-ate-6892": {
   "first_seen": "2026-11-09",
   "first_seen_ts": "2026-11-09T17:38:08.507551-03:00",
@@ -5647,76 +5613,6 @@
      "carga_horaria": "40h semanais",
      "regime": "Estatutário",
      "requisitos": "Ensino superior completo"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
- },
- "https://www.pciconcursos.com.br/noticias/camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao": {
-  "first_seen": "2026-11-12",
-  "first_seen_ts": "2026-11-12T15:06:37.558527-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "248d3ac9718b",
-  "fisio_linhas": [],
-  "salario_max_texto": 5295.09,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Oficial de Manutenção (1 vaga)",
-    "Técnico em Tecnologia da Informação (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL DO CONCURSO PÚBLICO CMC Nº 02"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "17/01/2027",
-   "regime": "Estatutário",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Pedidos de isenção poderão ser apresentados em 16 e 17 de novembro de 2026 por candidatos de famílias de baixa renda inscritos no CadÚnico, doadores de medula óssea e doadores de sangue, conforme os requisitos do edital.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Prática",
-   "cargos_salarios": {
-    "oficial de manutencao": 5295.09,
-    "oficial de manutencao e d": 1749.2,
-    "oficial de manutencao e tecnico em tecnologia da informacao oportun": 5295.09
-   },
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  },
-  "ia": {
-   "cidade": "Carapicuíba",
-   "banca": "Instituto ISET",
-   "data_prova": "17/01/2027",
-   "regime_geral": "Estatutário",
-   "beneficios": null,
-   "isencao": "Taxa de inscrição de R$ 20,34 para ensino médio e R$ 26,23 para superior. Isenção para famílias de baixa renda inscritas no CadÚnico, doadores de medula óssea e doadores de sangue.",
-   "jornada_geral": "40 horas semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Oficial de Manutenção",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": 1749.2,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino Médio"
-    },
-    {
-     "nome": "Técnico em Tecnologia da Informação",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": 5295.09,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino Superior"
     }
    ]
   },
@@ -7758,755 +7654,6 @@
    "salario_min_texto": null,
    "salario_max_texto": null
   }
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-altair-sp-abre-tres-editais-com-41-vagas-e-cadastro-reserva": {
-  "first_seen": "2026-11-24",
-  "first_seen_ts": "2026-11-24T17:35:46.814976-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "ef10639bc8b5",
-  "fisio_linhas": [
-   "Fisioterapeuta (1 vaga)"
-  ],
-  "salario_max_texto": 11000.0,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Merendeira (cadastro reserva)",
-    "Motorista (3 vagas)",
-    "Operador de Máquinas (cadastro reserva)",
-    "Pedreiro (1 vaga)",
-    "Serviços Gerais (3 vagas)",
-    "Professor Educação Básica I (3 vagas)",
-    "Professor Educação Básica II Artes (1 vaga)",
-    "Professor Educação Básica II Inglês (1 vaga)",
-    "Professor Educação Básica II Educação Física (1 vaga)",
-    "Professor Educação Básica II Informática (cadastro reserva)",
-    "Agente de Defesa Civil (cadastro reserva)",
-    "Auxiliar Administrativo (2 vagas)",
-    "Auxiliar de Consultório Dentário (1 vaga)",
-    "Auxiliar de Enfermagem (cadastro reserva)",
-    "Auxiliar de Farmácia (cadastro reserva)",
-    "Eletricista (cadastro reserva)",
-    "Inspetor de Alunos (cadastro reserva)",
-    "Monitor (3 vagas)",
-    "Monitor de Esportes (1 vaga)",
-    "Orientador Social (1 vaga)",
-    "Segurança Municipal (cadastro reserva)",
-    "Técnico em Radiologia (cadastro reserva)",
-    "Técnico em Enfermagem (1 vaga)",
-    "Administrador Financeiro (cadastro reserva)",
-    "Agente Patrimonial (cadastro reserva)",
-    "Almoxarife (cadastro reserva)",
-    "Analista de Sistemas (cadastro reserva)",
-    "Assistente Administrativo (1 vaga)",
-    "Assistente Jurídico (cadastro reserva)",
-    "Assistente Social (1 vaga)",
-    "Contador (1 vaga)",
-    "Controlador Interno (1 vaga)",
-    "Coordenador do CRAS (cadastro reserva)",
-    "Dentista (cadastro reserva)",
-    "Diretor de Atenção Social (cadastro reserva)",
-    "Diretor de Educação Básica (cadastro reserva)",
-    "Diretor de Saúde Pública (cadastro reserva)",
-    "Diretor Executivo (cadastro reserva)",
-    "Diretor Jurídico (cadastro reserva)",
-    "Educador Físico (1 vaga)",
-    "Enfermeiro (1 vaga)",
-    "Engenheiro Agrônomo (cadastro reserva)",
-    "Engenheiro Civil (cadastro reserva)",
-    "Farmacêutico (cadastro reserva)",
-    "Fiscal da Vigilância Sanitária (cadastro reserva)",
-    "Fiscal de Postura (cadastro reserva)",
-    "Fiscal Municipal (cadastro reserva)",
-    "Fiscal Tributário Municipal (cadastro reserva)",
-    "Fisioterapeuta (1 vaga)",
-    "Fonoaudiólogo (1 vaga)",
-    "Gestor de Recursos Humanos (cadastro reserva)",
-    "Gestor de Unidade Básica de Saúde (cadastro reserva)",
-    "Médico Clínico Geral (5 vagas)",
-    "Médico Generalista da Estratégia Saúde da Família (1 vaga)",
-    "Médico Veterinário (cadastro reserva)",
-    "Nutricionista (1 vaga)",
-    "Ouvidor Municipal (cadastro reserva)",
-    "Procurador Municipal (cadastro reserva)",
-    "Promotor Cultural (cadastro reserva)",
-    "Psicólogo (3 vagas)",
-    "Psicopedagogo (cadastro reserva)",
-    "Terapeuta Ocupacional (1 vaga)",
-    "Médico Cardiologista (cadastro reserva)",
-    "Médico Ginecologista e Obstetrícia (cadastro reserva)",
-    "Médico Pediatra (cadastro reserva)",
-    "Médico Psiquiatra (cadastro reserva)"
-   ],
-   "arquivos_edital": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026",
-    "EDITAL DE CONCURSO PÚBLICO Nº 02/2026",
-    "EDITAL DE CONCURSO PÚBLICO Nº 03/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "27/12/2026",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "5 a 40 horas semanais",
-   "isencao": "Candidatos inscritos no CadÚnico com renda familiar mensal por pessoa de até meio salário mínimo podem pedir isenção de 21 a 25 de novembro de 2026, pela área do candidato, mediante envio da documentação exigida.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
-   "cargos_salarios": {
-    "motorista": 2300.0,
-    "operador de maquinas": 2300.0,
-    "pedreiro": 2300.0,
-    "servicos gerais": 2300.0,
-    "auxiliar administrativo": 2300.0,
-    "auxiliar de consultorio dentario": 2300.0,
-    "auxiliar de enfermagem": 2300.0,
-    "auxiliar de farmacia": 2300.0,
-    "eletricista": 2300.0,
-    "analista de sistemas": 11000.0,
-    "contador": 11000.0,
-    "controlador interno": 11000.0,
-    "coordenador do cras": 11000.0,
-    "dentista": 11000.0,
-    "diretor de atencao social": 11000.0,
-    "diretor de educacao basica": 11000.0,
-    "diretor de saude publica": 11000.0,
-    "diretor executivo": 11000.0,
-    "diretor juridico": 11000.0,
-    "engenheiro agronomo": 11000.0,
-    "engenheiro civil": 11000.0,
-    "farmaceutico": 11000.0,
-    "fiscal da vigilancia sanitaria": 11000.0,
-    "fiscal de postura": 11000.0,
-    "fiscal municipal": 11000.0,
-    "fiscal tributario municipal": 11000.0,
-    "fisioterapeuta": 11000.0,
-    "medico clinico geral": 11000.0,
-    "medico generalista da estrategia saude da familia": 11000.0,
-    "medico veterinario": 11000.0,
-    "nutricionista": 11000.0,
-    "procurador municipal": 11000.0,
-    "promotor cultural": 11000.0,
-    "psicologo": 11000.0,
-    "medico cardiologista": 11000.0,
-    "medico ginecologista e obstetricia": 11000.0,
-    "medico pediatra": 11000.0,
-    "medico psiquiatra": 11000.0
-   },
-   "faixa_salarial": "R$ 2.300,00 a R$ 11.000,00",
-   "salario_min_texto": 2300.0,
-   "salario_max_texto": 11000.0
-  },
-  "ia": {
-   "cidade": "Altair",
-   "banca": "Instituto IBEPP",
-   "data_prova": "27/12/2026",
-   "regime_geral": "CLT (Celetista)",
-   "beneficios": null,
-   "isencao": "Taxas de R$ 40,00 para fundamental, R$ 60,00 para médio/técnico e R$ 80,00 para superior. Isenção para inscritos no CadÚnico com renda familiar mensal per capita de até meio salário mínimo.",
-   "jornada_geral": "5 a 40 horas semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Merendeira",
-     "escolaridade": "fundamental",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Motorista",
-     "escolaridade": "fundamental",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino fundamental e CNH"
-    },
-    {
-     "nome": "Operador de Máquinas",
-     "escolaridade": "fundamental",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino fundamental e habilitação específica"
-    },
-    {
-     "nome": "Pedreiro",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Serviços Gerais",
-     "escolaridade": "fundamental",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Professor Educação Básica I",
-     "escolaridade": "superior",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Pedagogia ou Licenciatura"
-    },
-    {
-     "nome": "Professor Educação Básica II Artes",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Licenciatura em Artes"
-    },
-    {
-     "nome": "Professor Educação Básica II Inglês",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Licenciatura em Letras/Inglês"
-    },
-    {
-     "nome": "Professor Educação Básica II Educação Física",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Licenciatura em Educação Física com registro no conselho"
-    },
-    {
-     "nome": "Professor Educação Básica II Informática",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior na área"
-    },
-    {
-     "nome": "Agente de Defesa Civil",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Auxiliar Administrativo",
-     "escolaridade": "medio",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Auxiliar de Consultório Dentário",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino técnico em Saúde Bucal e registro no conselho"
-    },
-    {
-     "nome": "Auxiliar de Enfermagem",
-     "escolaridade": "tecnico",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino técnico em Enfermagem e registro no conselho"
-    },
-    {
-     "nome": "Auxiliar de Farmácia",
-     "escolaridade": "tecnico",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino técnico em Farmácia"
-    },
-    {
-     "nome": "Eletricista",
-     "escolaridade": "tecnico",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino técnico ou curso na área de eletricidade"
-    },
-    {
-     "nome": "Inspetor de Alunos",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Monitor",
-     "escolaridade": "medio",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Monitor de Esportes",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Orientador Social",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Segurança Municipal",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Técnico em Radiologia",
-     "escolaridade": "tecnico",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino técnico em Radiologia e registro no conselho"
-    },
-    {
-     "nome": "Técnico em Enfermagem",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino técnico em Enfermagem e registro no conselho"
-    },
-    {
-     "nome": "Administrador Financeiro",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Administração ou áreas afins"
-    },
-    {
-     "nome": "Agente Patrimonial",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Almoxarife",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Analista de Sistemas",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Análise de Sistemas ou Ciência da Computação"
-    },
-    {
-     "nome": "Assistente Administrativo",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Assistente Jurídico",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Direito"
-    },
-    {
-     "nome": "Assistente Social",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Serviço Social e registro no CRESS"
-    },
-    {
-     "nome": "Contador",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Ciências Contábeis e registro no CRC"
-    },
-    {
-     "nome": "Controlador Interno",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior na área"
-    },
-    {
-     "nome": "Coordenador do CRAS",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior na área de humanas ou serviço social"
-    },
-    {
-     "nome": "Dentista",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Odontologia e registro no CRO"
-    },
-    {
-     "nome": "Diretor de Atenção Social",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Diretor de Educação Básica",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Pedagogia ou Licenciatura com pós em gestão"
-    },
-    {
-     "nome": "Diretor de Saúde Pública",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Saúde"
-    },
-    {
-     "nome": "Diretor Executivo",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Diretor Jurídico",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Direito e registro na OAB"
-    },
-    {
-     "nome": "Educador Físico",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Educação Física e registro no CREF"
-    },
-    {
-     "nome": "Enfermeiro",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Enfermagem e registro no COREN"
-    },
-    {
-     "nome": "Engenheiro Agrônomo",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Agronomia e registro no CREA"
-    },
-    {
-     "nome": "Engenheiro Civil",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Engenharia Civil e registro no CREA"
-    },
-    {
-     "nome": "Farmacêutico",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Farmácia e registro no CRF"
-    },
-    {
-     "nome": "Fiscal da Vigilância Sanitária",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior na área da saúde ou correlatas"
-    },
-    {
-     "nome": "Fiscal de Postura",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Fiscal Municipal",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Fiscal Tributário Municipal",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Fisioterapeuta",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Fisioterapia e registro no CREFITO"
-    },
-    {
-     "nome": "Fonoaudiólogo",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Fonoaudiologia e registro no CRFA"
-    },
-    {
-     "nome": "Gestor de Recursos Humanos",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Gestão de RH ou Administração"
-    },
-    {
-     "nome": "Gestor de Unidade Básica de Saúde",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Médico Clínico Geral",
-     "escolaridade": "superior",
-     "vagas": "5 vagas",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Medicina e registro no CRM"
-    },
-    {
-     "nome": "Médico Generalista da Estratégia Saúde da Família",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Medicina e registro no CRM"
-    },
-    {
-     "nome": "Médico Veterinário",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Medicina Veterinária e registro no CRMV"
-    },
-    {
-     "nome": "Nutricionista",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Nutrição e registro no CRN"
-    },
-    {
-     "nome": "Ouvidor Municipal",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Procurador Municipal",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Direito e registro na OAB"
-    },
-    {
-     "nome": "Promotor Cultural",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Psicólogo",
-     "escolaridade": "superior",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Psicologia e registro no CRP"
-    },
-    {
-     "nome": "Psicopedagogo",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior com pós-graduação em Psicopedagogia"
-    },
-    {
-     "nome": "Terapeuta Ocupacional",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Terapia Ocupacional e registro no CREFITO"
-    },
-    {
-     "nome": "Médico Cardiologista",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Medicina, especialização em Cardiologia e registro no CRM"
-    },
-    {
-     "nome": "Médico Ginecologista e Obstetrícia",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Medicina, especialização em Ginecologia e Obstetrícia e registro no CRM"
-    },
-    {
-     "nome": "Médico Pediatra",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Medicina, especialização em Pediatria e registro no CRM"
-    },
-    {
-     "nome": "Médico Psiquiatra",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Ensino superior em Medicina, especialização em Psiquiatria e registro no CRM"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-catigua-sp-abre-vagas-para-professores-em-diversas-especialidades": {
   "first_seen": "2026-11-24",
@@ -16609,428 +15756,6 @@
    "salario_max_texto": 2067.33
   }
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-72-vagas-e-salarios-de-ate-13-mil": {
-  "first_seen": "2026-11-30",
-  "first_seen_ts": "2026-11-30T20:16:22.258695-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "8a96fac1c8db",
-  "fisio_linhas": [],
-  "salario_max_texto": 13289.01,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Agente de Infraestrutura (Coveiro) (5 vagas)",
-    "Agente de Infraestrutura (Ajudante Geral) (6 vagas)",
-    "Agente de Gestão (Assistente Administrativo) (10 vagas)",
-    "Agente de Gestão (Técnico em Segurança do Trabalho) (1 vaga)",
-    "Agente de Infraestrutura (Desenhista Projetista) (1 vaga)",
-    "Agente de Infraestrutura (Fiscal de Obras) (3 vagas)",
-    "Agente de Infraestrutura (Técnico em Agrimensura) (1 vaga)",
-    "Agente de Infraestrutura (Técnico em Meio Ambiente) (1 vaga)",
-    "Agente de Políticas Sociais (Fiscal de Saúde Pública) (3 vagas)",
-    "Agente de Políticas Sociais (Técnico em Enfermagem) (3 vagas)",
-    "Agente de Políticas Sociais (Técnico em Radiologia) (2 vagas)",
-    "Agente de Políticas Sociais (Monitor Social) (3 vagas)",
-    "Analista de Planejamento e Gestão Pública (2 vagas)",
-    "Arquiteto (1 vaga)",
-    "Engenheiro Agrônomo (1 vaga)",
-    "Engenheiro Civil (1 vaga)",
-    "Engenheiro Segurança do Trabalho (1 vaga)",
-    "Assistente Social (2 vagas)",
-    "Professor de Educação Básica Filosofia (3 vagas)",
-    "Professor de Educação Básica Música (5 vagas)",
-    "Professor de Educação Básica Arte (2 vagas)",
-    "Dentista",
-    "Dentista (Endodontia)",
-    "Dentista (Traumatologia/Cirurgia Bucomaxilo Facial)",
-    "Dentista (Periodontia)",
-    "Dentista (Estomatologia)",
-    "Fonoaudiólogo (2 vagas)",
-    "Médico Ortopedista (1 vaga)",
-    "Médico Pneumologista (1 vaga)",
-    "Médico Pediatra (1 vaga)",
-    "Analista de Licitações (3 vagas)",
-    "Cientista Social (1 vaga)",
-    "Advogado do Centro de Referência Especializado de Assistência Social (CREAS) (1 vaga)",
-    "Contador (2 vagas)",
-    "Educador Social (3 vagas)",
-    "Tesoureiro"
-   ],
-   "arquivos_edital": [
-    "1ª RETIFICAÇÃO - CONCURSO PÚBLICO Nº 004/2026",
-    "EDITAL DE CONCURSO PÚBLICO Nº 004/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "07/03/2027",
-   "regime": "Consultar edital",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "20 a 40 horas semanais",
-   "isencao": "Candidatos de nível fundamental e médio inscritos no CadÚnico que sejam membros de família de baixa renda, além de doadores de medula óssea, poderão solicitar isenção de 30 de novembro a 1º de dezembro de 2026.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
-   "cargos_salarios": {
-    "agente de infraestrutura": 13289.01,
-    "agente de politicas sociais": 13289.01,
-    "analista de planejamento e gestao publica": 13289.01,
-    "arquiteto": 13289.01,
-    "engenheiro agronomo": 13289.01,
-    "engenheiro civil": 13289.01,
-    "engenheiro seguranca do trabalho": 13289.01,
-    "dentista": 13289.01,
-    "medico ortopedista": 13289.01,
-    "medico pneumologista": 13289.01,
-    "medico pediatra": 13289.01,
-    "analista de licitacoes": 13289.01,
-    "advogado do centro de referencia especializado de assistencia social": 13289.01,
-    "contador": 13289.01
-   },
-   "faixa_salarial": "R$ 2.693,36 a R$ 13.289,01",
-   "salario_min_texto": 2693.36,
-   "salario_max_texto": 13289.01
-  },
-  "ia": {
-   "cidade": "Itupeva",
-   "banca": "IDCAP",
-   "data_prova": "07/03/2027",
-   "regime_geral": "Estatutário",
-   "beneficios": "Benefícios previstos na legislação municipal",
-   "isencao": "Taxa de R$ 70,00 (fundamental e médio), R$ 90,00 (superior) e R$ 100,00 (superior médico). Isenção para candidatos de nível fundamental e médio inscritos no CadÚnico de baixa renda e doadores de medula óssea.",
-   "jornada_geral": "20 a 40 horas semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Agente de Infraestrutura (Coveiro)",
-     "escolaridade": "fundamental",
-     "vagas": "5 vagas",
-     "salario": 2693.36,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino fundamental incompleto"
-    },
-    {
-     "nome": "Agente de Infraestrutura (Ajudante Geral)",
-     "escolaridade": "fundamental",
-     "vagas": "6 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino fundamental incompleto"
-    },
-    {
-     "nome": "Agente de Gestão (Assistente Administrativo)",
-     "escolaridade": "medio",
-     "vagas": "10 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Agente de Gestão (Técnico em Segurança do Trabalho)",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio e curso técnico em Segurança do Trabalho"
-    },
-    {
-     "nome": "Agente de Infraestrutura (Desenhista Projetista)",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Agente de Infraestrutura (Fiscal de Obras)",
-     "escolaridade": "medio",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Agente de Infraestrutura (Técnico em Agrimensura)",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio e curso técnico em Agrimensura"
-    },
-    {
-     "nome": "Agente de Infraestrutura (Técnico em Meio Ambiente)",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio e curso técnico em Meio Ambiente"
-    },
-    {
-     "nome": "Agente de Políticas Sociais (Fiscal de Saúde Pública)",
-     "escolaridade": "medio",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Agente de Políticas Sociais (Técnico em Enfermagem)",
-     "escolaridade": "tecnico",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio e curso técnico em Enfermagem"
-    },
-    {
-     "nome": "Agente de Políticas Sociais (Técnico em Radiologia)",
-     "escolaridade": "tecnico",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio e curso técnico em Radiologia"
-    },
-    {
-     "nome": "Agente de Políticas Sociais (Monitor Social)",
-     "escolaridade": "medio",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Analista de Planejamento e Gestão Pública",
-     "escolaridade": "superior",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Arquiteto",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Arquitetura e registro no conselho"
-    },
-    {
-     "nome": "Engenheiro Agrônomo",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Engenharia Agronômica e registro no conselho"
-    },
-    {
-     "nome": "Engenheiro Civil",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Engenharia Civil e registro no conselho"
-    },
-    {
-     "nome": "Engenheiro Segurança do Trabalho",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior com especialização em Engenharia de Segurança do Trabalho e registro no conselho"
-    },
-    {
-     "nome": "Assistente Social",
-     "escolaridade": "superior",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Serviço Social e registro no conselho"
-    },
-    {
-     "nome": "Professor de Educação Básica Filosofia",
-     "escolaridade": "superior",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Licenciatura em Filosofia"
-    },
-    {
-     "nome": "Professor de Educação Básica Música",
-     "escolaridade": "superior",
-     "vagas": "5 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Licenciatura em Música"
-    },
-    {
-     "nome": "Professor de Educação Básica Arte",
-     "escolaridade": "superior",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Licenciatura em Arte"
-    },
-    {
-     "nome": "Dentista",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Odontologia e registro no CRO"
-    },
-    {
-     "nome": "Dentista (Endodontia)",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "20 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Odontologia com especialização em Endodontia e registro no CRO"
-    },
-    {
-     "nome": "Dentista (Traumatologia/Cirurgia Bucomaxilo Facial)",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "20 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Odontologia com especialização na área e registro no CRO"
-    },
-    {
-     "nome": "Dentista (Periodontia)",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "20 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Odontologia com especialização em Periodontia e registro no CRO"
-    },
-    {
-     "nome": "Dentista (Estomatologia)",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "20 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Odontologia com especialização na área e registro no CRO"
-    },
-    {
-     "nome": "Fonoaudiólogo",
-     "escolaridade": "superior",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Fonoaudiologia e registro no conselho"
-    },
-    {
-     "nome": "Médico Ortopedista",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Medicina com residência ou título em Ortopedia e registro no CRM"
-    },
-    {
-     "nome": "Médico Pneumologista",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Medicina com residência ou título em Pneumologia e registro no CRM"
-    },
-    {
-     "nome": "Médico Pediatra",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Medicina com residência ou título em Pediatria e registro no CRM"
-    },
-    {
-     "nome": "Analista de Licitações",
-     "escolaridade": "superior",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Cientista Social",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Ciências Sociais"
-    },
-    {
-     "nome": "Advogado do Centro de Referência Especializado de Assistência Social (CREAS)",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Direito e registro na OAB"
-    },
-    {
-     "nome": "Contador",
-     "escolaridade": "superior",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Ciências Contábeis e registro no CRC"
-    },
-    {
-     "nome": "Educador Social",
-     "escolaridade": "superior",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Tesoureiro",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaboticabal-sp-abre-concurso-com-14-vagas-e-salarios-de-ate-8513": {
   "first_seen": "2026-11-30",
   "first_seen_ts": "2026-11-30T20:16:22.258695-03:00",
@@ -21416,6 +20141,792 @@
      "salario": null,
      "carga_horaria": null,
      "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-pederneiras-sp-abre-processo-seletivo-para-professores-temporarios": {
+  "first_seen": "2026-12-07",
+  "first_seen_ts": "2026-12-07T20:43:34.775111-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "740425360eac",
+  "fisio_linhas": [],
+  "salario_max_texto": 3847.98,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Infantil Temporário",
+    "Professor de Ensino Fundamental Temporário",
+    "P.E.B.E. Educação Ambiental Temporário",
+    "P.E.B.E. Educação Física Temporário",
+    "P.E.B.E. Educação Artística Temporário",
+    "P.E.B.E. Informática Temporário",
+    "P.E.B.E. Inglês Temporário",
+    "P.E.B.E. Dança Temporário",
+    "P.E.B.E. Música (Instrumento e Coral) Temporário",
+    "P.E.B.E. Necessidades Educacionais Especiais Temporário"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 003/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "24/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Auxílio transporte · Auxílio transporte de R$ 228,27, referentes a 30 dias e pagos proporcionalmente aos dias trabalhados · Cartão alimentação de R$ 1.200,00 e auxílio transporte · Cartão alimentação de R$ 1.200,00 e auxílio transporte de R$ 228,27, referentes a 30 dias e p",
+   "beneficios_total": 1428.27,
+   "jornada": "30 horas semanais",
+   "isencao": "A isenção poderá ser solicitada das 10h de 10 de dezembro de 2026 às 16h de 11 de dezembro de 2026 por doadores de sangue que atendam às condições do edital e por pessoas com deficiência ou mobilidade reduzida, mediante comprovação.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "professores temporarios opor": 3847.98
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-roxa-sp-abre-processo-seletivo-para-professores-em-diversas-areas": {
+  "first_seen": "2026-12-07",
+  "first_seen_ts": "2026-12-07T20:43:34.775111-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "8b2cdf61023c",
+  "fisio_linhas": [],
+  "salario_max_texto": null,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Ensino Infantil",
+    "Professor I de Jovens e Adultos",
+    "Professor I Titular do Ensino Fundamental",
+    "Professor Titular de Ensino Fundamental II Artes",
+    "Professor Titular de Ensino Fundamental II Artes Cênicas",
+    "Professor Titular de Ensino Fundamental II Ciências",
+    "Professor Titular de Ensino Fundamental II Educação Física",
+    "Professor Titular de Ensino Fundamental II Espanhol",
+    "Professor Titular de Ensino Fundamental II Geografia",
+    "Professor Titular de Ensino Fundamental II História",
+    "Professor Titular de Ensino Fundamental II Inglês",
+    "Professor Titular de Ensino Fundamental II Matemática",
+    "Professor Titular de Ensino Fundamental II Português",
+    "Professor de Educação Básica I Educação Especial",
+    "Professor de Educação Básica II Educação Especial"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2027"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "24/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Vale-alimentação · Vale-alimentação de R$ 70,00.",
+   "beneficios_total": 70.0,
+   "jornada": "30 horas semanais",
+   "isencao": "Não haverá isenção da taxa.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "Terra Roxa",
+   "banca": "CEPASF",
+   "data_prova": "24/01/2027",
+   "regime_geral": "Temporário",
+   "beneficios": "Vale-alimentação de R$ 70,00",
+   "isencao": "Taxa de inscrição de R$ 48,50. Não haverá isenção da taxa.",
+   "jornada_geral": "Variável / até 30 horas semanais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Professor de Ensino Infantil",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor I de Jovens e Adultos",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor I Titular do Ensino Fundamental",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Artes",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Artes Cênicas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Ciências",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Educação Física",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Espanhol",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Geografia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II História",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Inglês",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Matemática",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor Titular de Ensino Fundamental II Português",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor de Educação Básica I Educação Especial",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    },
+    {
+     "nome": "Professor de Educação Básica II Educação Especial",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "Variável",
+     "regime": "Temporário",
+     "requisitos": "Formação docente de nível médio ou superior, conforme os requisitos de cada função"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapetininga-sp-abre-vagas-para-motorista-de-transporte-coletivo": {
+  "first_seen": "2026-12-07",
+  "first_seen_ts": "2026-12-07T20:43:34.775111-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "cb91969dfd8e",
+  "fisio_linhas": [],
+  "salario_max_texto": 3990.0,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Motorista de Transporte Coletivo (10 vagas e 55 para cadastro reserva)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE ABERTURA PARA O PROCESSO SELETIVO SIMPLIFICADO Nº 5/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Auxílio-alimentação no valor de R$ 550,00. · Auxílio-alimentação de R$ 550,00.",
+   "beneficios_total": 550.0,
+   "jornada": "42 horas semanais",
+   "isencao": "Não haverá cobrança de taxa de inscrição.",
+   "taxa_inscricao": "Gratuita (sem taxa de inscrição)",
+   "taxa_min": 0.0,
+   "taxa_max": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação Psicológica",
+   "cargos_salarios": {
+    "motorista de transporte coletivo oportunidade exige ensino fundamental incompleto e cnh categoria d para": 3990.0
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-7-concursos-para-professor-substituto-no-instituto-de-geociencias-e-ciencias-exatas": {
+  "first_seen": "2026-12-07",
+  "first_seen_ts": "2026-12-07T20:43:34.775111-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "35814f3d30cd",
+  "fisio_linhas": [],
+  "salario_max_texto": 3511.9,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor Substituto na área de Geociências, subárea Geologia, nas disciplinas Geologia Geral e Geologia Ambiental (1 vaga)",
+    "Professor Substituto na área de Geografia, subárea Geografia Humana, na disciplina Geografia Política (1 vaga)",
+    "Professor Substituto na área de Geociências, subárea Geografia Física, nas disciplinas Planejamento Ambiental e Economia Política do Meio Ambiente (1 vaga)",
+    "Professor Substituto na área de Geociências, subárea Geografia Física, nas disciplinas Análise de Impactos Ambientais e Análise da Paisagem (1 vaga)",
+    "Professor Substituto na área de Geografia, subárea Geografia Humana, nas disciplinas Análise Populacional, Política Urbana: Metrópoles e Cidades (1 vaga)",
+    "Professor Substituto na área de Geociências, subárea Geografia Física, na disciplina Fundamentos de Climatologia (1 vaga)",
+    "Professor Substituto na área de Física, subárea Física Geral, nas disciplinas Eletrônica para Computação e Física Geral, junto ao Departamento de Física (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 2/02/2026",
+    "EDITAL Nº 250/2026",
+    "EDITAL Nº 251/2026",
+    "EDITAL Nº 252/2026",
+    "EDITAL Nº 253/2026",
+    "EDITAL Nº 254/2026",
+    "EDITAL Nº 255/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Vale-alimentação de R$ 2.000,02 e benefícios regulamentados internamente",
+   "beneficios_total": 2000.02,
+   "jornada": "12 horas semanais",
+   "isencao": "É prevista redução de 50% para quem cumprir os requisitos de estudante e de renda ou desemprego.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "o titulo de mestre": 2106.04
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concursos-publicos-para-cargos-de-professor-em-presidente-prudente": {
+  "first_seen": "2026-12-07",
+  "first_seen_ts": "2026-12-07T20:43:34.775111-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "635bf46e37ff",
+  "fisio_linhas": [],
+  "salario_max_texto": 25261.98,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor Substituto na área de Ciências da Saúde, subárea de Educação Física, na disciplina de Aprendizagem Motora, Atletismo e Processos de Produção do Conhecimento Científico em Educação Física II (1 vaga)",
+    "Professor Titular na disciplina de Economia Regional e Urbana (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 5/17/2026",
+    "EDITAL DE CONCURSO PÚBLICO Nº 46/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "CLT (Celetista)",
+   "beneficios": "Vale-alimentação de R$ 2.000,02. Para Professor Titular, o vencimento informado é de R$ 25.261,98.",
+   "beneficios_total": 2000.02,
+   "jornada": "12 horas semanais",
+   "isencao": "Os dois editais preveem redução de 50% da taxa para candidatos que atendam aos requisitos estabelecidos.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "pr": 25261.98
+   },
+   "faixa_salarial": "R$ 2.106,04 a R$ 3.511,90",
+   "salario_min_texto": 2106.04,
+   "salario_max_texto": 3511.9
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-para-72-vagas-mas-suspende-cronograma-por-decisao-do-tce-sp": {
+  "first_seen": "2026-12-07",
+  "first_seen_ts": "2026-12-07T20:43:34.775111-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "73e227e71750",
+  "fisio_linhas": [],
+  "salario_max_texto": 13289.01,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Agente de Infraestrutura (Coveiro) (5 vagas)",
+    "Agente de Infraestrutura (Ajudante Geral) (6 vagas)",
+    "Agente de Gestão (Assistente Administrativo) (10 vagas)",
+    "Agente de Gestão (Técnico em Segurança do Trabalho) (1 vaga)",
+    "Agente de Infraestrutura (Desenhista Projetista) (1 vaga)",
+    "Agente de Infraestrutura (Fiscal de Obras) (3 vagas)",
+    "Agente de Infraestrutura (Técnico em Agrimensura) (1 vaga)",
+    "Agente de Infraestrutura (Técnico em Meio Ambiente) (1 vaga)",
+    "Agente de Políticas Sociais (Fiscal de Saúde Pública) (3 vagas)",
+    "Agente de Políticas Sociais (Técnico em Enfermagem) (3 vagas)",
+    "Agente de Políticas Sociais (Técnico em Radiologia) (2 vagas)",
+    "Agente de Políticas Sociais (Monitor Social) (3 vagas)",
+    "Analista de Planejamento e Gestão Pública (2 vagas)",
+    "Arquiteto (1 vaga)",
+    "Engenheiro Agrônomo (1 vaga)",
+    "Engenheiro Civil (1 vaga)",
+    "Engenheiro Segurança do Trabalho (1 vaga)",
+    "Assistente Social (2 vagas)",
+    "Professor de Educação Básica Filosofia (3 vagas)",
+    "Professor de Educação Básica Música (5 vagas)",
+    "Professor de Educação Básica Arte (2 vagas)",
+    "Dentista",
+    "Dentista (Endodontia)",
+    "Dentista (Traumatologia/Cirurgia Bucomaxilo Facial)",
+    "Dentista (Periodontia)",
+    "Dentista (Estomatologia)",
+    "Fonoaudiólogo (2 vagas)",
+    "Médico Ortopedista (1 vaga)",
+    "Médico Pneumologista (1 vaga)",
+    "Médico Pediatra (1 vaga)",
+    "Analista de Licitações (3 vagas)",
+    "Cientista Social (1 vaga)",
+    "Advogado do Centro de Referência Especializado de Assistência Social (CREAS) (1 vaga)",
+    "Contador (2 vagas)",
+    "Educador Social (3 vagas)",
+    "Tesoureiro"
+   ],
+   "arquivos_edital": [
+    "1ª RETIFICAÇÃO - CONCURSO PÚBLICO Nº 004/2026",
+    "EDITAL DE CONCURSO PÚBLICO Nº 004/2026",
+    "SUSPENSÃO - CONCURSO PÚBLICO Nº 004/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "07/03/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "20 a 40 horas semanais",
+   "isencao": "Candidatos de nível fundamental e médio inscritos no CadÚnico que sejam membros de família de baixa renda, além de doadores de medula óssea, poderiam solicitar isenção de 30 de novembro a 1º de dezembro de 2026, mas esse período também foi suspenso.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "agente de infraestrutura": 13289.01,
+    "agente de politicas sociais": 13289.01,
+    "analista de planejamento e gestao publica": 13289.01,
+    "arquiteto": 13289.01,
+    "engenheiro agronomo": 13289.01,
+    "engenheiro civil": 13289.01,
+    "engenheiro seguranca do trabalho": 13289.01,
+    "dentista": 13289.01,
+    "medico ortopedista": 13289.01,
+    "medico pneumologista": 13289.01,
+    "medico pediatra": 13289.01,
+    "analista de licitacoes": 13289.01,
+    "advogado do centro de referencia especializado de assistencia social": 13289.01,
+    "contador": 13289.01
+   },
+   "faixa_salarial": "R$ 2.693,36 a R$ 13.289,01",
+   "salario_min_texto": 2693.36,
+   "salario_max_texto": 13289.01
+  },
+  "ia": {
+   "cidade": "Itupeva",
+   "banca": "IDCAP",
+   "data_prova": "07/03/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": "Benefícios previstos na legislação municipal",
+   "isencao": "Taxa de R$ 70,00 para níveis fundamental e médio, R$ 90,00 para nível superior e R$ 100,00 para nível superior na área médica. Isenção prevista para candidatos de nível fundamental e médio inscritos no CadÚnico (família de baixa renda) e doadores de medula óssea",
+   "jornada_geral": "20 a 40 horas semanais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Agente de Infraestrutura (Coveiro)",
+     "escolaridade": "fundamental",
+     "vagas": "5 vagas + CR",
+     "salario": 2693.36,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental incompleto"
+    },
+    {
+     "nome": "Agente de Infraestrutura (Ajudante Geral)",
+     "escolaridade": "fundamental",
+     "vagas": "6 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental incompleto"
+    },
+    {
+     "nome": "Agente de Gestão (Assistente Administrativo)",
+     "escolaridade": "medio",
+     "vagas": "10 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente de Gestão (Técnico em Segurança do Trabalho)",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio e curso técnico em Segurança do Trabalho"
+    },
+    {
+     "nome": "Agente de Infraestrutura (Desenhista Projetista)",
+     "escolaridade": "medio",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente de Infraestrutura (Fiscal de Obras)",
+     "escolaridade": "medio",
+     "vagas": "3 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente de Infraestrutura (Técnico em Agrimensura)",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio e curso técnico em Agrimensura"
+    },
+    {
+     "nome": "Agente de Infraestrutura (Técnico em Meio Ambiente)",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio e curso técnico em Meio Ambiente"
+    },
+    {
+     "nome": "Agente de Políticas Sociais (Fiscal de Saúde Pública)",
+     "escolaridade": "medio",
+     "vagas": "3 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente de Políticas Sociais (Técnico em Enfermagem)",
+     "escolaridade": "tecnico",
+     "vagas": "3 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio e curso técnico em Enfermagem"
+    },
+    {
+     "nome": "Agente de Políticas Sociais (Técnico em Radiologia)",
+     "escolaridade": "tecnico",
+     "vagas": "2 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio e curso técnico em Radiologia"
+    },
+    {
+     "nome": "Agente de Políticas Sociais (Monitor Social)",
+     "escolaridade": "medio",
+     "vagas": "3 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Analista de Planejamento e Gestão Pública",
+     "escolaridade": "superior",
+     "vagas": "2 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Arquiteto",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Arquitetura e registro no conselho"
+    },
+    {
+     "nome": "Engenheiro Agrônomo",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Engenharia Agronômica e registro no conselho"
+    },
+    {
+     "nome": "Engenheiro Civil",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Engenharia Civil e registro no conselho"
+    },
+    {
+     "nome": "Engenheiro Segurança do Trabalho",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com especialização em Engenharia de Segurança do Trabalho e registro no conselho"
+    },
+    {
+     "nome": "Assistente Social",
+     "escolaridade": "superior",
+     "vagas": "2 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Serviço Social e registro no conselho"
+    },
+    {
+     "nome": "Professor de Educação Básica Filosofia",
+     "escolaridade": "superior",
+     "vagas": "3 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Licenciatura em Filosofia"
+    },
+    {
+     "nome": "Professor de Educação Básica Música",
+     "escolaridade": "superior",
+     "vagas": "5 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Licenciatura em Música"
+    },
+    {
+     "nome": "Professor de Educação Básica Arte",
+     "escolaridade": "superior",
+     "vagas": "2 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Licenciatura em Arte"
+    },
+    {
+     "nome": "Dentista",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Odontologia e registro no conselho"
+    },
+    {
+     "nome": "Dentista (Endodontia)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Odontologia com especialização em Endodontia"
+    },
+    {
+     "nome": "Dentista (Traumatologia/Cirurgia Bucomaxilo Facial)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Odontologia com especialização na área"
+    },
+    {
+     "nome": "Dentista (Periodontia)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Odontologia com especialização em Periodontia"
+    },
+    {
+     "nome": "Dentista (Estomatologia)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Odontologia com especialização em Estomatologia"
+    },
+    {
+     "nome": "Fonoaudiólogo",
+     "escolaridade": "superior",
+     "vagas": "2 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Fonoaudiologia e registro no conselho"
+    },
+    {
+     "nome": "Médico Ortopedista",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": 13289.01,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Medicina, especialização e registro no conselho"
+    },
+    {
+     "nome": "Médico Pneumologista",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Medicina, especialização e registro no conselho"
+    },
+    {
+     "nome": "Médico Pediatra",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Medicina, especialização e registro no conselho"
+    },
+    {
+     "nome": "Analista de Licitações",
+     "escolaridade": "superior",
+     "vagas": "3 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Cientista Social",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Ciências Sociais"
+    },
+    {
+     "nome": "Advogado do Centro de Referência Especializado de Assistência Social (CREAS)",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Direito e registro na OAB"
+    },
+    {
+     "nome": "Contador",
+     "escolaridade": "superior",
+     "vagas": "2 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Ciências Contábeis e registro no CRC"
+    },
+    {
+     "nome": "Educador Social",
+     "escolaridade": "superior",
+     "vagas": "3 vagas + CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Tesoureiro",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
      "requisitos": "Ensino superior"
     }
    ]
