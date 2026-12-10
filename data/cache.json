@@ -5045,281 +5045,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-ate-7497": {
-  "first_seen": "2026-11-11",
-  "first_seen_ts": "2026-11-11T14:50:26.384792-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "78a4c644fe48",
-  "fisio_linhas": [],
-  "salario_max_texto": 7497.97,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Agente de Limpeza Pública (10 vagas)",
-    "Agente de Serviços de Alimentação (30 vagas)",
-    "Agente de Serviços Gerais (cadastro de reserva)",
-    "Agente de Serviços Públicos (15 vagas)",
-    "Oficial de Manutenção Eletricista (2 vagas)",
-    "Oficial de Manutenção Pedreiro (1 vaga)",
-    "Motorista A/B (cadastro de reserva)",
-    "Motorista D (1 vaga)",
-    "Agente de Atendimento (3 vagas)",
-    "Agente de Defesa Civil (cadastro de reserva)",
-    "Monitor Assistencial (1 vaga)",
-    "Oficial Administrativo (cadastro de reserva)",
-    "Operador de Tráfego (1 vaga)",
-    "Técnico em Tecnologia da Informação (1 vaga)",
-    "Analista de Tecnologia da Informação (cadastro de reserva)",
-    "Educador Esportivo Atividades Aquáticas (2 vagas)",
-    "Educador Esportivo Ginástica Rítmica (1 vaga)",
-    "Educador Esportivo Jiu-Jitsu (cadastro de reserva)",
-    "Educador Esportivo Muay Thai (1 vaga)",
-    "Educador Esportivo Tênis (1 vaga)",
-    "Fonoaudiólogo (5 vagas)",
-    "Terapeuta Ocupacional (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 07/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "10/01/2027",
-   "regime": "Estatutário",
-   "beneficios": "Vale-alimentação de R$ 400,00 a R$ 650,00, conforme o cargo",
-   "beneficios_total": 650.0,
-   "jornada": "40 horas semanais",
-   "isencao": "A isenção poderá ser solicitada das 10h de 11 de novembro às 17h de 12 de novembro de 2026 por candidatos que atendam aos critérios do edital para inscritos no CadÚnico, doadores de sangue ou pessoas com deficiência.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Prática · Teste de Aptidão Física (TAF)",
-   "cargos_salarios": {
-    "agente de limpeza publica": 1897.52,
-    "agente de servicos gerais": 1897.52,
-    "oficial de manutencao eletricista": 1897.52,
-    "oficial de manutencao pedreiro": 1897.52,
-    "motorista a b": 1897.52,
-    "motorista d": 1897.52,
-    "operador de trafego": 1897.52,
-    "analista de tecnologia da informacao": 7497.97
-   },
-   "faixa_salarial": "R$ 1.897,52 a R$ 7.497,97",
-   "salario_min_texto": 1897.52,
-   "salario_max_texto": 7497.97
-  },
-  "ia": {
-   "cidade": "Santana de Parnaíba",
-   "banca": "Instituto Mais",
-   "data_prova": "10/01/2027",
-   "regime_geral": "Estatutário",
-   "beneficios": "Vale-alimentação de R$ 400,00 a R$ 650,00 e auxílio-transporte para os cargos indicados no edital.",
-   "isencao": "Taxa de R$ 54,00 para nível alfabetizado e fundamental, R$ 66,00 para médio/técnico e R$ 81,00 para superior. Isenção para inscritos no CadÚnico, doadores de sangue ou pessoas com deficiência.",
-   "jornada_geral": "20, 30 ou 40 horas semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Agente de Limpeza Pública",
-     "escolaridade": "fundamental",
-     "vagas": "10 vagas",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Alfabetizado"
-    },
-    {
-     "nome": "Agente de Serviços de Alimentação",
-     "escolaridade": "fundamental",
-     "vagas": "30 vagas",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Alfabetizado"
-    },
-    {
-     "nome": "Agente de Serviços Gerais",
-     "escolaridade": "fundamental",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Alfabetizado"
-    },
-    {
-     "nome": "Agente de Serviços Públicos",
-     "escolaridade": "fundamental",
-     "vagas": "15 vagas",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Alfabetizado"
-    },
-    {
-     "nome": "Oficial de Manutenção Eletricista",
-     "escolaridade": "fundamental",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Alfabetizado"
-    },
-    {
-     "nome": "Oficial de Manutenção Pedreiro",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Alfabetizado"
-    },
-    {
-     "nome": "Motorista A/B",
-     "escolaridade": "fundamental",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino fundamental completo e CNH A/B"
-    },
-    {
-     "nome": "Motorista D",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino fundamental completo e CNH D"
-    },
-    {
-     "nome": "Agente de Atendimento",
-     "escolaridade": "medio",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Agente de Defesa Civil",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Monitor Assistencial",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Oficial Administrativo",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Operador de Tráfego",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Técnico em Tecnologia da Informação",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Curso técnico"
-    },
-    {
-     "nome": "Analista de Tecnologia da Informação",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    },
-    {
-     "nome": "Educador Esportivo Atividades Aquáticas",
-     "escolaridade": "superior",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    },
-    {
-     "nome": "Educador Esportivo Ginástica Rítmica",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    },
-    {
-     "nome": "Educador Esportivo Jiu-Jitsu",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    },
-    {
-     "nome": "Educador Esportivo Muay Thai",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    },
-    {
-     "nome": "Educador Esportivo Tênis",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    },
-    {
-     "nome": "Fonoaudiólogo",
-     "escolaridade": "superior",
-     "vagas": "5 vagas",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    },
-    {
-     "nome": "Terapeuta Ocupacional",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior completo"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-praia-grande-sp-abre-concurso-publico-para-professores": {
   "first_seen": "2026-11-12",
   "first_seen_ts": "2026-11-12T15:06:37.558527-03:00",
@@ -6541,46 +6266,6 @@
    ]
   },
   "ia_model": "gemini-3.5-flash-lite"
- },
- "https://www.pciconcursos.com.br/noticias/unesp-abre-quatro-concursos-para-professores-substitutos-na-faculdade-de-ciencias-e-letras-de-assis-sp": {
-  "first_seen": "2026-11-18",
-  "first_seen_ts": "2026-11-18T15:46:20.714771-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "b78353f7cc7e",
-  "fisio_linhas": [],
-  "salario_max_texto": 3511.9,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Edital Nº 433/2026: Professor Substituto na área de Educação, subárea de conhecimento: Ensino-Aprendizagem (1 vaga)",
-    "Edital Nº 434/2026: Professor Substituto na área de Educação, subárea de conhecimento: Ensino-Aprendizagem (1 vaga)",
-    "Edital Nº 435/2026: Professor Substituto na área de Educação, subárea de conhecimento: Ensino-Aprendizagem (1 vaga)",
-    "Edital Nº 436/2026: Professor Substituto na área de Educação, subárea de conhecimento: Ensino-Aprendizagem (2 vagas)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 433/2026",
-    "EDITAL Nº 434/2026",
-    "EDITAL Nº 435/2026",
-    "EDITAL Nº 436/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Consultar edital",
-   "beneficios": "Vale-alimentação no valor de R$ 2.000,02.",
-   "beneficios_total": 2000.02,
-   "jornada": "12 horas semanais",
-   "isencao": "A taxa de inscrição é de R$ 209,00. (Hipóteses de isenção/redução: consultar edital — geralmente CadÚnico/baixa renda ou doadores de sangue/medula).",
-   "taxa_inscricao": "R$ 209,00",
-   "taxa_min": 209.0,
-   "taxa_max": 209.0,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {},
-   "faixa_salarial": "R$ 2.106,04 a R$ 3.511,90",
-   "salario_min_texto": 2106.04,
-   "salario_max_texto": 3511.9
-  }
  },
  "https://www.pciconcursos.com.br/noticias/usp-bauru-sp-abre-concursos-para-22-vagas-de-professor-titular": {
   "first_seen": "2026-11-24",
@@ -9938,58 +9623,6 @@
    "salario_max_texto": null
   }
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-morato-sp-abre-selecoes-para-cadastro-reserva-na-area-da-educacao": {
-  "first_seen": "2026-11-25",
-  "first_seen_ts": "2026-11-25T16:52:24.904502-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "02de42a8a325",
-  "fisio_linhas": [],
-  "salario_max_texto": 4236.62,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Agente de Organização Escolar",
-    "Auxiliar de Secretaria de Escola",
-    "Auxiliar de Atendimento Educacional",
-    "Professor Titular de Educação Básica (PTEB)",
-    "Professor Auxiliar do Desenvolvimento Infantil (PADI)",
-    "Professor Adjunto de Educação Básica (PAEB)",
-    "PTEB Especialista em Língua Portuguesa",
-    "PTEB Especialista em Matemática",
-    "PTEB Especialista em Ciências",
-    "PTEB Especialista em História",
-    "PTEB Especialista em Geografia",
-    "PTEB Especialista em Inglês",
-    "Professor de Educação Física",
-    "Professor de Arte"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 02/2026",
-    "EDITAL Nº 01/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "10/01/2027",
-   "regime": "Consultar edital",
-   "beneficios": "Auxílio-transporte e auxílio-refeição",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Doadores de sangue que atendam aos requisitos dos editais poderão solicitar isenção entre 25 de novembro de 2026, às 10h, e 26 de novembro de 2026, às 17h.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {
-    "auxiliar de secretaria de escola": 1740.75,
-    "auxiliar de atendimento educacional": 1740.75,
-    "professor auxiliar do desenvolvimento infantil": 1740.75
-   },
-   "faixa_salarial": "R$ 1.740,75 a R$ 2.095,21",
-   "salario_min_texto": 1740.75,
-   "salario_max_texto": 2095.21
-  }
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-grande-da-serra-sp-abre-concursos-com-61-vagas-e-salarios-de-ate-11-mil": {
   "first_seen": "2026-11-25",
   "first_seen_ts": "2026-11-25T16:52:24.904502-03:00",
@@ -11002,60 +10635,6 @@
    "salario_max_texto": 3333.55
   }
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-guariba-sp-abre-processo-seletivo-para-profissionais-de-nivel-superior-na-educacao": {
-  "first_seen": "2026-11-26",
-  "first_seen_ts": "2026-11-26T16:29:50.700903-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "20ca777bc44e",
-  "fisio_linhas": [],
-  "salario_max_texto": 6248.5,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Coordenador de Ensino",
-    "Diretor de EMEB",
-    "Professor de Educação Básica I (Educação Infantil, modalidade Creche)",
-    "Professor de Educação Básica I (Educação Infantil, modalidade Pré-Escola e Anos Iniciais do Ensino Fundamental)",
-    "Professor de Educação Básica I com especialização em Autismo, Transtorno Global do Desenvolvimento (TGD) e/ou Transtorno do Espectro Autista (TEA)",
-    "Professor de Educação Básica II com especialização em Autismo, Transtorno Global do Desenvolvimento (TGD) e/ou Transtorno do Espectro Autista (TEA)",
-    "Professor de Educação Básica II (Educação Especial)",
-    "Professor de Educação Básica I (Libras)",
-    "Professor de Educação Básica II (Libras)",
-    "Professor de Educação Básica II (Ciências)",
-    "Professor de Educação Básica II (Educação Artística e/ou Arte)",
-    "Professor de Educação Básica II (Educação Física)",
-    "Professor de Educação Básica II (História)",
-    "Professor de Educação Básica II (Inglês)",
-    "Professor de Educação Básica II (Matemática)",
-    "Professor de Educação Básica II (Português)",
-    "Professor de Educação Básica II (Geografia)",
-    "Professor Orientador de Educação Digital (Espaço Maker)"
-   ],
-   "arquivos_edital": [
-    "EDITAL DE PROCESSO SELETIVO Nº 005/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "20/12/2026",
-   "regime": "Processo Seletivo / Temporário",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
-   "cargos_salarios": {
-    "professor orientador de educacao digital": 5334.48,
-    "profissionais de nivel superior na educacao oportunidades em": 6248.5
-   },
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-substituto-de-geociencias-em-rio-claro": {
   "first_seen": "2026-11-26",
   "first_seen_ts": "2026-11-26T16:29:50.700903-03:00",
@@ -11230,53 +10809,6 @@
    ]
   },
   "ia_model": "gemini-3.5-flash-lite"
- },
- "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-cargos-de-nivel-superior-com-ganhos-de-12-1-mil": {
-  "first_seen": "2026-11-27",
-  "first_seen_ts": "2026-11-27T16:25:14.388151-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "472a1387bfc6",
-  "fisio_linhas": [],
-  "salario_max_texto": 12154.19,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Enfermeiro, por prazo determinado (1 vaga)",
-    "Analista de Sistemas Júnior (1 vaga)",
-    "Médico Endocrinologista, por prazo determinado (1 vaga)",
-    "Médico Regulador (1 vaga)",
-    "Médico Clínico Geral/Médico de Família e Comunidade (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 331/2026",
-    "EDITAL Nº 330/2026",
-    "EDITAL Nº 329/2026",
-    "EDITAL Nº 328/2026",
-    "EDITAL Nº 327/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "19/12/2026",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Auxílio-alimentação ou auxílio-refeição e vale-transporte ou vale-combustível",
-   "beneficios_total": 0.0,
-   "jornada": "20 a 40 horas semanais",
-   "isencao": "Não haverá isenção.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação",
-   "cargos_salarios": {
-    "analista de sistemas junior": 12154.19,
-    "medico endocrinologista por prazo determinado": 12154.19,
-    "medico regulador": 12154.19,
-    "medico clinico geral medico de familia e comunidade": 12154.19
-   },
-   "faixa_salarial": "R$ 4.239,23 a R$ 12.154,19",
-   "salario_min_texto": 4239.23,
-   "salario_max_texto": 12154.19
-  }
  },
  "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas": {
   "first_seen": "2026-11-27",
@@ -15000,44 +14532,6 @@
    "faixa_salarial": "R$ 1.620,80 a R$ 2.067,33",
    "salario_min_texto": 1620.8,
    "salario_max_texto": 2067.33
-  }
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaboticabal-sp-abre-concurso-com-14-vagas-e-salarios-de-ate-8513": {
-  "first_seen": "2026-11-30",
-  "first_seen_ts": "2026-11-30T20:16:22.258695-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "120d4ef76047",
-  "fisio_linhas": [],
-  "salario_max_texto": 8513.17,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Gestor Pedagógico de Unidade Escolar (13 vagas e cadastro reserva)",
-    "Supervisor de Ensino Educação Infantil (cadastro reserva)",
-    "Supervisor de Ensino Educação Especial (1 vaga e cadastro reserva)"
-   ],
-   "arquivos_edital": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "21/02/2027",
-   "regime": "Estatutário",
-   "beneficios": "Cartão alimentação de R$ 1.210,00 e cesta básica · Cartão alimentação de R$ 1.210,00 e cesta básica opcional, sujeita a desconto conforme a faix · Cesta básica · Cesta básica opcional, sujeita a desconto conforme a faixa salarial",
-   "beneficios_total": 1210.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
-   "cargos_salarios": {
-    "ni": 8513.17
-   },
-   "faixa_salarial": "R$ 5.221,74 a R$ 8.513,17",
-   "salario_min_texto": 5221.74,
-   "salario_max_texto": 8513.17
   }
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-ourinhos-sp-abre-vagas-para-professor-substituto-e-cadastro-reserva": {
@@ -20839,211 +20333,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-ilha-comprida-sp-abre-processo-seletivo-com-45-vagas-e-cadastro-reserva": {
-  "first_seen": "2026-12-08",
-  "first_seen_ts": "2026-12-08T18:51:50.322032-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "b60b508bc244",
-  "fisio_linhas": [],
-  "salario_max_texto": 5123.28,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Técnico em Enfermagem (3 vagas)",
-    "Técnico em Enfermagem, Pedrinhas / Boqueirão Sul (4 vagas)",
-    "Enfermeiro ESF, Pedrinhas / Boqueirão Sul (1 vaga)",
-    "Enfermeiro (3 vagas)",
-    "Condutor de ambulância (3 vagas)",
-    "Condutor de ambulância, Pedrinhas / Boqueirão Sul (2 vagas)",
-    "Vigia (4 vagas)",
-    "Fiscal de Trânsito (5 vagas)",
-    "Fiscal Municipal de Obras e Posturas (4 vagas)",
-    "Auxiliar de Serviços Gerais, masculino (1 vaga)",
-    "Auxiliar de Serviços Gerais, masculino, Pedrinhas / Boqueirão Sul (4 vagas)",
-    "Auxiliar de Serviços Gerais, feminino (3 vagas)",
-    "Auxiliar de Serviços Gerais, feminino, Pedrinhas / Boqueirão Sul (1 vaga)",
-    "Controlador de Acesso (3 vagas)",
-    "Agente de Combate às Endemias (4 vagas)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 001/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "13/12/2026",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Auxílio-refeição · Auxílio-refeição",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {
-    "vigia": 1685.84,
-    "fiscal de transito": 5123.28,
-    "fiscal municipal de obras e posturas": 5123.28,
-    "auxiliar de servicos gerais masculino": 1685.84,
-    "auxiliar de servicos gerais masculino pedrinhas boqueirao sul": 1685.84,
-    "auxiliar de servicos gerais feminino": 1685.84,
-    "auxiliar de servicos gerais feminino pedrinhas boqueirao sul": 1685.84,
-    "controlador de acesso": 5123.28
-   },
-   "faixa_salarial": "R$ 1.685,84 a R$ 5.123,28",
-   "salario_min_texto": 1685.84,
-   "salario_max_texto": 5123.28
-  },
-  "ia": {
-   "cidade": "Ilha Comprida",
-   "banca": null,
-   "data_prova": "13/12/2026",
-   "regime_geral": "CLT (Celetista)",
-   "beneficios": "Auxílio-refeição",
-   "isencao": null,
-   "jornada_geral": "40 horas semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Técnico em Enfermagem",
-     "escolaridade": "tecnico",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Curso técnico em Enfermagem"
-    },
-    {
-     "nome": "Técnico em Enfermagem, Pedrinhas / Boqueirão Sul",
-     "escolaridade": "tecnico",
-     "vagas": "4 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Curso técnico em Enfermagem"
-    },
-    {
-     "nome": "Enfermeiro ESF, Pedrinhas / Boqueirão Sul",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino superior em Enfermagem"
-    },
-    {
-     "nome": "Enfermeiro",
-     "escolaridade": "superior",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino superior em Enfermagem"
-    },
-    {
-     "nome": "Condutor de ambulância",
-     "escolaridade": "medio",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Condutor de ambulância, Pedrinhas / Boqueirão Sul",
-     "escolaridade": "medio",
-     "vagas": "2 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Vigia",
-     "escolaridade": "fundamental",
-     "vagas": "4 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino fundamental incompleto ou completo"
-    },
-    {
-     "nome": "Fiscal de Trânsito",
-     "escolaridade": "medio",
-     "vagas": "5 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Fiscal Municipal de Obras e Posturas",
-     "escolaridade": "medio",
-     "vagas": "4 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Auxiliar de Serviços Gerais, masculino",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino fundamental incompleto ou completo"
-    },
-    {
-     "nome": "Auxiliar de Serviços Gerais, masculino, Pedrinhas / Boqueirão Sul",
-     "escolaridade": "fundamental",
-     "vagas": "4 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino fundamental incompleto ou completo"
-    },
-    {
-     "nome": "Auxiliar de Serviços Gerais, feminino",
-     "escolaridade": "fundamental",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino fundamental incompleto ou completo"
-    },
-    {
-     "nome": "Auxiliar de Serviços Gerais, feminino, Pedrinhas / Boqueirão Sul",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino fundamental incompleto ou completo"
-    },
-    {
-     "nome": "Controlador de Acesso",
-     "escolaridade": "fundamental",
-     "vagas": "3 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino fundamental incompleto ou completo"
-    },
-    {
-     "nome": "Agente de Combate às Endemias",
-     "escolaridade": "medio",
-     "vagas": "4 vagas",
-     "salario": null,
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT",
-     "requisitos": "Ensino médio"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapira-sp-abre-concurso-para-cadastro-reserva-com-salarios-de-ate-10423": {
   "first_seen": "2026-12-08",
   "first_seen_ts": "2026-12-08T18:51:50.322032-03:00",
@@ -21479,5 +20768,2338 @@
    "salario_min_texto": 2106.04,
    "salario_max_texto": 3511.9
   }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "d90042024d62",
+  "fisio_linhas": [
+   "Fisioterapeuta (cadastro reserva)"
+  ],
+  "salario_max_texto": 3802.53,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica Infantil (1 vaga e cadastro reserva)",
+    "Enfermeiro (cadastro reserva)",
+    "Fisioterapeuta (cadastro reserva)",
+    "Inspetor de Alunos (1 vaga e cadastro reserva)",
+    "Coletor de Lixo (1 vaga e cadastro reserva)",
+    "Pedreiro (1 vaga e cadastro reserva)",
+    "Pintor (1 vaga e cadastro reserva)",
+    "Assistente Social (cadastro reserva)",
+    "Psicólogo (cadastro reserva)",
+    "Coordenador do Centro de Atendimento Socioeducativo (cadastro reserva)",
+    "Coordenador do Abrigo (cadastro reserva)",
+    "Professor de Educação Básica I, PEB I (cadastro reserva)",
+    "Professor de Educação Básica II, PEB II, Artes (cadastro reserva)",
+    "Professor de Educação Básica II, PEB II, Educação Física (cadastro reserva)",
+    "Professor de Educação Básica II, PEB II, Inglês (cadastro reserva)",
+    "Professor de Educação Infantil, PEBIN (cadastro reserva)",
+    "Auxiliar de Desenvolvimento Infantil, ADI (cadastro reserva)",
+    "Monitor Escolar (cadastro reserva)",
+    "Monitor Escolar (Indaiá) (cadastro reserva)",
+    "Cuidador de Saúde (cadastro reserva)",
+    "Orientador Educador Social (cadastro reserva)",
+    "Gari (cadastro reserva)",
+    "Gari (Indaiá) (cadastro reserva)",
+    "Merendeira (cadastro reserva)",
+    "Eletricista de Autos (cadastro reserva)",
+    "Auxiliar de Educador Cuidador Abrigo, feminino (cadastro reserva)",
+    "Auxiliar de Educador Cuidador Abrigo, masculino (cadastro reserva)",
+    "Educador Cuidador Abrigo (cadastro reserva)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026",
+    "EDITAL DE CONCURSO PÚBLICO Nº 002/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "09/01/2027",
+   "regime": "Estatutário / CLT",
+   "beneficios": "Vale-alimentação de R$ 950,00. As vagas abrangem áreas como educação, saúde e operacional em regimes estatutári · Vale-alimentação de R$ 950,00.",
+   "beneficios_total": 950.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "diversos cargos confira oport": 3802.53,
+    "fisioterapeuta": 3802.53,
+    "pedreiro": 1681.23,
+    "psicologo": 3802.53,
+    "coordenador do centro de atendimento socioeducativo": 3802.53,
+    "coordenador do abrigo": 3802.53,
+    "auxiliar de desenvolvimento infantil adi": 1681.23,
+    "eletricista de autos": 1681.23,
+    "auxiliar de educador cuidador abrigo feminino": 1681.23,
+    "auxiliar de educador cuidador abrigo masculino": 1681.23
+   },
+   "faixa_salarial": "R$ 1.681,23 a R$ 3.802,53",
+   "salario_min_texto": 1681.23,
+   "salario_max_texto": 3802.53
+  },
+  "ia": {
+   "cidade": "Flórida Paulista",
+   "banca": "Consesp",
+   "data_prova": "09/01/2027",
+   "regime_geral": "Estatutário e Celetista",
+   "beneficios": "Vale-alimentação de R$ 950,00",
+   "isencao": "Taxas de R$ 50,00 para ensino fundamental, R$ 60,00 para ensino médio e R$ 80,00 para ensino superior",
+   "jornada_geral": "30 ou 40 horas semanais",
+   "resumo_conteudo_fisio": [
+    "Anatomia e Fisiologia Humana",
+    "Fisioterapia em Ortopedia e Traumatologia",
+    "Fisioterapia Respiratória",
+    "Fisioterapia Neurológica",
+    "Ética Profissional"
+   ],
+   "cargos": [
+    {
+     "nome": "Professor de Educação Básica Infantil",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "até 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior na área"
+    },
+    {
+     "nome": "Enfermeiro",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Enfermagem + Registro no COREN"
+    },
+    {
+     "nome": "Fisioterapeuta",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Fisioterapia + Registro no CREFITO"
+    },
+    {
+     "nome": "Inspetor de Alunos",
+     "escolaridade": "medio",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Coletor de Lixo",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Fundamental"
+    },
+    {
+     "nome": "Pedreiro",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Fundamental"
+    },
+    {
+     "nome": "Pintor",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Fundamental"
+    },
+    {
+     "nome": "Assistente Social",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior em Serviço Social + Registro no CRESS"
+    },
+    {
+     "nome": "Psicólogo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior em Psicologia + Registro no CRP"
+    },
+    {
+     "nome": "Coordenador do Centro de Atendimento Socioeducativo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior"
+    },
+    {
+     "nome": "Coordenador do Abrigo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior"
+    },
+    {
+     "nome": "Professor de Educação Básica I, PEB I",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "até 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior na área"
+    },
+    {
+     "nome": "Professor de Educação Básica II, PEB II, Artes",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "até 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior na área"
+    },
+    {
+     "nome": "Professor de Educação Básica II, PEB II, Educação Física",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "até 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior na área"
+    },
+    {
+     "nome": "Professor de Educação Básica II, PEB II, Inglês",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "até 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior na área"
+    },
+    {
+     "nome": "Professor de Educação Infantil, PEBIN",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "até 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior na área"
+    },
+    {
+     "nome": "Auxiliar de Desenvolvimento Infantil, ADI",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Monitor Escolar",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Monitor Escolar (Indaiá)",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Cuidador de Saúde",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Orientador Educador Social",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Gari",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Fundamental"
+    },
+    {
+     "nome": "Gari (Indaiá)",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Fundamental"
+    },
+    {
+     "nome": "Merendeira",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Fundamental"
+    },
+    {
+     "nome": "Eletricista de Autos",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 ou 40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Fundamental e experiência na área"
+    },
+    {
+     "nome": "Auxiliar de Educador Cuidador Abrigo, feminino",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "escala 12 por 36 horas",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Auxiliar de Educador Cuidador Abrigo, masculino",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "escala 12 por 36 horas",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    },
+    {
+     "nome": "Educador Cuidador Abrigo",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "escala 12 por 36 horas",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Médio"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-concurso-com-salarios-de-ate-3802": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "a21b85c57bc7",
+  "fisio_linhas": [
+   "Fisioterapeuta (cadastro reserva)"
+  ],
+  "salario_max_texto": 3802.53,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica Infantil (PEBIN) (1 vaga e cadastro reserva)",
+    "Enfermeiro (cadastro reserva)",
+    "Fisioterapeuta (cadastro reserva)",
+    "Inspetor de Alunos (1 vaga e cadastro reserva)",
+    "Coletor de Lixo (1 vaga e cadastro reserva)",
+    "Pedreiro (1 vaga e cadastro reserva)",
+    "Pintor (1 vaga e cadastro reserva)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 002/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "09/01/2027",
+   "regime": "Estatutário",
+   "beneficios": "Vale-alimentação e jornadas de até 40 horas semanais sob regime estatutário · Vale-alimentação de R$ 950,00.",
+   "beneficios_total": 950.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "fisioterapeuta": 3802.53,
+    "pedreiro": 1681.23
+   },
+   "faixa_salarial": "R$ 1.681,23 a R$ 3.802,53",
+   "salario_min_texto": 1681.23,
+   "salario_max_texto": 3802.53
+  },
+  "ia": {
+   "cidade": "Flórida Paulista",
+   "banca": "CONSESP",
+   "data_prova": "09/01/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": "Vale-alimentação de R$ 950,00",
+   "isencao": "Taxa de R$ 50,00 para nível fundamental, R$ 60,00 para nível médio e R$ 80,00 para nível superior. Verifique edital para eventuais isenções.",
+   "jornada_geral": "Até 40 horas semanais",
+   "resumo_conteudo_fisio": [
+    "Anatomia e Fisiologia Humana",
+    "Fisioterapia aplicada à Ortopedia e Traumatologia",
+    "Fisioterapia Neurológica",
+    "Fisioterapia Respiratória e Cardiovascular",
+    "Deontologia e Ética Profissional"
+   ],
+   "cargos": [
+    {
+     "nome": "Professor de Educação Básica Infantil (PEBIN)",
+     "escolaridade": "superior",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "Até 40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Enfermeiro",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Enfermagem com registro no conselho"
+    },
+    {
+     "nome": "Fisioterapeuta",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Fisioterapia com registro no conselho"
+    },
+    {
+     "nome": "Inspetor de Alunos",
+     "escolaridade": "medio",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Coletor de Lixo",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Pedreiro",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Pintor",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga + CR",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "0cceb65540c6",
+  "fisio_linhas": [
+   "Fisioterapeuta"
+  ],
+  "salario_max_texto": 3520.86,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Fisioterapeuta",
+    "Enfermeiro",
+    "Assistente social",
+    "Psicólogo",
+    "Coordenador do Centro de Atendimento Socioeducativo",
+    "Coordenador do Abrigo",
+    "Professor de Educação Básica I (PEB I)",
+    "Professor de Educação Básica II (PEB II) de Artes",
+    "Professor de Educação Básica II (PEB II) de Educação Física",
+    "Professor de Educação Básica II (PEB II) de Inglês",
+    "Professor de Educação Infantil (PEBIN)",
+    "Auxiliar de Desenvolvimento Infantil (ADI)",
+    "Monitor escolar",
+    "Monitor escolar (Indaiá)",
+    "Cuidador de saúde",
+    "Orientador educador social",
+    "Gari",
+    "Gari (Indaiá)",
+    "Merendeira",
+    "Eletricista de autos",
+    "Auxiliar de educador cuidador abrigo (feminino)",
+    "Auxiliar de educador cuidador abrigo (masculino)",
+    "Educador cuidador abrigo"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "10/01/2027",
+   "regime": "CLT (Celetista)",
+   "beneficios": "Vale-alimentação de R$ 950,00 e vagas exclusivas para professores, cuidadores e profissionais da saúde · Vale-alimentação de R$ 950,00.",
+   "beneficios_total": 950.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "cadastro reserva em diversas areas oportunidades abrangem c": 3520.86,
+    "fisioterapeuta": 3520.86,
+    "psicologo": 3520.86,
+    "coordenador do centro de atendimento socioeducativo": 3520.86,
+    "coordenador do abrigo": 3520.86,
+    "auxiliar de desenvolvimento infantil": 1324.21,
+    "eletricista de autos": 1324.21,
+    "auxiliar de educador cuidador abrigo": 1324.21
+   },
+   "faixa_salarial": "R$ 1.324,21 a R$ 3.520,86",
+   "salario_min_texto": 1324.21,
+   "salario_max_texto": 3520.86
+  },
+  "ia": {
+   "cidade": "Flórida Paulista",
+   "banca": "Consesp",
+   "data_prova": "10/01/2027",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios": "Vale-alimentação de R$ 950,00",
+   "isencao": "Taxas de R$ 50,00 para fundamental, R$ 60,00 para médio e R$ 80,00 para superior e professores. Verificar no edital completo regras de isenção.",
+   "jornada_geral": "30 a 40 horas semanais",
+   "resumo_conteudo_fisio": [
+    "Avaliação e diagnóstico fisioterapêutico",
+    "Técnicas de cinesioterapia",
+    "Fisioterapia aplicada à ortopedia e traumatologia",
+    "Fisioterapia respiratória",
+    "Deontologia e ética profissional"
+   ],
+   "cargos": [
+    {
+     "nome": "Fisioterapeuta",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Fisioterapia e registro no conselho de classe"
+    },
+    {
+     "nome": "Enfermeiro",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Enfermagem e registro no conselho de classe"
+    },
+    {
+     "nome": "Assistente social",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Serviço Social e registro no conselho de classe"
+    },
+    {
+     "nome": "Psicólogo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Psicologia e registro no conselho de classe"
+    },
+    {
+     "nome": "Coordenador do Centro de Atendimento Socioeducativo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Coordenador do Abrigo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Professor de Educação Básica I (PEB I)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Pedagogia ou Licenciatura equivalente"
+    },
+    {
+     "nome": "Professor de Educação Básica II (PEB II) de Artes",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior com licenciatura em Artes"
+    },
+    {
+     "nome": "Professor de Educação Básica II (PEB II) de Educação Física",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior com licenciatura em Educação Física e registro no CREF"
+    },
+    {
+     "nome": "Professor de Educação Básica II (PEB II) de Inglês",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior com licenciatura em Letras/Inglês"
+    },
+    {
+     "nome": "Professor de Educação Infantil (PEBIN)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "24, 30 ou 40 horas",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Pedagogia ou Normal Superior"
+    },
+    {
+     "nome": "Auxiliar de Desenvolvimento Infantil (ADI)",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio completo"
+    },
+    {
+     "nome": "Monitor escolar",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio completo"
+    },
+    {
+     "nome": "Monitor escolar (Indaiá)",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio completo"
+    },
+    {
+     "nome": "Cuidador de saúde",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio completo"
+    },
+    {
+     "nome": "Orientador educador social",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio completo"
+    },
+    {
+     "nome": "Gari",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Gari (Indaiá)",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Merendeira",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Eletricista de autos",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental e qualificação na área"
+    },
+    {
+     "nome": "Auxiliar de educador cuidador abrigo (feminino)",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Auxiliar de educador cuidador abrigo (masculino)",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Educador cuidador abrigo",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaboticabal-sp-abre-concurso-com-salarios-de-ate-8513-na-educacao": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "4e002aea51ce",
+  "fisio_linhas": [],
+  "salario_max_texto": 8513.17,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Gestor Pedagógico de Unidade Escolar (13 vagas e cadastro reserva)",
+    "Supervisor de Ensino Educação Infantil (cadastro reserva)",
+    "Supervisor de Ensino Educação Especial (1 vaga e cadastro reserva)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026",
+    "RETIFICAÇÃO Nº 1 - CONCURSO PÚBLICO Nº 001/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "21/02/2027",
+   "regime": "Estatutário",
+   "beneficios": "Cartão alimentação de R$ 1.210 e cesta básica para profissionais com nível superior completo · Cartão alimentação de R$ 1.210,00 e cesta básica opcional, sujeita a desconto conforme a faix · Cesta básica para profissionais com nível superior completo e experiência na área · Cesta básica opcional, sujeita a desconto conforme a faixa salarial",
+   "beneficios_total": 1210.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "R$ 5.221,74 a R$ 8.513,17",
+   "salario_min_texto": 5221.74,
+   "salario_max_texto": 8513.17
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-mineiros-do-tiete-sp-abre-selecao-para-cadastro-reserva-de-professores": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "3a640b4b5359",
+  "fisio_linhas": [],
+  "salario_max_texto": 1000.0,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Infantil (PEI)",
+    "Professor de Educação Básica I (PEB I)",
+    "Professor de Educação Básica II (PEB II) em Educação Física",
+    "Professor de Educação Básica II (PEB II) em Artes",
+    "Professor de Educação Básica II (PEB II) em Letras/Inglês",
+    "Professor de Educação Básica II (PEB II) em Letras/Português",
+    "Professor de Educação Básica II (PEB II) em Matemática",
+    "Professor de Educação Básica II (PEB II) em Ciências",
+    "Professor de Educação Básica II (PEB II) em Informática Educacional",
+    "Professor de Apoio Pedagógico Especializado (PAPE)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "10/01/2027",
+   "regime": "Estatutário",
+   "beneficios": "Vale-alimentação de R$ 1.000,00. A seleção dos profissionais será realizada através de provas objetivas e avali · Vale-alimentação mensal de R$ 1.000,00 para quem trabalhar ao menos 15 dias no mês",
+   "beneficios_total": 1000.0,
+   "jornada": "25 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-mineiros-do-tiete-sp-abre-processo-seletivo-para-professores-de-nivel-superior": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "1c403efc275b",
+  "fisio_linhas": [],
+  "salario_max_texto": 1000.0,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Infantil (PEI)",
+    "Professor de Educação Básica I (PEB I)",
+    "Professor de Educação Básica II (PEB II) Educação Física",
+    "Professor de Educação Básica II (PEB II) Artes",
+    "Professor de Educação Básica II (PEB II) Letras/Inglês",
+    "Professor de Educação Básica II (PEB II) Letras/Português",
+    "Professor de Educação Básica II (PEB II) Matemática",
+    "Professor de Educação Básica II (PEB II) Ciências",
+    "Professor de Educação Básica II (PEB II) Informática Educacional",
+    "Professor de Apoio Pedagógico Especializado (PAPE)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "10/01/2027",
+   "regime": "Estatutário",
+   "beneficios": "Auxílio-alimentação de R$ 1.000,00. Seleção será realizada por meio de provas objetivas e contagem de títulos para · Vale-alimentação mensal de R$ 1.000,00 para quem trabalhar pelo menos 15 dias no mês",
+   "beneficios_total": 1000.0,
+   "jornada": "25 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-claro-sp-abre-concurso-com-47-vagas-na-area-da-educacao": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "75996d6de582",
+  "fisio_linhas": [],
+  "salario_max_texto": 6297.97,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I, PEB I, Quadro 1 (25 vagas)",
+    "Professor de Educação Básica I, PEB I, Quadro 2 (10 vagas)",
+    "Diretor de Escola (5 vagas)",
+    "Professor de Educação Básica II, Arte (2 vagas)",
+    "Professor de Educação Básica II, Educação Especial (2 vagas)",
+    "Professor de Educação Básica II, Educação Física (2 vagas)",
+    "Professor de Educação Básica II, Inglês (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 02/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "07/03/2027",
+   "regime": "Estatutário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "A solicitação de isenção poderá ser feita em 10 e 11 de dezembro de 2026, nas condições previstas no edital.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
+   "cargos_salarios": {
+    "diretor de escola": 6297.97
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "Rio Claro",
+   "banca": "Fundação Vunesp",
+   "data_prova": "07/03/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": null,
+   "isencao": "Taxa de inscrição de R$ 87,00 para Professor de Educação Básica I e R$ 125,00 para os demais cargos. Solicitação de isenção nos dias 10 e 11 de dezembro de 2026, conforme condições do edital.",
+   "jornada_geral": "Legislação municipal para professores e 40 horas semanais para Diretor de Escola",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Professor de Educação Básica I, PEB I, Quadro 1",
+     "escolaridade": "medio",
+     "vagas": "25 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio na modalidade Normal ou nível superior conforme o cargo"
+    },
+    {
+     "nome": "Professor de Educação Básica I, PEB I, Quadro 2",
+     "escolaridade": "medio",
+     "vagas": "10 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio na modalidade Normal ou nível superior conforme o cargo"
+    },
+    {
+     "nome": "Diretor de Escola",
+     "escolaridade": "superior",
+     "vagas": "5 vagas",
+     "salario": 6297.97,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Nível superior"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Arte",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Educação Especial",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Educação Física",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Inglês",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-claro-sp-abre-concurso-publico-com-47-vagas-na-educacao": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "58e6c37572a3",
+  "fisio_linhas": [],
+  "salario_max_texto": 6297.97,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I, PEB I, Quadro 1 (25 vagas)",
+    "Professor de Educação Básica I, PEB I, Quadro 2 (10 vagas)",
+    "Diretor de Escola (5 vagas)",
+    "Professor de Educação Básica II, Arte (2 vagas)",
+    "Professor de Educação Básica II, Educação Especial (2 vagas)",
+    "Professor de Educação Básica II, Educação Física (2 vagas)",
+    "Professor de Educação Básica II, Inglês (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 02/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "07/03/2027",
+   "regime": "Estatutário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "A isenção da taxa pode ser solicitada em 10 e 11 de dezembro de 2026 por doadores de sangue, pessoas com deficiência que atendam aos critérios do edital e candidatos, voluntários ou convocados, que tenham prestado serviço à Justiça Eleitoral em, no mínimo, duas eleições.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
+   "cargos_salarios": {
+    "diretor de escola": 6297.97
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "Rio Claro",
+   "banca": "Fundação Vunesp",
+   "data_prova": "07/03/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": null,
+   "isencao": "Taxa de R$ 87,00 para PEB I e R$ 125,00 para os demais cargos. Isenção solicitada em 10 e 11 de dezembro de 2026 para doadores de sangue, pessoas com deficiência conforme critérios do edital e quem prestou serviço à Justiça Eleitoral em pelo menos duas eleições.",
+   "jornada_geral": null,
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Professor de Educação Básica I, PEB I, Quadro 1",
+     "escolaridade": "medio",
+     "vagas": "25 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio na modalidade Normal"
+    },
+    {
+     "nome": "Professor de Educação Básica I, PEB I, Quadro 2",
+     "escolaridade": "superior",
+     "vagas": "10 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com formação em Pedagogia"
+    },
+    {
+     "nome": "Diretor de Escola",
+     "escolaridade": "superior",
+     "vagas": "5 vagas",
+     "salario": 6297.97,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Arte",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com licenciatura na área"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Educação Especial",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com licenciatura na área"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Educação Física",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com licenciatura na área"
+    },
+    {
+     "nome": "Professor de Educação Básica II, Inglês",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com licenciatura na área"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-claro-sp-edital-para-educacao-oferece-salarios-de-ate-6297": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "1726ef1e2783",
+  "fisio_linhas": [],
+  "salario_max_texto": 6297.97,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I PEB I Quadro 1 (25 vagas)",
+    "Professor de Educação Básica I PEB I Quadro 2 (10 vagas)",
+    "Diretor de Escola (5 vagas)",
+    "Professor de Educação Básica II Arte (2 vagas)",
+    "Professor de Educação Básica II Educação Especial (2 vagas)",
+    "Professor de Educação Básica II Educação Física (2 vagas)",
+    "Professor de Educação Básica II Inglês (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 02/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "07/03/2027",
+   "regime": "Estatutário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "O edital prevê isenção para doadores de sangue, pessoas com deficiência que atendam aos critérios de renda e convocados para prestar serviço à Justiça Eleitoral. O pedido de isenção poderá ser feito em 10 e 11 de dezembro de 2026.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
+   "cargos_salarios": {
+    "diretor de escola": 6297.97,
+    "atuacao na rede municipal de ensino": 6297.97,
+    "ed": 6297.97,
+    "di": 6297.97
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "Rio Claro",
+   "banca": "Fundação Vunesp",
+   "data_prova": "07/03/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": null,
+   "isencao": "Taxa de R$ 87,00 para Professor de Educação Básica I e R$ 125,00 para os demais cargos. O edital prevê isenção para doadores de sangue, pessoas com deficiência que atendam aos critérios de renda e convocados para prestar serviço à Justiça Eleitoral.",
+   "jornada_geral": null,
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Professor de Educação Básica I PEB I Quadro 1",
+     "escolaridade": "medio",
+     "vagas": "25 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível médio na modalidade Normal"
+    },
+    {
+     "nome": "Professor de Educação Básica I PEB I Quadro 2",
+     "escolaridade": "medio",
+     "vagas": "10 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível médio na modalidade Normal"
+    },
+    {
+     "nome": "Diretor de Escola",
+     "escolaridade": "superior",
+     "vagas": "5 vagas",
+     "salario": 6297.97,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Nível superior"
+    },
+    {
+     "nome": "Professor de Educação Básica II Arte",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior com licenciatura em Arte"
+    },
+    {
+     "nome": "Professor de Educação Básica II Educação Especial",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior com habilitação em Educação Especial"
+    },
+    {
+     "nome": "Professor de Educação Básica II Educação Física",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior com licenciatura em Educação Física e registro no conselho"
+    },
+    {
+     "nome": "Professor de Educação Básica II Inglês",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Nível superior com licenciatura em Letras - Inglês"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/uscs-sp-abre-concurso-publico-para-cadastro-reserva-de-professores-em-diversas-areas-de-graduacao": {
+  "first_seen": "2026-12-09",
+  "first_seen_ts": "2026-12-09T21:44:40.839397-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "16f83250e959",
+  "fisio_linhas": [
+   "Fisioterapia",
+   "Professor de Fisioterapia: Musculoesquelética e Funcional",
+   "Professor de Fisioterapia: Cardiorrespiratória e Hospitalar",
+   "Professor de Fisioterapia: Neurológica e Saúde da Mulher",
+   "Professor de Fisioterapia: Saúde Coletiva e Promoção da Saúde"
+  ],
+  "salario_max_texto": null,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Ciências Humanas e Ciências Sociais",
+    "Professor de Matemática",
+    "Professor de Estatística e Bioestatística",
+    "Professor de Psicologia",
+    "Professor de Bioquímica, Farmacologia e Fundamentos Farmacológicos",
+    "Professor de Tecnologia Farmacêutica e Cosmética, Farmacologia e Cosmetologia",
+    "Professor de Fundamentos em Análises Clínicas",
+    "Professor de Anatomia Humana e Bases Morfofuncionais",
+    "Professor de Língua Portuguesa",
+    "Professor de Direito Tributário",
+    "Professor de Estética Facial",
+    "Professor de Estética Corporal",
+    "Professor de Estética Capilar e Tricologia",
+    "Professor de Dermatologia, Disfunções e Patologias Estéticas",
+    "Professor de Saúde, Nutrição e Hábitos de Vida Estética",
+    "Professor de Estética Visagismo e Maquiagem",
+    "Professor de Fundamentos e Prática Profissional em Estética",
+    "Professor de Psicologia: Processos Psicossociais e Desenvolvimento Humano",
+    "Professor de Psicologia: Educação e Processos de Aprendizagem",
+    "Professor de Psicologia: Trabalho, Organizações e Orientação Profissional",
+    "Professor de Psicologia: Avaliação e Intervenção Psicológica",
+    "Professor de Fisioterapia: Musculoesquelética e Funcional",
+    "Professor de Fisioterapia: Cardiorrespiratória e Hospitalar",
+    "Professor de Fisioterapia: Neurológica e Saúde da Mulher",
+    "Professor de Fisioterapia: Saúde Coletiva e Promoção da Saúde",
+    "Professor de Ciência e Tecnologia de Alimentos",
+    "Professor de Qualidade e Segurança dos Alimentos",
+    "Professor de Nutrição Humana e Dietética",
+    "Professor de Fundamentos, Educação e Prática Profissional na Nutrição",
+    "Professor de Gestão de Unidades de Alimentação e Nutrição",
+    "Professor de Educação, Sociedade e Fundamentos Educacionais",
+    "Professor de Ensino de Ciências e Práticas Pedagógicas",
+    "Professor de Controladoria, Perícia e Práticas Profissionais",
+    "Professor de Economia, Pensamento Econômico e Análise de Conjuntura",
+    "Professor de Relações Internacionais e Comércio Exterior",
+    "Professor de Computação: Sistemas Computacionais",
+    "Professor de Computação: Engenharia de Software",
+    "Professor de Computação: Desenvolvimento de Software",
+    "Professor de Computação: Segurança Computacional",
+    "Professor de Computação: IA e Dados",
+    "Professor de Computação: Gestão e Governança da TI",
+    "Professor de Engenharia: Produção, Processos e Qualidade",
+    "Professor de Engenharia: Automação, Elétrica e Sistemas Industriais",
+    "Professor de Engenharia: Materiais, Segurança e Sustentabilidade",
+    "Professor de Politécnica: Gestão de Projetos",
+    "Professor de Politécnica: Fundamentos Físicos",
+    "Professor de Educação Física: Práticas Pedagógicas e Currículo",
+    "Professor de Educação Física: Esporte e Metodologia do Treinamento",
+    "Professor de Educação Física: Atividades Corporais e Expressivas",
+    "Professor de Educação Física: Atividade Física e Promoção da Saúde",
+    "Professor de Educação Física: Motricidade e Desenvolvimento Humano",
+    "Professor de Educação Física: Bases Biológicas do Movimento",
+    "Professor de Educação Física: Inclusão e Educação Física Adaptada",
+    "Professor de Educação Física: Gestão e Políticas do Esporte e da Educação",
+    "Professor de Enfermagem: Fundamentos e Processo de Cuidar",
+    "Professor de Enfermagem: Saúde do Adulto e do Idoso",
+    "Professor de Enfermagem: Urgência, Emergência e Terapia Intensiva",
+    "Professor de Enfermagem: Saúde da Mulher, Criança e Adolescente",
+    "Professor de Enfermagem: Saúde Mental e Relações Terapêuticas",
+    "Professor de Enfermagem: Saúde Coletiva e da Família",
+    "Professor de Enfermagem: Gestão, Educação e Pesquisa",
+    "Professor de Farmácia: Tecnologia, Qualidade e Produção",
+    "Professor de Farmácia: Assistência, Clínica e Gestão",
+    "Professor de Farmácia: Produtos Naturais e Terapias Integrativas",
+    "Professor de Odontologia: Bases Morfológicas e Biológicas",
+    "Professor de Odontologia: Microbiologia, Imunologia e Patologia",
+    "Professor de Odontologia: Clínica Odontológica Integrada",
+    "Professor de Odontologia: Saúde Coletiva, Ética e Legislação",
+    "Professor de Criação Visual, Design e Direção de Arte",
+    "Professor de Audiovisual, Produção e Tecnologias de Conteúdo",
+    "Professor de Jogos Digitais, Programação e Tecnologias Interativas",
+    "Professor de Narrativas, Linguagem e Produção de Conteúdo",
+    "Professor de Comunicação Estratégica",
+    "Professor de Fotografia e Motion",
+    "Professor de Cirurgia Geral",
+    "Professor de Medicina Geral de Família e Comunidade e Saúde Coletiva",
+    "Professor Médico Generalista",
+    "Professor de Ginecologia e Obstetrícia",
+    "Professor de Pediatria",
+    "Professor de Psiquiatria",
+    "Professor de Clínica Médica",
+    "Professor de Otorrinolaringologia",
+    "Professor de Cardiologia",
+    "Professor de Patologia",
+    "Professor de Nefrologia",
+    "Professor de Radiologia",
+    "Professor de Pneumologia",
+    "Professor de Urologia",
+    "Professor Médico em Medicina Intensiva",
+    "Professor de Reumatologia",
+    "Professor de Anestesiologia",
+    "Professor de Oftalmologia",
+    "Professor de Medicina Paliativa",
+    "Professor de Ortopedia",
+    "Professor de Neonatologia",
+    "Professor de Clínica Veterinária de Pequenos Animais",
+    "Professor de Cirurgia Veterinária",
+    "Professor de Anestesiologia Veterinária",
+    "Professor de Animais Silvestres e Saúde da Fauna",
+    "Professor de Ciências Morfológicas e Bases Biológicas",
+    "Professor de Produção, Reprodução e Nutrição Animal",
+    "Professor de Diagnóstico por Imagem",
+    "Professor de Farmacologia"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 03/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "24/01/2027",
+   "regime": "CLT (Celetista)",
+   "beneficios": "Auxílio Alimentação de São Caetano do Sul ou doadores de medula óssea em entidade reconhecida poderão solicitar is",
+   "beneficios_total": 0.0,
+   "jornada": "Consultar edital",
+   "isencao": "Candidatos cadastrados no Programa de Auxílio Alimentação de São Caetano do Sul ou doadores de medula óssea em entidade reconhecida poderão solicitar isenção das 10h de 10 de dezembro de 2026 às 17h de 11 de dezembro de 2026.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Avaliação Psicológica",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "São Caetano do Sul",
+   "banca": "Instituto Mais",
+   "data_prova": "24/01/2027",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios": null,
+   "isencao": "Taxa de inscrição no valor de R$ 120,00. Isenção disponível para candidatos cadastrados no Programa de Auxílio Alimentação de São Caetano do Sul ou doadores de medula óssea em entidade reconhecida.",
+   "jornada_geral": "Definida pela grade de aulas fixada pela Reitoria, com atividades diurnas, noturnas e aos sábados.",
+   "resumo_conteudo_fisio": [
+    "Musculoesquelética e Funcional",
+    "Cardiorrespiratória e Hospitalar",
+    "Neurológica e Saúde da Mulher",
+    "Saúde Coletiva e Promoção da Saúde"
+   ],
+   "cargos": [
+    {
+     "nome": "Professor de Ciências Humanas e Ciências Sociais",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Matemática",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Estatística e Bioestatística",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Psicologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Bioquímica, Farmacologia e Fundamentos Farmacológicos",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Tecnologia Farmacêutica e Cosmética, Farmacologia e Cosmetologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fundamentos em Análises Clínicas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Anatomia Humana e Bases Morfofuncionais",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Língua Portuguesa",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Direito Tributário",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Estética Facial",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Estética Corporal",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Estética Capilar e Tricologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Dermatologia, Disfunções e Patologias Estéticas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Saúde, Nutrição e Hábitos de Vida Estética",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Estética Visagismo e Maquiagem",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fundamentos e Prática Profissional em Estética",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Psicologia: Processos Psicossociais e Desenvolvimento Humano",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Psicologia: Educação e Processos de Aprendizagem",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Psicologia: Trabalho, Organizações e Orientação Profissional",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Psicologia: Avaliação e Intervenção Psicológica",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fisioterapia: Musculoesquelética e Funcional",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fisioterapia: Cardiorrespiratória e Hospitalar",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fisioterapia: Neurológica e Saúde da Mulher",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fisioterapia: Saúde Coletiva e Promoção da Saúde",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Ciência e Tecnologia de Alimentos",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Qualidade e Segurança dos Alimentos",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Nutrição Humana e Dietética",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fundamentos, Educação e Prática Profissional na Nutrição",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Gestão de Unidades de Alimentação e Nutrição",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação, Sociedade e Fundamentos Educacionais",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Ensino de Ciências e Práticas Pedagógicas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Controladoria, Perícia e Práticas Profissionais",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Economia, Pensamento Econômico e Análise de Conjuntura",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Relações Internacionais e Comércio Exterior",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Computação: Sistemas Computacionais",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Computação: Engenharia de Software",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Computação: Desenvolvimento de Software",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Computação: Segurança Computacional",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Computação: IA e Dados",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Computação: Gestão e Governança da TI",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Engenharia: Produção, Processos e Qualidade",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Engenharia: Automação, Elétrica e Sistemas Industriais",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Engenharia: Materiais, Segurança e Sustentabilidade",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Politécnica: Gestão de Projetos",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Politécnica: Fundamentos Físicos",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Práticas Pedagógicas e Currículo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Esporte e Metodologia do Treinamento",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Atividades Corporais e Expressivas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Atividade Física e Promoção da Saúde",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Motricidade e Desenvolvimento Humano",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Bases Biológicas do Movimento",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Inclusão e Educação Física Adaptada",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Educação Física: Gestão e Políticas do Esporte e da Educação",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Enfermagem: Fundamentos e Processo de Cuidar",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Enfermagem: Saúde do Adulto e do Idoso",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Enfermagem: Urgência, Emergência e Terapia Intensiva",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Enfermagem: Saúde da Mulher, Criança e Adolescente",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Enfermagem: Saúde Mental e Relações Terapêuticas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Enfermagem: Saúde Coletiva e da Família",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Enfermagem: Gestão, Educação e Pesquisa",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Farmácia: Tecnologia, Qualidade e Produção",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Farmácia: Assistência, Clínica e Gestão",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Farmácia: Produtos Naturais e Terapias Integrativas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Odontologia: Bases Morfológicas e Biológicas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Odontologia: Microbiologia, Imunologia e Patologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Odontologia: Clínica Odontológica Integrada",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Odontologia: Saúde Coletiva, Ética e Legislação",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Criação Visual, Design e Direção de Arte",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Audiovisual, Produção e Tecnologias de Conteúdo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Jogos Digitais, Programação e Tecnologias Interativas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Narrativas, Linguagem e Produção de Conteúdo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Comunicação Estratégica",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Fotografia e Motion",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Cirurgia Geral",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Medicina Geral de Família e Comunidade e Saúde Coletiva",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor Médico Generalista",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Ginecologia e Obstetrícia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Pediatria",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Psiquiatria",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Clínica Médica",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Otorrinolaringologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Cardiologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Patologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Nefrologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Radiologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Pneumologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Urologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor Médico em Medicina Intensiva",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Reumatologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Anestesiologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Oftalmologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Medicina Paliativa",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Ortopedia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Neonatologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Clínica Veterinária de Pequenos Animais",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Cirurgia Veterinária",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Anestesiologia Veterinária",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Animais Silvestres e Saúde da Fauna",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Ciências Morfológicas e Bases Biológicas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Produção, Reprodução e Nutrição Animal",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Diagnóstico por Imagem",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    },
+    {
+     "nome": "Professor de Farmacologia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 79.58,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Graduação e, conforme a área, pós-graduação e outros requisitos"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
  }
 }
