@@ -23146,5 +23146,42 @@
    "salario_min_texto": 2945.73,
    "salario_max_texto": 3511.9
   }
+ },
+ "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concursos-para-professores-substitutos-em-ilha-solteira": {
+  "first_seen": "2026-12-13",
+  "first_seen_ts": "2026-12-13T22:42:21.875591-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "963a5c4b6381",
+  "fisio_linhas": [],
+  "salario_max_texto": 3511.9,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Edital Nº 292/2026: Professor Substituto na área de Engenharia Mecânica, subárea de conhecimento: Engenharia Térmica (1 vaga)",
+    "Edital Nº 287/2026: Professor Substituto na área de Educação, subárea de conhecimento: Ensino-Aprendizagem (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 292/2026",
+    "EDITAL Nº 287/2026",
+    "COMUNICADO Nº 24/2026-STGP - PRORROGAÇÃO DO EDITAL Nº 287/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Vale-alimentação no valor de R$ 2.000,02.",
+   "beneficios_total": 2000.02,
+   "jornada": "Consultar edital",
+   "isencao": "A taxa de inscrição é de R$ 209,00. (Hipóteses de isenção/redução: consultar edital — geralmente CadÚnico/baixa renda ou doadores de sangue/medula).",
+   "taxa_inscricao": "R$ 209,00",
+   "taxa_min": 209.0,
+   "taxa_max": 209.0,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {},
+   "faixa_salarial": "R$ 2.106,04 a R$ 3.511,90",
+   "salario_min_texto": 2106.04,
+   "salario_max_texto": 3511.9
+  }
  }
 }
