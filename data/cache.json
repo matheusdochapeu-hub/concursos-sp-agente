@@ -883,394 +883,6 @@
    "etapas_prova": "Prova Objetiva"
   }
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-leme-sp-abre-concurso-publico-com-salarios-de-ate-13359": {
-  "first_seen": "2026-10-29",
-  "first_seen_ts": "2026-10-29T13:50:32.961533-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "1b0444fdedda",
-  "fisio_linhas": [],
-  "salario_max_texto": 13359.44,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Operador de Serviços Públicos - Lavador (1 vaga)",
-    "Operador de Serviços Públicos - Servente de Pedreiro (1 vaga)",
-    "Oficial de Manutenção (1 vaga)",
-    "Oficial de Manutenção - Borracheiro (1 vaga)",
-    "Oficial de Manutenção - Eletricista (1 vaga)",
-    "Oficial de Manutenção - Encanador (1 vaga)",
-    "Oficial de Manutenção - Operador de Motosserra (1 vaga)",
-    "Oficial de Manutenção - Pedreiro (1 vaga)",
-    "Oficial de Manutenção - Podador (1 vaga)",
-    "Oficial de Manutenção - Serralheiro (1 vaga)",
-    "Operador de Máquinas (1 vaga)",
-    "Tratador de Animais (1 vaga)",
-    "Tratorista (1 vaga)",
-    "Técnico em Enfermagem - Saúde da Família (1 vaga)",
-    "Técnico em Enfermagem (1 vaga)",
-    "Técnico em Segurança do Trabalho (1 vaga)",
-    "Topógrafo (1 vaga)",
-    "Advogado do SUAS (1 vaga)",
-    "Analista de Tecnologia da Informação (1 vaga)",
-    "Biólogo (1 vaga)",
-    "Biomédico (1 vaga)",
-    "Enfermeiro (180 horas) (1 vaga)",
-    "Engenheiro Agrimensor (1 vaga)",
-    "Engenheiro de Segurança do Trabalho (CR)",
-    "Fiscal de Rendas (1 vaga)",
-    "Médico do Trabalho (1 vaga)",
-    "Médico Horista (CR)",
-    "Médico Horista Ginecologista e Obstetra (1 vaga)",
-    "Médico Horista Oftalmologista (CR)",
-    "Médico Horista Psiquiatra Infantil (1 vaga)",
-    "Médico Psiquiatra de CAPS (1 vaga)",
-    "Médico Sanitarista (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 02/2026"
-   ],
-   "link_banca": "https://www.leme.sp.gov.br/",
-   "nome_banca": "Município de Leme",
-   "data_prova": "20/12/2026",
-   "regime": "Consultar edital",
-   "beneficios": "Vale-alimentação de R$ 417,04.",
-   "jornada": "20 a 40 horas semanais",
-   "isencao": "Poderão solicitar isenção, de 30 de outubro de 2026 a 4 de novembro de 2026, candidatos que se enquadrem nos requisitos estabelecidos no edital.",
-   "faixa_salarial": "R$ 2.065,11 a R$ 13.359,44",
-   "salario_min_texto": 2065.11,
-   "salario_max_texto": 13359.44,
-   "cargos_salarios": {
-    "operador de servicos publicos lavador": 2065.11,
-    "operador de servicos publicos servente de pedreiro": 2065.11,
-    "oficial de manutencao eletricista": 2065.11,
-    "oficial de manutencao encanador": 2065.11,
-    "oficial de manutencao operador de motosserra": 2065.11,
-    "oficial de manutencao pedreiro": 2065.11,
-    "operador de maquinas": 2065.11,
-    "tratorista": 2065.11,
-    "advogado do suas": 13359.44,
-    "analista de tecnologia da informacao": 13359.44,
-    "biomedico": 13359.44,
-    "engenheiro agrimensor": 13359.44,
-    "engenheiro de seguranca do trabalho": 13359.44,
-    "fiscal de rendas": 13359.44,
-    "medico do trabalho": 13359.44,
-    "medico horista": 13359.44,
-    "medico horista ginecologista e obstetra": 13359.44,
-    "medico horista oftalmologista": 13359.44,
-    "medico horista psiquiatra infantil": 13359.44,
-    "medico psiquiatra de caps": 13359.44,
-    "medico sanitarista": 13359.44
-   },
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "beneficios_total": 417.04,
-   "etapas_prova": "Prova Objetiva"
-  },
-  "ia": {
-   "cidade": "Leme",
-   "banca": "INDEPAC",
-   "data_prova": "20/12/2026",
-   "regime_geral": null,
-   "beneficios": "Vale-alimentação de R$ 417,04",
-   "isencao": "Taxas de inscrição variam de R$ 32,00 a R$ 80,00. Solicitação de isenção de 30/10/2026 a 04/11/2026 para candidatos que se enquadrem nos requisitos do edital.",
-   "jornada_geral": "20 a 40 horas semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Operador de Serviços Públicos - Lavador",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino alfabetizado"
-    },
-    {
-     "nome": "Operador de Serviços Públicos - Servente de Pedreiro",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino alfabetizado"
-    },
-    {
-     "nome": "Oficial de Manutenção",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Oficial de Manutenção - Borracheiro",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Oficial de Manutenção - Eletricista",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Oficial de Manutenção - Encanador",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Oficial de Manutenção - Operador de Motosserra",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Oficial de Manutenção - Pedreiro",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Oficial de Manutenção - Podador",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Oficial de Manutenção - Serralheiro",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Operador de Máquinas",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Tratador de Animais",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Tratorista",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino fundamental"
-    },
-    {
-     "nome": "Técnico em Enfermagem - Saúde da Família",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino médio e técnico em Enfermagem"
-    },
-    {
-     "nome": "Técnico em Enfermagem",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino médio e técnico em Enfermagem"
-    },
-    {
-     "nome": "Técnico em Segurança do Trabalho",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino médio e técnico em Segurança do Trabalho"
-    },
-    {
-     "nome": "Topógrafo",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino médio/técnico"
-    },
-    {
-     "nome": "Advogado do SUAS",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Direito e registro no órgão competente"
-    },
-    {
-     "nome": "Analista de Tecnologia da Informação",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior na área de TI"
-    },
-    {
-     "nome": "Biólogo",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Biologia e registro no conselho"
-    },
-    {
-     "nome": "Biomédico",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Biomedicina e registro no conselho"
-    },
-    {
-     "nome": "Enfermeiro (180 horas)",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "180 horas mensais",
-     "regime": null,
-     "requisitos": "Ensino superior em Enfermagem e registro no conselho"
-    },
-    {
-     "nome": "Engenheiro Agrimensor",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Engenharia Agrimensura e registro no CREA"
-    },
-    {
-     "nome": "Engenheiro de Segurança do Trabalho",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior com especialização em Engenharia de Segurança do Trabalho"
-    },
-    {
-     "nome": "Fiscal de Rendas",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior"
-    },
-    {
-     "nome": "Médico do Trabalho",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Medicina com especialização em Medicina do Trabalho"
-    },
-    {
-     "nome": "Médico Horista",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "4 a 20 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Medicina e registro no CRM"
-    },
-    {
-     "nome": "Médico Horista Ginecologista e Obstetra",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "4 a 20 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Medicina com especialidade e CRM"
-    },
-    {
-     "nome": "Médico Horista Oftalmologista",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null,
-     "carga_horaria": "4 a 20 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Medicina com especialidade e CRM"
-    },
-    {
-     "nome": "Médico Horista Psiquiatra Infantil",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "4 a 20 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Medicina com especialidade e CRM"
-    },
-    {
-     "nome": "Médico Psiquiatra de CAPS",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Medicina com especialidade em Psiquiatria e CRM"
-    },
-    {
-     "nome": "Médico Sanitarista",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": "20 a 40 horas semanais",
-     "regime": null,
-     "requisitos": "Ensino superior em Medicina e registro no CRM"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
- },
  "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-para-professor-titular-na-faculdade-de-medicina-de-botucatu-sp": {
   "first_seen": "2026-10-29",
   "first_seen_ts": "2026-10-29T13:50:32.961533-03:00",
@@ -1338,96 +950,6 @@
    "beneficios_total": 0.0,
    "etapas_prova": "Prova Objetiva"
   }
- },
- "https://www.pciconcursos.com.br/noticias/iprejun-de-jundiai-sp-abre-concurso-publico-com-salarios-de-ate-15123": {
-  "first_seen": "2026-11-03",
-  "first_seen_ts": "2026-11-03T14:41:05.874969-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "d6998deaf31a",
-  "fisio_linhas": [],
-  "salario_max_texto": 15123.99,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Assistente de Administração (1 vaga)",
-    "Analista de Planejamento, Gestão e Orçamento - Ciências Contábeis (1 vaga)",
-    "Analista de Planejamento, Gestão e Orçamento - Direito (1 vaga)",
-    "Analista de Planejamento, Gestão e Orçamento - Informática (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 015"
-   ],
-   "link_banca": "https://www.iprejun.sp.gov.br/",
-   "nome_banca": "Instituto de Previdência do Município de Jundiaí (IPREJUN)",
-   "data_prova": "21/02/2027",
-   "regime": "Estatutário",
-   "beneficios": "Auxílio-transporte de R$ 492,00 e auxílio-alimentação de R$ 1.300,00.",
-   "beneficios_total": 1792.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {
-    "analista de planejamento gestao e orcamento ciencias contabeis": 15123.99,
-    "analista de planejamento gestao e orcamento direito": 15123.99,
-    "analista de planejamento gestao e orcamento informatica": 15123.99
-   },
-   "faixa_salarial": "R$ 4.199,87 a R$ 15.123,99",
-   "salario_min_texto": 4199.87,
-   "salario_max_texto": 15123.99
-  },
-  "ia": {
-   "cidade": "Jundiaí",
-   "banca": "VUNESP",
-   "data_prova": "21/02/2027",
-   "regime_geral": "Estatutário",
-   "beneficios": "Auxílio-transporte de R$ 492,00 e auxílio-alimentação de R$ 1.300,00",
-   "isencao": "Taxa de R$ 80,00 para nível médio e de R$ 115,00 para nível superior. Ver edital para regras de isenção.",
-   "jornada_geral": "40h semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Assistente de Administração",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": 4199.87,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio completo"
-    },
-    {
-     "nome": "Analista de Planejamento, Gestão e Orçamento - Ciências Contábeis",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": 15123.99,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Ciências Contábeis"
-    },
-    {
-     "nome": "Analista de Planejamento, Gestão e Orçamento - Direito",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": 15123.99,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Direito"
-    },
-    {
-     "nome": "Analista de Planejamento, Gestão e Orçamento - Informática",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": 15123.99,
-     "carga_horaria": "40h semanais",
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Informática"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
  },
  "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-para-professor-titular-na-faculdade-de-filosofia-e-ciencias-de-marilia-sp": {
   "first_seen": "2026-11-03",
@@ -4071,75 +3593,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-vice-diretor-de-escola": {
-  "first_seen": "2026-11-16",
-  "first_seen_ts": "2026-11-16T17:16:10.886294-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "e8304062e4ae",
-  "fisio_linhas": [],
-  "salario_max_texto": 6020.35,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Vice-Diretor de Escola (2 vagas e cadastro de reserva)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 08/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "17/01/2027",
-   "regime": "Estatutário",
-   "beneficios": "Auxílio-alimentação e gratificação por complexidade, com seleção realizada por meio de provas e títulos · Vale-alimentação de R$ 650,00 e gratificação por complexidade de R$ 1.000,00, R$ 1.500,00 ou R$ 2.000,00, confo",
-   "beneficios_total": 3650.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Pedidos de isenção poderão ser feitos no mesmo site, das 10h de 16 de novembro de 2026 às 17h de 17 de novembro de 2026, por candidatos elegíveis inscritos no CadÚnico, doadores de sangue e pessoas com deficiência.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
- "https://www.pciconcursos.com.br/noticias/unesp-revoga-concurso-publico-para-professor-substituto-em-botucatu": {
-  "first_seen": "2026-11-16",
-  "first_seen_ts": "2026-11-16T17:16:10.886294-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "0ea6c1436a7d",
-  "fisio_linhas": [],
-  "salario_max_texto": null,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Professor Substituto na área de Zoologia, subárea de Zoologia Aplicada (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 820/2026",
-    "REVOGAÇÃO DO EDITAL Nº 820/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Processo Seletivo / Temporário",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "Consultar edital",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/unesp-abre-vaga-para-professor-substituto-de-matematica-no-campus-de-botucatu-sp": {
   "first_seen": "2026-11-16",
   "first_seen_ts": "2026-11-16T17:16:10.886294-03:00",
@@ -4256,43 +3709,6 @@
    "faixa_salarial": "Consultar edital",
    "salario_min_texto": null,
    "salario_max_texto": null
-  }
- },
- "https://www.pciconcursos.com.br/noticias/unesp-abre-tres-concursos-publicos-para-professores-substitutos-em-rio-claro": {
-  "first_seen": "2026-11-17",
-  "first_seen_ts": "2026-11-17T16:03:44.004533-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "3565f9aad402",
-  "fisio_linhas": [],
-  "salario_max_texto": 3511.9,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Edital Nº 237/2026: Professor Substituto na área de Ciência da Computação, subárea de conhecimento: Sistemas de Computação, nas disciplinas de Desenvolvimento de Software para Web e Gerenciamento de Projetos (1 vaga)",
-    "Edital Nº 236/2026: Professor Substituto na área de Matemática, subárea de conhecimento: Matemática Aplicada, nas disciplinas de Introdução à Ciência da Computação, Cálculo Numérico e Computação Básica (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 238/2026",
-    "EDITAL Nº 237/2026",
-    "EDITAL Nº 236/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Consultar edital",
-   "beneficios": "Vale-alimentação no valor de R$ 2.000,02.",
-   "beneficios_total": 2000.02,
-   "jornada": "12 horas semanais",
-   "isencao": "A taxa de inscrição é de R$ 209,00. (Hipóteses de isenção/redução: consultar edital — geralmente CadÚnico/baixa renda ou doadores de sangue/medula).",
-   "taxa_inscricao": "R$ 209,00",
-   "taxa_min": 209.0,
-   "taxa_max": 209.0,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {},
-   "faixa_salarial": "R$ 2.106,04 a R$ 3.511,90",
-   "salario_min_texto": 2106.04,
-   "salario_max_texto": 3511.9
   }
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-cravinhos-sp-abre-processo-seletivo-para-professores": {
@@ -6382,116 +5798,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-grande-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-10788": {
-  "first_seen": "2026-11-24",
-  "first_seen_ts": "2026-11-24T17:35:46.814976-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "367f2b92778c",
-  "fisio_linhas": [],
-  "salario_max_texto": 10788.32,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Assistente Administrativo (1 vaga)",
-    "Contador (1 vaga)",
-    "Médico Ginecologista e Obstetra (cadastro de reserva)",
-    "Médico Neuropediatra (cadastro de reserva)",
-    "Professor de Educação Especial (cadastro de reserva)",
-    "Terapeuta Ocupacional (cadastro de reserva)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 002/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "24/01/2027",
-   "regime": "Consultar edital",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "15 a 40 horas semanais",
-   "isencao": "Candidatos inscritos no Cadastro Único, doadores de medula óssea e doadores de sangue que atendam aos requisitos do edital poderão solicitar isenção de 30 de novembro de 2026 a 2 de dezembro de 2026, pelo mesmo site.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
-   "cargos_salarios": {
-    "contador": 10788.32,
-    "medico ginecologista e obstetra": 10788.32,
-    "medico neuropediatra": 10788.32
-   },
-   "faixa_salarial": "R$ 2.342,17 a R$ 10.788,32",
-   "salario_min_texto": 2342.17,
-   "salario_max_texto": 10788.32
-  },
-  "ia": {
-   "cidade": "Vargem Grande do Sul",
-   "banca": "Aplicativa",
-   "data_prova": "24/01/2027",
-   "regime_geral": "Estatutário",
-   "beneficios": null,
-   "isencao": "Taxas de R$ 60,00 para nível médio e R$ 80,00 para nível superior. Isenção disponível para inscritos no Cadastro Único, doadores de medula óssea e doadores de sangue que atendam aos requisitos.",
-   "jornada_geral": "15 a 40 horas semanais",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Assistente Administrativo",
-     "escolaridade": "medio",
-     "vagas": "1 vaga",
-     "salario": 2342.17,
-     "carga_horaria": null,
-     "regime": "Estatutário",
-     "requisitos": "Ensino médio"
-    },
-    {
-     "nome": "Contador",
-     "escolaridade": "superior",
-     "vagas": "1 vaga",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Ciências Contábeis e registro no conselho de classe"
-    },
-    {
-     "nome": "Médico Ginecologista e Obstetra",
-     "escolaridade": "superior",
-     "vagas": "cadastro de reserva",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Medicina, especialização na área e registro no CRM"
-    },
-    {
-     "nome": "Médico Neuropediatra",
-     "escolaridade": "superior",
-     "vagas": "cadastro de reserva",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Medicina, especialização na área e registro no CRM"
-    },
-    {
-     "nome": "Professor de Educação Especial",
-     "escolaridade": "superior",
-     "vagas": "cadastro de reserva",
-     "salario": null,
-     "carga_horaria": null,
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior com habilitação específica na área"
-    },
-    {
-     "nome": "Terapeuta Ocupacional",
-     "escolaridade": "superior",
-     "vagas": "cadastro de reserva",
-     "salario": 10788.32,
-     "carga_horaria": null,
-     "regime": "Estatutário",
-     "requisitos": "Ensino superior em Terapia Ocupacional e registro no conselho de classe"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapecerica-da-serra-sp-abre-concurso-publico-para-pedreiro": {
   "first_seen": "2026-11-24",
   "first_seen_ts": "2026-11-24T17:35:46.814976-03:00",
@@ -6601,72 +5907,6 @@
    "salario_min_texto": null,
    "salario_max_texto": null
   }
- },
- "https://www.pciconcursos.com.br/noticias/uscs-sp-abre-concurso-publico-para-cadastro-de-reserva-de-professores-do-ensino-medio-e-tecnico": {
-  "first_seen": "2026-11-24",
-  "first_seen_ts": "2026-11-24T17:35:46.814976-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "3206d0f95221",
-  "fisio_linhas": [],
-  "salario_max_texto": null,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Professor de Ensino Médio e Técnico: Língua Inglesa (cadastro de reserva de até 5 candidatos)",
-    "Professor de Ensino Médio e Técnico: Sociologia (cadastro de reserva de até 5 candidatos)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 02/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "24/01/2027",
-   "regime": "Consultar edital",
-   "beneficios": "Auxílio Alimentação de São Caetano do Sul ou doadores de medula óssea em entidade reconhecida poderão solicitar is · Cesta básica",
-   "beneficios_total": 0.0,
-   "jornada": "Consultar edital",
-   "isencao": "Candidatos inscritos no Programa de Auxílio Alimentação de São Caetano do Sul ou doadores de medula óssea em entidade reconhecida poderão solicitar isenção entre os dias 18 e 19 de novembro de 2026.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  },
-  "ia": {
-   "cidade": "São Caetano do Sul",
-   "banca": "Instituto Mais",
-   "data_prova": "24/01/2027",
-   "regime_geral": "CLT (Celetista)",
-   "beneficios": "Ajuda de custo de R$ 264,14 para transporte e de R$ 324,89 para cesta básica",
-   "isencao": "Taxa de inscrição de R$ 108,00. Isenção para candidatos inscritos no Programa de Auxílio Alimentação de São Caetano do Sul ou doadores de medula óssea em entidade reconhecida, com solicitação entre 18 e 19 de novembro de 2026.",
-   "jornada_geral": "Horas-aula",
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Professor de Ensino Médio e Técnico: Língua Inglesa",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 27.0,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Licenciatura plena na área correspondente (Língua Inglesa)"
-    },
-    {
-     "nome": "Professor de Ensino Médio e Técnico: Sociologia",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 27.0,
-     "carga_horaria": null,
-     "regime": "CLT (Celetista)",
-     "requisitos": "Licenciatura plena na área correspondente (Sociologia)"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
  },
  "https://www.pciconcursos.com.br/noticias/coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692": {
   "first_seen": "2026-11-25",
@@ -8112,40 +7352,6 @@
    "salario_max_texto": 3333.55
   }
  },
- "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-substituto-de-geociencias-em-rio-claro": {
-  "first_seen": "2026-11-26",
-  "first_seen_ts": "2026-11-26T16:29:50.700903-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "4c227d6942aa",
-  "fisio_linhas": [],
-  "salario_max_texto": 3511.9,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Professor Substituto na área de Geociências, subárea Geologia, nas disciplinas Paleobiologia, Paleoecologia e Geologia (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 242/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Auxílio-alimentação de R$ 2.000,02. · Vale-alimentação de R$ 2.000,02.",
-   "beneficios_total": 2000.02,
-   "jornada": "12 horas semanais",
-   "isencao": "Candidatos que atendam aos requisitos do edital poderão solicitar redução de 50% da taxa nos cinco primeiros dias do período de inscrições.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-doutor-em-sistemas-de-informacao": {
   "first_seen": "2026-11-26",
   "first_seen_ts": "2026-11-26T16:29:50.700903-03:00",
@@ -8810,45 +8016,6 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "cargos_salarios": {
     "to": 5130.63
-   },
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
- "https://www.pciconcursos.com.br/noticias/unesp-sao-joao-da-boa-vista-sp-abre-concurso-para-professor-substituto-em-engenharia-eletrica": {
-  "first_seen": "2026-11-27",
-  "first_seen_ts": "2026-11-27T16:25:14.388151-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "02ed82f1620b",
-  "fisio_linhas": [],
-  "salario_max_texto": 3511.9,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Professor Substituto na área de Engenharia Elétrica, subárea de Telecomunicações (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 102/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Auxílio-alimentação de R$ 2.000,02 para jornada semanal de 12 horas sob regime CLT · Vale-alimentação de R$ 2.000,02.",
-   "beneficios_total": 2000.02,
-   "jornada": "12 horas semanais",
-   "isencao": "Candidatos que atendam aos requisitos do edital poderão solicitar redução de 50% da taxa nos cinco primeiros dias do período de inscrições.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
-   "cargos_salarios": {
-    "a referencia ms 2": 2106.04,
-    "doutorado": 2945.73,
-    "professor substituto em engenharia eletrica oportunidade exig": 3511.9,
-    "ti": 2945.73
    },
    "faixa_salarial": "Consultar edital",
    "salario_min_texto": null,
@@ -15156,44 +14323,6 @@
    "salario_max_texto": null
   }
  },
- "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-vaga-para-fonoaudiologo-com-salario-de-2923": {
-  "first_seen": "2026-12-05",
-  "first_seen_ts": "2026-12-05T15:43:57.875714-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "a29194c42415",
-  "fisio_linhas": [],
-  "salario_max_texto": 2923.97,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Fonoaudiólogo (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 332/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "17/12/2026",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Vale-transporte ou vale-combustível",
-   "beneficios_total": 0.0,
-   "jornada": "20 horas semanais",
-   "isencao": "Não haverá isenção da taxa.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {
-    "fonoaudiologo": 2923.97,
-    "fo": 2923.97,
-    "profissionais de nivel superior interessados em a": 2923.97
-   },
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-charqueada-sp-abre-concurso-publico-com-vaga-para-educador-social": {
   "first_seen": "2026-12-05",
   "first_seen_ts": "2026-12-05T15:43:57.875714-03:00",
@@ -19802,43 +18931,6 @@
    "salario_max_texto": null
   }
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-vagas-para-operador-de-maquina-com-salario-de-3242": {
-  "first_seen": "2026-12-12",
-  "first_seen_ts": "2026-12-12T00:10:30.216967-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "511823c1d3e3",
-  "fisio_linhas": [],
-  "salario_max_texto": 3242.0,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Operador de máquina (2 vagas)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 010/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Consultar edital",
-   "beneficios": "Vale-alimentação no valor de R$ 750,00 e contratação via CLT · Vale-alimentação de R$ 750,00 por mês",
-   "beneficios_total": 750.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {
-    "operador de maquina": 3242.0,
-    "op": 3242.0
-   },
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-vagas-para-professores-e-psicopedagogo": {
   "first_seen": "2026-12-12",
   "first_seen_ts": "2026-12-12T00:10:30.216967-03:00",
@@ -22748,6 +21840,1353 @@
    "etapas_prova": "Prova Objetiva",
    "cargos_salarios": {
     "pr": 25261.98
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-processo-seletivo-abre-173-vagas-para-sargentos-na-eear": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "1e458f08719a",
+  "fisio_linhas": [],
+  "salario_max_texto": null,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Eletrônica (50 vagas)",
+    "Administração (30 vagas)",
+    "Enfermagem (20 vagas)",
+    "Eletricidade (20 vagas)",
+    "Informática (40 vagas)",
+    "Obras (4 vagas)",
+    "Música, Clarinete Bb (4 vagas)",
+    "Pavimentação (3 vagas)",
+    "Topografia (2 vagas)"
+   ],
+   "arquivos_edital": [
+    "INSTRUÇÕES ESPECÍFICAS PARA O EXAME DE ADMISSÃO AO ESTÁGIO DE ADAPTAÇÃO À GRADUAÇÃO DE SARGENTO DA AERONÁUTICA DO ANO DE 2028"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "11/04/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "Consultar edital",
+   "isencao": "Poderão solicitar isenção, durante o período de inscrição, candidatos inscritos no CadÚnico que sejam membros de família de baixa renda, doadores de medula óssea em entidades reconhecidas pelo Ministério da Saúde e candidatos em situação de hipossuficiência econômica.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação Psicológica",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "Guaratinguetá",
+   "banca": "Comando da Aeronáutica (COMAER)",
+   "data_prova": "11/04/2027",
+   "regime_geral": "Militar",
+   "beneficios": "Alimentação, alojamento, fardamento, assistência médica e odontológica durante o curso",
+   "isencao": "Taxa de inscrição de R$ 100,00. Isenção disponível para inscritos no CadÚnico (membros de família de baixa renda), doadores de medula óssea e candidatos em situação de hipossuficiência econômica.",
+   "jornada_geral": "Regime de internato militar",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Sargento da Aeronáutica - Eletrônica",
+     "escolaridade": "tecnico",
+     "vagas": "50 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Administração",
+     "escolaridade": "tecnico",
+     "vagas": "30 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Enfermagem",
+     "escolaridade": "tecnico",
+     "vagas": "20 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Eletricidade",
+     "escolaridade": "tecnico",
+     "vagas": "20 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Informática",
+     "escolaridade": "tecnico",
+     "vagas": "40 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Obras",
+     "escolaridade": "tecnico",
+     "vagas": "4 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Música, Clarinete Bb",
+     "escolaridade": "medio",
+     "vagas": "4 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo (excetuando exigência de curso técnico para esta especialidade)"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Pavimentação",
+     "escolaridade": "tecnico",
+     "vagas": "3 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    },
+    {
+     "nome": "Sargento da Aeronáutica - Topografia",
+     "escolaridade": "tecnico",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Militar",
+     "requisitos": "Ensino médio completo e curso técnico de nível médio na área"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/conisca-sp-abre-selecao-publica-com-25-vagas-para-niveis-fundamental-medio-tecnico-e-superior": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "ac4ea44fdb0a",
+  "fisio_linhas": [],
+  "salario_max_texto": 5390.02,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Auxiliar de Serviços Gerais (2 vagas)",
+    "Auxiliar de Consultório Dentário (1 vaga)",
+    "Auxiliar de Escritório (3 vagas)",
+    "Auxiliar de Serviços Diversos (2 vagas)",
+    "Motorista (36h) (4 vagas)",
+    "Motorista (40h) (1 vaga)",
+    "Recepcionista (5 vagas)",
+    "Técnico de Enfermagem (4 vagas)",
+    "Enfermeiro (2 vagas)",
+    "Farmacêutico (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 01/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "28/02/2027",
+   "regime": "CLT (Celetista)",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "atuacao em quatro cidades paulistas sob regime celetista": 5390.02,
+    "auxiliar de servicos gerais": 1912.24,
+    "auxiliar de consultorio dentario": 1912.24,
+    "auxiliar de escritorio": 1912.24,
+    "auxiliar de servicos diversos": 1912.24,
+    "motorista": 1912.24,
+    "farmaceutico": 5390.02
+   },
+   "faixa_salarial": "R$ 1.912,24 a R$ 5.390,02",
+   "salario_min_texto": 1912.24,
+   "salario_max_texto": 5390.02
+  },
+  "ia": {
+   "cidade": "Águas de Lindoia, Lindoia, Serra Negra e Socorro",
+   "banca": "INDEPAC",
+   "data_prova": "28/02/2027",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios": null,
+   "isencao": "Taxas de inscrição de R$ 50,00 para ensino fundamental, R$ 65,00 para ensino médio e técnico e R$ 74,00 para ensino superior.",
+   "jornada_geral": "40 horas semanais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Auxiliar de Serviços Gerais",
+     "escolaridade": "fundamental",
+     "vagas": "2 vagas",
+     "salario": 1912.24,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Auxiliar de Consultório Dentário",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio e técnico"
+    },
+    {
+     "nome": "Auxiliar de Escritório",
+     "escolaridade": "medio",
+     "vagas": "3 vagas",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Auxiliar de Serviços Diversos",
+     "escolaridade": "medio",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Motorista (36h)",
+     "escolaridade": "medio",
+     "vagas": "4 vagas",
+     "salario": null,
+     "carga_horaria": "36h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio e CNH compatível"
+    },
+    {
+     "nome": "Motorista (40h)",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio e CNH compatível"
+    },
+    {
+     "nome": "Recepcionista",
+     "escolaridade": "medio",
+     "vagas": "5 vagas",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Técnico de Enfermagem",
+     "escolaridade": "tecnico",
+     "vagas": "4 vagas",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Curso Técnico de Enfermagem e registro no conselho"
+    },
+    {
+     "nome": "Enfermeiro",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Enfermagem e registro no conselho"
+    },
+    {
+     "nome": "Farmacêutico",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": 5390.02,
+     "carga_horaria": "40h semanais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior em Farmácia e registro no conselho"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "6c100c9b4110",
+  "fisio_linhas": [
+   "Fisioterapeuta (1 vaga)"
+  ],
+  "salario_max_texto": 6577.1,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Auxiliar de Enfermagem (1 vaga)",
+    "Copeiro (1 vaga)",
+    "Enfermeiro (1 vaga)",
+    "Fisioterapeuta (1 vaga)",
+    "Técnico Administrativo para atuar na área contábil (1 vaga)",
+    "Técnico de Pesquisa I (1 vaga)",
+    "Médico Clínico Geral para atuar no Hospital Estadual Botucatu (1 vaga)",
+    "Médico Oftalmologista, por prazo determinado (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 338/2026",
+    "EDITAL Nº 335/2026",
+    "EDITAL Nº 336/2026",
+    "EDITAL Nº 337/2026",
+    "EDITAL Nº 358/2026",
+    "EDITAL Nº 359/2026",
+    "EDITAL Nº 360/2026",
+    "EDITAL Nº 361/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "06/01/2027",
+   "regime": "Consultar edital",
+   "beneficios": "Auxílio-alimentação em regime de contratação CLT · Auxílio-alimentação e vale-transporte, desde que o contratado não utilize condução própria · Auxílio-alimentação ou auxílio-refeição e vale-transporte ou vale-combustível",
+   "beneficios_total": 0.0,
+   "jornada": "20 a 40 horas semanais",
+   "isencao": "Não haverá isenção da taxa.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "auxiliar de enfermagem": 1874.36,
+    "fisioterapeuta": 6577.1,
+    "medico clinico geral para atuar no hospital estadual botucatu": 6577.1,
+    "medico oftalmologista por prazo determinado": 6577.1
+   },
+   "faixa_salarial": "R$ 1.874,36 a R$ 6.577,10",
+   "salario_min_texto": 1874.36,
+   "salario_max_texto": 6577.1
+  },
+  "ia": {
+   "cidade": "Bauru e Botucatu",
+   "banca": "FAMESP",
+   "data_prova": "06/01/2027",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios": "Auxílio-alimentação, auxílio-refeição, vale-transporte e vale-combustível conforme o cargo",
+   "isencao": "Taxa de inscrição de R$ 40,00 para Copeiro, R$ 50,00 para Auxiliar de Enfermagem e R$ 110,00 para os demais cargos. Não haverá isenção da taxa.",
+   "jornada_geral": "De 20 a 40 horas semanais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Auxiliar de Enfermagem",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Curso Técnico em Enfermagem e registro no conselho de classe"
+    },
+    {
+     "nome": "Copeiro",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Enfermeiro",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior em Enfermagem e registro no conselho de classe"
+    },
+    {
+     "nome": "Fisioterapeuta",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior em Fisioterapia e registro no conselho de classe"
+    },
+    {
+     "nome": "Técnico Administrativo para atuar na área contábil",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio/técnico com atuação na área contábil"
+    },
+    {
+     "nome": "Técnico de Pesquisa I",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio ou técnico"
+    },
+    {
+     "nome": "Médico Clínico Geral para atuar no Hospital Estadual Botucatu",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior em Medicina e registro no CRM"
+    },
+    {
+     "nome": "Médico Oftalmologista",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino Superior em Medicina com especialização em Oftalmologia e registro no CRM"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-com-salarios-de-ate-4934-em-bauru": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "cbceb2ddf6ca",
+  "fisio_linhas": [],
+  "salario_max_texto": 4934.38,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Médico Neurologista Pediátrico (1 vaga)",
+    "Médico Pneumologista Pediátrico (1 vaga)",
+    "Médico Proctologista (1 vaga)",
+    "Médico Urologista (1 vaga)",
+    "Médico Endocrinologista Adulto (1 vaga)",
+    "Médico Neurologista Adulto (1 vaga)",
+    "Médico Endocrinologia Pediátrica (1 vaga)",
+    "Médico Endocrinologia Adulto (1 vaga)",
+    "Médico Oftalmologista Retina (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 357/2026",
+    "EDITAL Nº 356/2026",
+    "EDITAL Nº 355/2026",
+    "EDITAL Nº 354/2026",
+    "EDITAL Nº 353/2026",
+    "EDITAL Nº 352/2026",
+    "EDITAL Nº 351/2026",
+    "EDITAL Nº 350/2026",
+    "EDITAL Nº 349/2026",
+    "EDITAL Nº 348/2026",
+    "FAMESP 347 PS",
+    "FAMESP 346 PS",
+    "FAMESP 345 PS",
+    "FAMESP 344 PS",
+    "FAMESP 341 PS",
+    "FAMESP 340 PS"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Auxílio-alimentação · Auxílio-alimentação e vale-transporte, este condicionado à não utilização de condução própria",
+   "beneficios_total": 0.0,
+   "jornada": "12 horas semanais",
+   "isencao": "Não haverá isenção da taxa.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "me": 4934.38,
+    "medicos em diversas es": 4934.38
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/fauscs-sp-abre-selecao-para-auxiliar-de-medico-veterinario-com-10-vagas-em-cadastro-reserva": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "4ee0dfb832e3",
+  "fisio_linhas": [],
+  "salario_max_texto": 2601.0,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Auxiliar de Médico Veterinário (10 vagas para cadastro reserva)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 012/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "18/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Vale-refeição diário e transporte · Vale-refeição de R$ 28,00 por dia útil e vale-transporte mediante solicitação, nos termos da convenção colet",
+   "beneficios_total": 616.0,
+   "jornada": "Consultar edital",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "auxiliar de medico veterinario com 10 vagas em cadastro reserva oportunidade para": 2601.0
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-borborema-sp-abre-concurso-com-29-vagas": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "58397b9f8099",
+  "fisio_linhas": [
+   "Fisioterapeuta"
+  ],
+  "salario_max_texto": 16976.47,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Agente de Apoio Operacional",
+    "Borracheiro (1 vaga)",
+    "Coletor de Lixo (1 vaga)",
+    "Condutor de Máquinas (1 vaga)",
+    "Coveiro",
+    "Encanador (1 vaga)",
+    "Entregador/Leiturista",
+    "Motorista",
+    "Padeiro",
+    "Tratorista",
+    "Vigia (1 vaga)",
+    "Agente Administrativo (1 vaga)",
+    "Agente de Apoio Educacional",
+    "Agente de Controle de Vetores (1 vaga)",
+    "Agente Sanitário",
+    "Agente Social",
+    "Almoxarife (1 vaga)",
+    "Atendente de Farmácia (1 vaga)",
+    "Auxiliar de Saúde Bucal (1 vaga)",
+    "Fiscal de Postura Ambiental (1 vaga)",
+    "Lançador",
+    "Técnico de Enfermagem",
+    "Técnico de Enfermagem ESF",
+    "Agente Comunitário de Saúde ESF (EAP Central) (1 vaga)",
+    "Agente Comunitário de Saúde ESF (Jardim Alvorada)",
+    "Agente Comunitário de Saúde ESF (Vila Hermes)",
+    "Agente Comunitário de Saúde ESF (Vila Cristina)",
+    "Guarda Municipal Masculino (2 vagas)",
+    "Guarda Municipal Feminino (2 vagas)",
+    "Técnico em Tecnologia da Informação (1 vaga)",
+    "Arquiteto (1 vaga)",
+    "Assistente Social (1 vaga)",
+    "Cirurgião Dentista (1 vaga)",
+    "Controlador Interno (1 vaga)",
+    "Enfermeiro (1 vaga)",
+    "Engenheiro Civil",
+    "Farmacêutico (1 vaga)",
+    "Fisioterapeuta",
+    "Fiscal de Obras e Postura",
+    "Fonoaudiólogo",
+    "Médico ESF (1 vaga)",
+    "Médico II (1 vaga)",
+    "Médico Veterinário (1 vaga)",
+    "Nutricionista",
+    "Psicólogo (2 vagas)",
+    "Psicopedagogo",
+    "Treinador Desportivo",
+    "Terapeuta Ocupacional",
+    "Enfermeiro ESF",
+    "Auditor Fiscal Tributário Municipal (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 002/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "31/01/2027",
+   "regime": "Estatutário",
+   "beneficios": "Vale-alimentação de R$ 650,00.",
+   "beneficios_total": 650.0,
+   "jornada": "20 a 40 horas semanais",
+   "isencao": "Candidatos amparados pela lei municipal citada no edital poderão solicitar isenção, pela Área do Candidato, de 15 de dezembro de 2026 até às 23h59 de 17 de dezembro de 2026, mediante envio da documentação exigida.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
+   "cargos_salarios": {
+    "tecnico de enfermagem": 2505.47,
+    "tecnico de enfermagem esf": 2505.47,
+    "enfermeiro": 3324.73,
+    "medico esf": 4889.04,
+    "enfermeiro esf": 3324.73,
+    "ni": 1771.6,
+    "agente de apoio operacional": 1771.6,
+    "encanador": 1771.6,
+    "motorista": 1771.6,
+    "tratorista": 1771.6,
+    "vigia": 1771.6,
+    "auxiliar de saude bucal": 1771.6,
+    "fiscal de postura ambiental": 11117.76,
+    "arquiteto": 11117.76,
+    "cirurgiao dentista": 11117.76,
+    "controlador interno": 11117.76,
+    "engenheiro civil": 11117.76,
+    "farmaceutico": 11117.76,
+    "fisioterapeuta": 11117.76,
+    "fiscal de obras e postura": 11117.76,
+    "medico ii": 11117.76,
+    "medico veterinario": 11117.76,
+    "nutricionista": 11117.76,
+    "psicologo": 11117.76,
+    "auditor fiscal tributario municipal": 11117.76
+   },
+   "faixa_salarial": "R$ 1.771,60 a R$ 11.117,76",
+   "salario_min_texto": 1771.6,
+   "salario_max_texto": 11117.76
+  },
+  "ia": {
+   "cidade": "Borborema",
+   "banca": "Associação Brasileira de Concursos Públicos (ABCP)",
+   "data_prova": "31/01/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": "Vale-alimentação de R$ 650,00 para os cargos de nível fundamental.",
+   "isencao": "Taxas de R$ 55,00 para nível fundamental, R$ 75,00 para nível médio e técnico e R$ 95,00 para nível superior. Há possibilidade de isenção para candidatos amparados por lei municipal mediante solicitação no período de 15/12/2026 a 17/12/2026.",
+   "jornada_geral": "De 20 a 40 horas semanais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Agente de Apoio Operacional",
+     "escolaridade": "fundamental",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Borracheiro",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Coletor de Lixo",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Condutor de Máquinas",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Coveiro",
+     "escolaridade": "fundamental",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Encanador",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Entregador/Leiturista",
+     "escolaridade": "fundamental",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Motorista",
+     "escolaridade": "fundamental",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Padeiro",
+     "escolaridade": "fundamental",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Tratorista",
+     "escolaridade": "fundamental",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Vigia",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Agente Administrativo",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente de Apoio Educacional",
+     "escolaridade": "medio",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente de Controle de Vetores",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente Sanitário",
+     "escolaridade": "medio",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente Social",
+     "escolaridade": "medio",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Almoxarife",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Atendente de Farmácia",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Auxiliar de Saúde Bucal",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Curso técnico e registro no conselho"
+    },
+    {
+     "nome": "Fiscal de Postura Ambiental",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Lançador",
+     "escolaridade": "medio",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Técnico de Enfermagem",
+     "escolaridade": "tecnico",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Curso técnico de Enfermagem e registro no conselho"
+    },
+    {
+     "nome": "Técnico de Enfermagem ESF",
+     "escolaridade": "tecnico",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Curso técnico de Enfermagem e registro no conselho"
+    },
+    {
+     "nome": "Agente Comunitário de Saúde ESF (EAP Central)",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente Comunitário de Saúde ESF (Jardim Alvorada)",
+     "escolaridade": "medio",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente Comunitário de Saúde ESF (Vila Hermes)",
+     "escolaridade": "medio",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Agente Comunitário de Saúde ESF (Vila Cristina)",
+     "escolaridade": "medio",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Guarda Municipal Masculino",
+     "escolaridade": "medio",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Guarda Municipal Feminino",
+     "escolaridade": "medio",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Técnico em Tecnologia da Informação",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Curso técnico na área"
+    },
+    {
+     "nome": "Arquiteto",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Arquitetura e registro no conselho"
+    },
+    {
+     "nome": "Assistente Social",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Serviço Social e registro no conselho"
+    },
+    {
+     "nome": "Cirurgião Dentista",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Odontologia e registro no conselho"
+    },
+    {
+     "nome": "Controlador Interno",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Enfermeiro",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Enfermagem e registro no conselho"
+    },
+    {
+     "nome": "Engenheiro Civil",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Engenharia Civil e registro no conselho"
+    },
+    {
+     "nome": "Farmacêutico",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Farmácia e registro no conselho"
+    },
+    {
+     "nome": "Fisioterapeuta",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Fisioterapia e registro no conselho"
+    },
+    {
+     "nome": "Fiscal de Obras e Postura",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Fonoaudiólogo",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Fonoaudiologia e registro no conselho"
+    },
+    {
+     "nome": "Médico ESF",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Medicina e registro no conselho"
+    },
+    {
+     "nome": "Médico II",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Medicina e registro no conselho"
+    },
+    {
+     "nome": "Médico Veterinário",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Medicina Veterinária e registro no conselho"
+    },
+    {
+     "nome": "Nutricionista",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Nutrição e registro no conselho"
+    },
+    {
+     "nome": "Psicólogo",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Psicologia e registro no conselho"
+    },
+    {
+     "nome": "Psicopedagogo",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Treinador Desportivo",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Terapeuta Ocupacional",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Terapia Ocupacional e registro no conselho"
+    },
+    {
+     "nome": "Enfermeiro ESF",
+     "escolaridade": "superior",
+     "vagas": null,
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Enfermagem e registro no conselho"
+    },
+    {
+     "nome": "Auditor Fiscal Tributário Municipal",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-alegre-do-sul-sp-abre-selecao-com-15-vagas-para-professores": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "3020983d2686",
+  "fisio_linhas": [],
+  "salario_max_texto": 2722.95,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I (15 vagas imediatas e 45 em cadastro reserva)",
+    "Professor de Educação Básica II Língua Portuguesa",
+    "Professor de Educação Básica II Ciências",
+    "Professor de Educação Básica II História",
+    "Professor de Educação Básica II Matemática",
+    "Professor de Educação Básica II Geografia",
+    "Professor de Educação Básica II Artes",
+    "Professor de Educação Básica II Inglês",
+    "Professor de Educação Básica II Educação Física"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 002/2026",
+    "CRONOGRAMA DAS ATIVIDADES"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "31/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "30 horas semanais",
+   "isencao": "A isenção poderá ser solicitada em 16 e 17 de dezembro de 2026 por candidatos inscritos no CadÚnico, doadores de medula óssea ou doadores de sangue, conforme os requisitos do edital.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "professores oportuni": 2722.95,
+    "professor de educaca": 2722.95
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-nipoa-sp-abre-concurso-publico-com-salarios-de-ate-5331": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "ecb2b22d6337",
+  "fisio_linhas": [],
+  "salario_max_texto": 5331.62,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Agente Sanitário (1 vaga)",
+    "Guarda Civil Patrimonial Municipal (1 vaga)",
+    "Enfermeiro (1 vaga)",
+    "Técnico de Enfermagem (1 vaga)",
+    "Lixeiro (1 vaga)",
+    "Dentista (1 vaga)",
+    "Professor de Educação Básica Educação Especial (1 vaga)",
+    "Serviços Gerais Masculino (2 vagas)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE ABERTURA DAS INSCRIÇÕES DE CONCURSO PÚBLICO Nº 02/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "21/02/2027",
+   "regime": "Estatutário",
+   "beneficios": "Auxílio-alimentação de até R$ 660,45. A seleção inclui provas objetivas, práticas e avaliação de títulos para carg · Cesta básica alimentar por cartão magnético, no valor de R$ 388,50, que pode chega",
+   "beneficios_total": 660.45,
+   "jornada": "30 horas semanais",
+   "isencao": "Candidatos desempregados ou inscritos no CadÚnico que atendam aos requisitos poderão solicitar isenção pela área do candidato, de 19 a 28 de dezembro de 2026.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "cargos_salarios": {
+    "dentista": 5331.62,
+    "servicos gerais masculino": 1721.41
+   },
+   "faixa_salarial": "R$ 1.721,41 a R$ 5.331,62",
+   "salario_min_texto": 1721.41,
+   "salario_max_texto": 5331.62
+  },
+  "ia": {
+   "cidade": "Nipoã",
+   "banca": "Fênix Concursos",
+   "data_prova": "21/02/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": "Auxílio-alimentação/cesta básica alimentar por cartão magnético no valor de R$ 388,50 podendo chegar a R$ 660,45",
+   "isencao": "Taxas variam de R$ 50,00 a R$ 100,00. Isenção disponível para candidatos desempregados ou inscritos no CadÚnico que atendam aos requisitos.",
+   "jornada_geral": "40 horas semanais (exceto professor com 30 horas semanais)",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Agente Sanitário",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Guarda Civil Patrimonial Municipal",
+     "escolaridade": "medio",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Enfermeiro",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Enfermagem e registro no conselho de classe"
+    },
+    {
+     "nome": "Técnico de Enfermagem",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino técnico em Enfermagem e registro no conselho de classe"
+    },
+    {
+     "nome": "Lixeiro",
+     "escolaridade": "fundamental",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Alfabetização"
+    },
+    {
+     "nome": "Dentista",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Odontologia e registro no conselho de classe"
+    },
+    {
+     "nome": "Professor de Educação Básica Educação Especial",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": "30 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com habilitação específica"
+    },
+    {
+     "nome": "Serviços Gerais Masculino",
+     "escolaridade": "fundamental",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Alfabetização"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/usp-sp-abre-vagas-para-professor-titular-na-faculdade-de-odontologia": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "ff5f94fd11e0",
+  "fisio_linhas": [],
+  "salario_max_texto": 25261.98,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor Titular no Departamento de Prótese (1 vaga)",
+    "Professor Titular no Departamento de Ortodontia e Odontopediatria (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 72/2026",
+    "EDITAL Nº 71/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "Consultar edital",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-para-professor-doutor-em-psicologia-e-psicanalise": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T01:42:56.953465-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "b7c9e639add5",
+  "fisio_linhas": [],
+  "salario_max_texto": 16994.01,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor Doutor, na área de conhecimento de Psicologia e Psicanálise (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO Nº 45/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "professor doutor em psicologia e psicanalise oportunidade exige titulo de doutor para atuacao no departamento de filosofia da educacao e ciencias": 16994.01
    },
    "faixa_salarial": "Consultar edital",
    "salario_min_texto": null,
