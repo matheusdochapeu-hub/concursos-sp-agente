@@ -1,12 +1,12 @@
 {
- "gerado_em": "16/12/2026 01:42",
- "gerado_em_iso": "2026-12-16T01:42:56.953465-03:00",
+ "gerado_em": "16/12/2026 16:51",
+ "gerado_em_iso": "2026-12-16T16:51:19.982102-03:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/sudeste/",
- "total_sp": 179,
- "total_brasil": 756,
+ "total_sp": 189,
+ "total_brasil": 812,
  "ia_ativa": true,
- "novos_ultimas_24h": 22,
- "encerrando_proximos_dias": 43,
+ "novos_ultimas_24h": 19,
+ "encerrando_proximos_dias": 44,
  "fisioterapia": [
   {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil",
@@ -2385,7 +2385,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta (cadastro reserva)"
    ],
@@ -4016,7 +4016,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta"
    ],
@@ -9736,6 +9736,144 @@
    }
   },
   {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373",
+   "orgao": "Prefeitura de Capela do Alto",
+   "titulo": "Prefeitura de Capela do Alto - SP abre processo seletivo para cadastro reserva com salários de até R$ 5.373,98",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "Cadastro reserva até R$ 5.373,98",
+   "cargos_resumo": "Vários Cargos",
+   "niveis": "Médio / Técnico / Superior",
+   "salario_max_listagem": 5373.98,
+   "salario_min_listagem": null,
+   "inscricao_ate": "30/12/2026",
+   "cidade": "Capela do Alto",
+   "lat": -23.4685,
+   "lon": -47.7388,
+   "banca": "GL Consultoria",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373#links",
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "data_prova": "17/01/2027",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "150 a 200 horas mensais",
+   "isencao": "Taxa de inscrição de R$ 30,00 para ensino médio e técnico, e R$ 40,00 para ensino superior.",
+   "faixa_salarial": "R$ 1.652,06 a R$ 5.373,98",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": 30.0,
+   "taxa_max": 40.0,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2026-12-30",
+    "dias_restantes": 14,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 14 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Agente de Controle de Vetores",
+    "Almoxarife",
+    "Monitor",
+    "Monitor de Creche",
+    "Técnico de Imobilização Ortopédica",
+    "Coordenador Pedagógico de Unidade Escolar",
+    "Engenheiro de Segurança do Trabalho",
+    "Farmacêutico",
+    "Professor Adjunto II",
+    "Professor de Educação Básica III Matemática"
+   ],
+   "cargos_salarios": {
+    "ca": 5373.98,
+    "coordenador pedagogico de unidade escolar": 5373.98,
+    "engenheiro de seguranca do trabalho": 5373.98,
+    "farmaceutico": 5373.98,
+    "professor de educacao basica iii matematica": 5373.98
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [
+    {
+     "nome": "Almoxarife / Monitor de Creche / Técnico de Imobilização Ortopédica",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 3200.0,
+     "salario_bruto": 3200.0,
+     "salario_total": 3200.0,
+     "salario_detalhe": "Bruto: R$ 3.200,00 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "escolaridade_tipo": "medio_tecnico",
+     "requisitos": "Exige Ensino Médio completo + Curso Técnico/Profissionalizante específico na área (Almoxarife / Monitor de Creche / Técnico de Imobilização Ortopédica) e registro ativo no respectivo Conselho de Classe (COREN, CFT, CRTR, CRC ou MTE) quando aplicável.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa (GL Consultoria): Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Almoxarife): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "salario_max": 5373.98,
+   "superior_itens": [
+    {
+     "nome": "Coordenador Pedagógico de Unidade Escolar / Engenheiro de Segurança do Trabalho / Farmacêutico / Professor Adjunto II (+1 cargos)",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 5373.98,
+     "salario_bruto": 5373.98,
+     "salario_total": 5373.98,
+     "salario_detalhe": "Bruto: R$ 5.373,98 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Aceita formações diversas: Pedagogia, Licenciatura plena, Engenharia na área do cargo (CREA), Farmácia (CRF), Licenciatura na disciplina (confirmar no edital). Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa (GL Consultoria): Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Coordenador Pedagógico de Unidade Escolar): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Aceita formações diversas: Pedagogia, Licenciatura plena, Engenharia na área do cargo (CREA), Farmácia (CRF), Licenciatura na disciplina (confirmar no edital).",
+   "termos_formacao": [
+    "pedagogia",
+    "licenciatura plena",
+    "engenharia na área do cargo",
+    "farmácia",
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "medio_todos": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/almoxarife-gl-consultoria",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/almoxarife",
+     "url_banca": "https://www.pciconcursos.com.br/provas/gl-consultoria",
+     "cargo_busca": "Almoxarife",
+     "banca_busca": "GL Consultoria",
+     "label_combo": "Almoxarife · GL Consultoria"
+    },
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/coordenador-pedagogico-de-unidade-escolar-gl-consultoria",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/coordenador-pedagogico-de-unidade-escolar",
+     "url_banca": "https://www.pciconcursos.com.br/provas/gl-consultoria",
+     "cargo_busca": "Coordenador Pedagógico de Unidade Escolar",
+     "banca_busca": "GL Consultoria",
+     "label_combo": "Coordenador Pedagógico de Unidade Escolar · GL Consultoria"
+    }
+   }
+  },
+  {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-catigua-sp-abre-concurso-publico-com-salarios-de-ate-14750",
    "orgao": "Prefeitura de Catiguá",
    "titulo": "Prefeitura de Catiguá - SP abre concurso público com salários de até R$ 14.750,00",
@@ -10909,7 +11047,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta (cadastro reserva)"
    ],
@@ -13712,7 +13850,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -13929,7 +14067,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta"
    ],
@@ -16067,7 +16205,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -16104,6 +16242,104 @@
      "cargo_busca": "Motorista",
      "banca_busca": "Todas as Bancas",
      "label_combo": "Motorista"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/famesp-sp-anuncia-7-vagas-e-cadastro-reserva-com-salarios-de-ate-2456-em-bauru",
+   "orgao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
+   "titulo": "FAMESP - SP anuncia 7 vagas e cadastro reserva com salários de até R$ 2.456,27 em Bauru",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "7 vagas até R$ 2.456,27",
+   "cargos_resumo": "Vários Cargos",
+   "niveis": "Médio / Técnico",
+   "salario_max_listagem": 2456.27,
+   "salario_min_listagem": null,
+   "inscricao_ate": "18 a 27/12/2026",
+   "cidade": "Bauru",
+   "lat": -22.3246,
+   "lon": -49.0871,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/famesp-sp-anuncia-7-vagas-e-cadastro-reserva-com-salarios-de-ate-2456-em-bauru#links",
+   "arquivos_edital": [
+    "EDITAL Nº 339/2026",
+    "EDITAL Nº 340/2026",
+    "EDITAL Nº 341/2026",
+    "EDITAL Nº 342/2026",
+    "EDITAL Nº 343/2026",
+    "EDITAL Nº 344/2026",
+    "EDITAL Nº 345/2026"
+   ],
+   "data_prova": "09/01/2027",
+   "regime_geral": "Processo Seletivo / Temporário",
+   "beneficios_gerais": "Auxílio-alimentação e transporte · Auxílio-alimentação e vale-transporte para quem não utiliza condução própria",
+   "jornada_geral": "36 a 40 horas semanais",
+   "isencao": "Não haverá isenção da taxa.",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Prova Prática",
+   "inscricao_status": {
+    "data_fim_iso": "2026-12-27",
+    "dias_restantes": 11,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 11 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Oficial administrativo (1 vaga)",
+    "Técnico de enfermagem (1 vaga)",
+    "Técnico de farmácia (1 vaga)",
+    "Técnico de imobilização ortopédica (1 vaga)"
+   ],
+   "cargos_salarios": {
+    "oficial administrativo": 2099.16,
+    "tecnico de enfermagem": 2236.25,
+    "tecnico de farmacia": 2456.27
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [
+    {
+     "nome": "Técnico de enfermagem / Técnico de farmácia / Técnico de imobilização ortopédica",
+     "vagas": "7 vagas imediatas",
+     "vagas_imediatas": 7,
+     "tem_cr": false,
+     "salario": 2456.27,
+     "salario_bruto": 2456.27,
+     "salario_total": 2456.27,
+     "salario_detalhe": "Bruto: R$ 2.456,27 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "36 a 40 horas semanais",
+     "regime": "Processo Seletivo / Temporário",
+     "escolaridade_tipo": "medio_tecnico",
+     "requisitos": "Exige Ensino Médio completo + Curso Técnico/Profissionalizante específico na área (Técnico de enfermagem / Técnico de farmácia / Técnico de imobilização ortopédica) e registro ativo no respectivo Conselho de Classe (COREN, CFT, CRTR, CRC ou MTE) quando aplicável.",
+     "beneficios": "Auxílio-alimentação e transporte · Auxílio-alimentação e vale-transporte para quem não utiliza condução própria",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Técnico de enfermagem): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "salario_max": 2456.27,
+   "superior_itens": [],
+   "links_provas_map": {
+    "medio_todos": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/tecnico-de-enfermagem",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/tecnico-de-enfermagem",
+     "url_banca": "",
+     "cargo_busca": "Técnico de enfermagem",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Técnico de enfermagem"
     }
    }
   },
@@ -16682,7 +16918,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -16719,6 +16955,168 @@
      "cargo_busca": "Monitor",
      "banca_busca": "Todas as Bancas",
      "label_combo": "Monitor"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
+   "orgao": "Prefeitura de Dracena",
+   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "Vagas até R$ 1.890,84",
+   "cargos_resumo": "Vários Cargos",
+   "niveis": "Fundamental / Médio / Técnico / Superior",
+   "salario_max_listagem": 1890.84,
+   "salario_min_listagem": null,
+   "inscricao_ate": "26/12/2026",
+   "cidade": "Dracena",
+   "lat": -21.4843,
+   "lon": -51.535,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao#links",
+   "arquivos_edital": [
+    "EDITAL Nº 002"
+   ],
+   "data_prova": "17/01/2027",
+   "regime_geral": "Estatutário",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "40 horas semanais",
+   "isencao": "A isenção poderá ser solicitada em 16 e 17 de dezembro de 2026 por candidatos com renda familiar mensal por pessoa de até um salário mínimo, desempregados e mulheres vítimas de violência doméstica e familiar, conforme as condições do edital.",
+   "faixa_salarial": "R$ 1.625,14 a R$ 1.890,84",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2026-12-26",
+    "dias_restantes": 10,
+    "encerrando": true,
+    "encerrada": false,
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+   },
+   "cargos_lista": [
+    "Merendeiro",
+    "Motorista",
+    "Ajudante de Serviços Gerais",
+    "Auxiliar de Desenvolvimento Educacional",
+    "Cuidador de Alunos de Educação Especial",
+    "Monitor de Transporte de Alunos",
+    "PEB I Professor de Classe Especial",
+    "PEB I Professor de Educação Básica EMEI/Creche",
+    "PEB I Professor de Educação Básica I",
+    "PEB I Professor de Pré-Escola I e II",
+    "PEB I Professor de Libras",
+    "PEB II Professor de Educação Básica II Área de Arte",
+    "PEB II Professor de Educação Básica II Área de Ciências",
+    "PEB II Professor de Educação Básica II Área de Educação Física",
+    "PEB II Professor de Educação Básica II Área de Geografia",
+    "PEB II Professor de Educação Básica II Área de História",
+    "PEB II Professor de Educação Básica II Área de Inglês",
+    "PEB II Professor de Educação Básica II Área de Língua Portuguesa",
+    "PEB II Professor de Educação Básica II Área de Matemática",
+    "PEB II Professor de Educação Musical",
+    "PEB II Professor de Informática Educacional",
+    "Professor de EMEI",
+    "PEB I Professor de Hora da Leitura",
+    "PEB I Professor de Acompanhamento Escolar",
+    "PEB II Professor de Dança",
+    "PEB II Professor de Voleibol",
+    "PEB II Professor de Capoeira",
+    "PEB II Professor de Karatê",
+    "PEB II Professor de Natação",
+    "PEB II Professor de Futebol de Campo",
+    "PEB II Professor de Atletismo",
+    "PEB II Professor de Atividades Recreativas",
+    "PEB II Professor de Educação Física (Iniciação Esportiva)",
+    "PEB II Professor de Teatro",
+    "PEB II Professor de Educação Musical (Canto Coral)",
+    "PEB II Professor de Educação Musical (Percussão)",
+    "PEB II Professor de Educação Musical (Sopro)",
+    "PEB II Professor para Curso Técnico em Eletrotécnica e Mecânica",
+    "PEB II Professor de Tênis de Mesa"
+   ],
+   "cargos_salarios": {
+    "cadastro de reserva na educacao est": 1890.84,
+    "motorista": 1625.14,
+    "ajudante de servicos gerais": 1625.14,
+    "auxiliar de desenvolvimento educacional": 1625.14
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [
+    {
+     "nome": "Motorista / Auxiliar de Desenvolvimento Educacional / Monitor de Transporte de Alunos",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 1890.84,
+     "salario_bruto": 1890.84,
+     "salario_total": 1890.84,
+     "salario_detalhe": "Bruto: R$ 1.890,84 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "escolaridade_tipo": "medio",
+     "requisitos": "Exige Ensino Médio completo + Carteira Nacional de Habilitação (CNH) categoria 'D' ou 'E' válida + curso especializado quando aplicável e prova prática de direção.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Motorista): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "salario_max": 1890.84,
+   "superior_itens": [
+    {
+     "nome": "PEB I Professor de Classe Especial / PEB I Professor de Educação Básica EMEI/Creche / PEB I Professor de Educação Básica I / PEB I Professor de Pré-Escola I e II (+28 cargos)",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 1890.84,
+     "salario_bruto": 1890.84,
+     "salario_total": 1890.84,
+     "salario_detalhe": "Bruto: R$ 1.890,84 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (PEB I Professor de Classe Especial): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "medio_todos": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/motorista",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/motorista",
+     "url_banca": "",
+     "cargo_busca": "Motorista",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Motorista"
+    },
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/peb-i-professor-de-classe-especial",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/peb-i-professor-de-classe-especial",
+     "url_banca": "",
+     "cargo_busca": "PEB I Professor de Classe Especial",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "PEB I Professor de Classe Especial"
     }
    }
   },
@@ -16859,7 +17257,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -17365,7 +17763,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -17644,7 +18042,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -19107,7 +19505,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -19239,6 +19637,99 @@
      "cargo_busca": "Professor Titular no Departamento de Prótese",
      "banca_busca": "Todas as Bancas",
      "label_combo": "Professor Titular no Departamento de Prótese"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-no-instituto-de-matematica-e-estatistica",
+   "orgao": "USP - Universidade de São Paulo",
+   "titulo": "USP - SP abre concurso público para professor titular no Instituto de Matemática e Estatística",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "1 vaga até R$ 25.261,98",
+   "cargos_resumo": "Professor Titular",
+   "niveis": "Superior",
+   "salario_max_listagem": 25261.98,
+   "salario_min_listagem": null,
+   "inscricao_ate": "18/12/2026 a 15/06/2027",
+   "cidade": "São Paulo",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-no-instituto-de-matematica-e-estatistica#links",
+   "arquivos_edital": [
+    "EDITAL Nº 056/2026"
+   ],
+   "data_prova": "Consultar edital",
+   "regime_geral": "Consultar edital",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "Consultar edital",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2027-06-15",
+    "dias_restantes": 181,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 181 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Professor Titular no Departamento de Estatística (1 vaga)"
+   ],
+   "cargos_salarios": {
+    "professor titular no instituto de matematica e estatistica excelente oportunidade": 25261.98
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": 25261.98,
+   "superior_itens": [
+    {
+     "nome": "Professor Titular no Departamento de Estatística",
+     "vagas": "1 vaga imediata",
+     "vagas_imediatas": 1,
+     "tem_cr": false,
+     "salario": 25261.98,
+     "salario_bruto": 25261.98,
+     "salario_total": 25261.98,
+     "salario_detalhe": "Bruto: R$ 25.261,98 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "Consultar edital",
+     "regime": "Consultar edital",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Aceita formações diversas: Licenciatura na disciplina, Estatística, Matemática (confirmar no edital). Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Professor Titular no Departamento de Estatística): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Aceita formações diversas: Licenciatura na disciplina, Estatística, Matemática (confirmar no edital).",
+   "termos_formacao": [
+    "licenciatura na disciplina",
+    "estatística",
+    "matemática"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/professor-titular-no-departamento-de-estatistica",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/professor-titular-no-departamento-de-estatistica",
+     "url_banca": "",
+     "cargo_busca": "Professor Titular no Departamento de Estatística",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Professor Titular no Departamento de Estatística"
     }
    }
   },
@@ -20558,6 +21049,188 @@
    }
   },
   {
+   "url": "https://www.pciconcursos.com.br/noticias/usp-sao-carlos-sp-abre-concurso-publico-para-professor-doutor-na-area-de-quimica-ambiental",
+   "orgao": "IQSC - Instituto de Química de São Carlos da Universidade de São Paulo",
+   "titulo": "USP São Carlos - SP abre concurso público para professor doutor na área de química ambiental",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "1 vaga até R$ 16.994,01",
+   "cargos_resumo": "Professor Doutor",
+   "niveis": "Superior",
+   "salario_max_listagem": 16994.01,
+   "salario_min_listagem": null,
+   "inscricao_ate": "11/01 a 12/04/2027",
+   "cidade": "São Carlos",
+   "lat": -22.0174,
+   "lon": -47.886,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/usp-sao-carlos-sp-abre-concurso-publico-para-professor-doutor-na-area-de-quimica-ambiental#links",
+   "arquivos_edital": [
+    "EDITAL Nº 026/2026"
+   ],
+   "data_prova": "Consultar edital",
+   "regime_geral": "Consultar edital",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "Consultar edital",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva",
+   "inscricao_status": {
+    "data_fim_iso": "2027-04-12",
+    "dias_restantes": 117,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 117 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Professor Doutor em Química Ambiental (1 vaga)"
+   ],
+   "cargos_salarios": {
+    "professor doutor na area de quimica ambiental excelente oportunidade para quem possui titulo de": 16994.01
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": 16994.01,
+   "superior_itens": [
+    {
+     "nome": "Professor Doutor em Química Ambiental",
+     "vagas": "1 vaga imediata",
+     "vagas_imediatas": 1,
+     "tem_cr": false,
+     "salario": 16994.01,
+     "salario_bruto": 16994.01,
+     "salario_total": 16994.01,
+     "salario_detalhe": "Bruto: R$ 16.994,01 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "Consultar edital",
+     "regime": "Consultar edital",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Professor Doutor em Química Ambiental): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/professor-doutor-em-quimica-ambiental",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/professor-doutor-em-quimica-ambiental",
+     "url_banca": "",
+     "cargo_busca": "Professor Doutor em Química Ambiental",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Professor Doutor em Química Ambiental"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-assistente-em-assis",
+   "orgao": "Unesp - Universidade Estadual Paulista",
+   "titulo": "Unesp - SP abre concurso para professor assistente em Assis",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "1 vaga até R$ 16.994,01",
+   "cargos_resumo": "Professor Assistente",
+   "niveis": "Superior",
+   "salario_max_listagem": 16994.01,
+   "salario_min_listagem": null,
+   "inscricao_ate": "04/01 a 03/02/2027",
+   "cidade": "Assis",
+   "lat": -22.66,
+   "lon": -50.4183,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-assistente-em-assis#links",
+   "arquivos_edital": [
+    "EDITAL Nº 475/2026"
+   ],
+   "data_prova": "Consultar edital",
+   "regime_geral": "Consultar edital",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "40 horas semanais",
+   "isencao": "Poderão solicitar redução de 50% da taxa, nos cinco primeiros dias do período de inscrições, candidatos que atendam aos requisitos de matrícula em curso superior e renda ou desemprego previstos no edital.",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2027-02-03",
+    "dias_restantes": 49,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 49 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Professor Assistente na área de Linguística, Letras e Artes (1 vaga)"
+   ],
+   "cargos_salarios": {
+    "professor assistente em assis a oportunidade para docen": 16994.01
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": 16994.01,
+   "superior_itens": [
+    {
+     "nome": "Professor Assistente na área de Linguística, Letras e Artes",
+     "vagas": "1 vaga imediata",
+     "vagas_imediatas": 1,
+     "tem_cr": false,
+     "salario": 16994.01,
+     "salario_bruto": 16994.01,
+     "salario_total": 16994.01,
+     "salario_detalhe": "Bruto: R$ 16.994,01 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "40 horas semanais",
+     "regime": "Consultar edital",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Professor Assistente na área de Linguística, Letras e Artes): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/professor-assistente-na-area-de-linguistica-letras-e-artes",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/professor-assistente-na-area-de-linguistica-letras-e-artes",
+     "url_banca": "",
+     "cargo_busca": "Professor Assistente na área de Linguística, Letras e Artes",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Professor Assistente na área de Linguística, Letras e Artes"
+    }
+   }
+  },
+  {
    "url": "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-publico-para-professor-assistente-na-area-de-anatomia-em-botucatu-sp",
    "orgao": "UNESP - Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
    "titulo": "UNESP abre concurso público para professor assistente na área de Anatomia em Botucatu - SP",
@@ -20876,7 +21549,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -27620,7 +28293,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta"
    ],
@@ -30075,6 +30748,144 @@
    }
   },
   {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373",
+   "orgao": "Prefeitura de Capela do Alto",
+   "titulo": "Prefeitura de Capela do Alto - SP abre processo seletivo para cadastro reserva com salários de até R$ 5.373,98",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "Cadastro reserva até R$ 5.373,98",
+   "cargos_resumo": "Vários Cargos",
+   "niveis": "Médio / Técnico / Superior",
+   "salario_max_listagem": 5373.98,
+   "salario_min_listagem": null,
+   "inscricao_ate": "30/12/2026",
+   "cidade": "Capela do Alto",
+   "lat": -23.4685,
+   "lon": -47.7388,
+   "banca": "GL Consultoria",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373#links",
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "data_prova": "17/01/2027",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "150 a 200 horas mensais",
+   "isencao": "Taxa de inscrição de R$ 30,00 para ensino médio e técnico, e R$ 40,00 para ensino superior.",
+   "faixa_salarial": "R$ 1.652,06 a R$ 5.373,98",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": 30.0,
+   "taxa_max": 40.0,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2026-12-30",
+    "dias_restantes": 14,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 14 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Agente de Controle de Vetores",
+    "Almoxarife",
+    "Monitor",
+    "Monitor de Creche",
+    "Técnico de Imobilização Ortopédica",
+    "Coordenador Pedagógico de Unidade Escolar",
+    "Engenheiro de Segurança do Trabalho",
+    "Farmacêutico",
+    "Professor Adjunto II",
+    "Professor de Educação Básica III Matemática"
+   ],
+   "cargos_salarios": {
+    "ca": 5373.98,
+    "coordenador pedagogico de unidade escolar": 5373.98,
+    "engenheiro de seguranca do trabalho": 5373.98,
+    "farmaceutico": 5373.98,
+    "professor de educacao basica iii matematica": 5373.98
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [
+    {
+     "nome": "Almoxarife / Monitor de Creche / Técnico de Imobilização Ortopédica",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 3200.0,
+     "salario_bruto": 3200.0,
+     "salario_total": 3200.0,
+     "salario_detalhe": "Bruto: R$ 3.200,00 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "escolaridade_tipo": "medio_tecnico",
+     "requisitos": "Exige Ensino Médio completo + Curso Técnico/Profissionalizante específico na área (Almoxarife / Monitor de Creche / Técnico de Imobilização Ortopédica) e registro ativo no respectivo Conselho de Classe (COREN, CFT, CRTR, CRC ou MTE) quando aplicável.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa (GL Consultoria): Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Almoxarife): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "salario_max": 5373.98,
+   "superior_itens": [
+    {
+     "nome": "Coordenador Pedagógico de Unidade Escolar / Engenheiro de Segurança do Trabalho / Farmacêutico / Professor Adjunto II (+1 cargos)",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 5373.98,
+     "salario_bruto": 5373.98,
+     "salario_total": 5373.98,
+     "salario_detalhe": "Bruto: R$ 5.373,98 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Aceita formações diversas: Pedagogia, Licenciatura plena, Engenharia na área do cargo (CREA), Farmácia (CRF), Licenciatura na disciplina (confirmar no edital). Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa (GL Consultoria): Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Coordenador Pedagógico de Unidade Escolar): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Aceita formações diversas: Pedagogia, Licenciatura plena, Engenharia na área do cargo (CREA), Farmácia (CRF), Licenciatura na disciplina (confirmar no edital).",
+   "termos_formacao": [
+    "pedagogia",
+    "licenciatura plena",
+    "engenharia na área do cargo",
+    "farmácia",
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "medio_todos": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/almoxarife-gl-consultoria",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/almoxarife",
+     "url_banca": "https://www.pciconcursos.com.br/provas/gl-consultoria",
+     "cargo_busca": "Almoxarife",
+     "banca_busca": "GL Consultoria",
+     "label_combo": "Almoxarife · GL Consultoria"
+    },
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/coordenador-pedagogico-de-unidade-escolar-gl-consultoria",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/coordenador-pedagogico-de-unidade-escolar",
+     "url_banca": "https://www.pciconcursos.com.br/provas/gl-consultoria",
+     "cargo_busca": "Coordenador Pedagógico de Unidade Escolar",
+     "banca_busca": "GL Consultoria",
+     "label_combo": "Coordenador Pedagógico de Unidade Escolar · GL Consultoria"
+    }
+   }
+  },
+  {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pirajui-sp-abre-processo-seletivo-com-13-vagas-e-salarios-de-ate-5350",
    "orgao": "Prefeitura de Pirajuí",
    "titulo": "Prefeitura de Pirajuí - SP abre processo seletivo com 13 vagas e salários de até R$ 5.350,36",
@@ -31407,7 +32218,7 @@
    "titulo": "Famesp - SP abre processos seletivos para médicos com salários de até R$ 4.934,38 em Bauru",
    "uf": "SP",
    "regiao": "Sudeste",
-   "vagas_salario": "10 vagas até R$ 4.934,38",
+   "vagas_salario": "12 vagas até R$ 4.934,38",
    "cargos_resumo": "Médico",
    "niveis": "Superior",
    "salario_max_listagem": 4934.38,
@@ -31481,8 +32292,8 @@
    "superior_itens": [
     {
      "nome": "Médico Neurologista Pediátrico / Médico Pneumologista Pediátrico / Médico Proctologista / Médico Urologista (+5 cargos)",
-     "vagas": "10 vagas imediatas",
-     "vagas_imediatas": 10,
+     "vagas": "12 vagas imediatas",
+     "vagas_imediatas": 12,
      "tem_cr": false,
      "salario": 4934.38,
      "salario_bruto": 4934.38,
@@ -33510,7 +34321,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -33954,7 +34765,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta (cadastro reserva)"
    ],
@@ -35414,7 +36225,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -35972,6 +36783,168 @@
      "cargo_busca": "Professor PEB",
      "banca_busca": "Todas as Bancas",
      "label_combo": "Professor PEB"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
+   "orgao": "Prefeitura de Dracena",
+   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "Vagas até R$ 1.890,84",
+   "cargos_resumo": "Vários Cargos",
+   "niveis": "Fundamental / Médio / Técnico / Superior",
+   "salario_max_listagem": 1890.84,
+   "salario_min_listagem": null,
+   "inscricao_ate": "26/12/2026",
+   "cidade": "Dracena",
+   "lat": -21.4843,
+   "lon": -51.535,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao#links",
+   "arquivos_edital": [
+    "EDITAL Nº 002"
+   ],
+   "data_prova": "17/01/2027",
+   "regime_geral": "Estatutário",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "40 horas semanais",
+   "isencao": "A isenção poderá ser solicitada em 16 e 17 de dezembro de 2026 por candidatos com renda familiar mensal por pessoa de até um salário mínimo, desempregados e mulheres vítimas de violência doméstica e familiar, conforme as condições do edital.",
+   "faixa_salarial": "R$ 1.625,14 a R$ 1.890,84",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2026-12-26",
+    "dias_restantes": 10,
+    "encerrando": true,
+    "encerrada": false,
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+   },
+   "cargos_lista": [
+    "Merendeiro",
+    "Motorista",
+    "Ajudante de Serviços Gerais",
+    "Auxiliar de Desenvolvimento Educacional",
+    "Cuidador de Alunos de Educação Especial",
+    "Monitor de Transporte de Alunos",
+    "PEB I Professor de Classe Especial",
+    "PEB I Professor de Educação Básica EMEI/Creche",
+    "PEB I Professor de Educação Básica I",
+    "PEB I Professor de Pré-Escola I e II",
+    "PEB I Professor de Libras",
+    "PEB II Professor de Educação Básica II Área de Arte",
+    "PEB II Professor de Educação Básica II Área de Ciências",
+    "PEB II Professor de Educação Básica II Área de Educação Física",
+    "PEB II Professor de Educação Básica II Área de Geografia",
+    "PEB II Professor de Educação Básica II Área de História",
+    "PEB II Professor de Educação Básica II Área de Inglês",
+    "PEB II Professor de Educação Básica II Área de Língua Portuguesa",
+    "PEB II Professor de Educação Básica II Área de Matemática",
+    "PEB II Professor de Educação Musical",
+    "PEB II Professor de Informática Educacional",
+    "Professor de EMEI",
+    "PEB I Professor de Hora da Leitura",
+    "PEB I Professor de Acompanhamento Escolar",
+    "PEB II Professor de Dança",
+    "PEB II Professor de Voleibol",
+    "PEB II Professor de Capoeira",
+    "PEB II Professor de Karatê",
+    "PEB II Professor de Natação",
+    "PEB II Professor de Futebol de Campo",
+    "PEB II Professor de Atletismo",
+    "PEB II Professor de Atividades Recreativas",
+    "PEB II Professor de Educação Física (Iniciação Esportiva)",
+    "PEB II Professor de Teatro",
+    "PEB II Professor de Educação Musical (Canto Coral)",
+    "PEB II Professor de Educação Musical (Percussão)",
+    "PEB II Professor de Educação Musical (Sopro)",
+    "PEB II Professor para Curso Técnico em Eletrotécnica e Mecânica",
+    "PEB II Professor de Tênis de Mesa"
+   ],
+   "cargos_salarios": {
+    "cadastro de reserva na educacao est": 1890.84,
+    "motorista": 1625.14,
+    "ajudante de servicos gerais": 1625.14,
+    "auxiliar de desenvolvimento educacional": 1625.14
+   },
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [
+    {
+     "nome": "Motorista / Auxiliar de Desenvolvimento Educacional / Monitor de Transporte de Alunos",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 1890.84,
+     "salario_bruto": 1890.84,
+     "salario_total": 1890.84,
+     "salario_detalhe": "Bruto: R$ 1.890,84 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "escolaridade_tipo": "medio",
+     "requisitos": "Exige Ensino Médio completo + Carteira Nacional de Habilitação (CNH) categoria 'D' ou 'E' válida + curso especializado quando aplicável e prova prática de direção.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Motorista): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "salario_max": 1890.84,
+   "superior_itens": [
+    {
+     "nome": "PEB I Professor de Classe Especial / PEB I Professor de Educação Básica EMEI/Creche / PEB I Professor de Educação Básica I / PEB I Professor de Pré-Escola I e II (+28 cargos)",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": 1890.84,
+     "salario_bruto": 1890.84,
+     "salario_total": 1890.84,
+     "salario_detalhe": "Bruto: R$ 1.890,84 (vencimento base no edital) + benefícios legais",
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (PEB I Professor de Classe Especial): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "medio_todos": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/motorista",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/motorista",
+     "url_banca": "",
+     "cargo_busca": "Motorista",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Motorista"
+    },
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/peb-i-professor-de-classe-especial",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/peb-i-professor-de-classe-especial",
+     "url_banca": "",
+     "cargo_busca": "PEB I Professor de Classe Especial",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "PEB I Professor de Classe Especial"
     }
    }
   },
@@ -36582,7 +37555,7 @@
    },
    "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -36623,6 +37596,127 @@
      "cargo_busca": "Professor de Educação Básica",
      "banca_busca": "Prefeitura da Estância Hidromineral de Poá",
      "label_combo": "Professor de Educação Básica · Prefeitura da Estância Hidromineral de Poá"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais",
+   "orgao": "Prefeitura de Dracena",
+   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro reserva de professores eventuais",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "Cadastro reserva até R$ 23,22 por hora-aula",
+   "cargos_resumo": "Vários Cargos",
+   "niveis": "Superior",
+   "salario_max_listagem": null,
+   "salario_min_listagem": null,
+   "inscricao_ate": "05/01/2027",
+   "cidade": "Dracena",
+   "lat": -21.4843,
+   "lon": -51.535,
+   "banca": "Instituto Dom",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais#links",
+   "arquivos_edital": [
+    "EDITAL Nº 003"
+   ],
+   "data_prova": "24/01/2027",
+   "regime_geral": "Estatutário temporário",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "Variável por hora-aula ou 30 a 40 horas semanais",
+   "isencao": "Taxa de inscrição de R$ 8,00. Isenção solicitada nos dias 16 e 17/12/2026 para hipossuficientes, desempregados e mulheres vítimas de violência doméstica e familiar.",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2027-01-05",
+    "dias_restantes": 20,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 20 dias para encerrar"
+   },
+   "cargos_lista": [
+    "PEB I Professor de Classe Especial",
+    "PEB I Professor de Educação Básica EMEI/Creche",
+    "PEB I Professor de Educação Básica I",
+    "PEB I Professor de Pré-Escola I e II",
+    "PEB I Professor de Libras",
+    "PEB II Professor de Educação Básica II Área de Arte",
+    "PEB II Professor de Educação Básica II Área de Ciências",
+    "PEB II Professor de Educação Básica II Área de Educação Física",
+    "PEB II Professor de Educação Básica II Área de Geografia",
+    "PEB II Professor de Educação Básica II Área de História",
+    "PEB II Professor de Educação Básica II Área de Inglês",
+    "PEB II Professor de Educação Básica II Área de Língua Portuguesa",
+    "PEB II Professor de Educação Básica II Área de Matemática",
+    "PEB II Professor de Educação Musical",
+    "PEB II Professor de Informática Educacional",
+    "Professor de EMEI",
+    "PEB I Professor de Hora da Leitura",
+    "PEB I Professor de Acompanhamento Escolar",
+    "PEB II Professor de Dança",
+    "PEB II Professor de Voleibol",
+    "PEB II Professor de Capoeira",
+    "PEB II Professor de Karatê",
+    "PEB II Professor de Natação",
+    "PEB II Professor de Futebol de Campo",
+    "PEB II Professor de Atletismo",
+    "PEB II Professor de Tênis de Mesa",
+    "PEB II Professor de Atividades Recreativas",
+    "PEB II Professor de Educação Física (Iniciação Esportiva)",
+    "PEB II Professor de Teatro",
+    "PEB II Professor de Educação Musical (Canto Coral)",
+    "PEB II Professor de Educação Musical (Percussão)",
+    "PEB II Professor de Educação Musical (Sopro)",
+    "PEB II Professor para Curso Técnico em Eletrotécnica e Mecânica"
+   ],
+   "cargos_salarios": {},
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": null,
+   "superior_itens": [
+    {
+     "nome": "PEB I Professor de Classe Especial / PEB I Professor de Educação Básica EMEI/Creche / PEB I Professor de Educação Básica I / PEB I Professor de Pré-Escola I e II (+28 cargos)",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": null,
+     "salario_bruto": null,
+     "salario_total": null,
+     "salario_detalhe": "Faixa bruta no edital: Consultar edital (+ auxílios legais)",
+     "carga_horaria": "Variável por hora-aula ou 30 a 40 horas semanais",
+     "regime": "Estatutário temporário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa (Instituto Dom): Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (PEB I Professor de Classe Especial): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/peb-i-professor-de-classe-especial-instituto-dom",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/peb-i-professor-de-classe-especial",
+     "url_banca": "https://www.pciconcursos.com.br/provas/instituto-dom",
+     "cargo_busca": "PEB I Professor de Classe Especial",
+     "banca_busca": "Instituto Dom",
+     "label_combo": "PEB I Professor de Classe Especial · Instituto Dom"
     }
    }
   },
@@ -36844,6 +37938,200 @@
      "cargo_busca": "Professor de Educação Física Bacharel",
      "banca_busca": "Todas as Bancas",
      "label_combo": "Professor de Educação Física Bacharel"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-cadastro-reserva-de-professores-temporarios",
+   "orgao": "Prefeitura de Severínia",
+   "titulo": "Prefeitura de Severínia - SP abre processo seletivo para cadastro reserva de professores temporários",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "Vagas até R$ 25,65 por hora-aula",
+   "cargos_resumo": "Professor de Educação Básica I, Professor de Educação Básica II",
+   "niveis": "Superior",
+   "salario_max_listagem": null,
+   "salario_min_listagem": null,
+   "inscricao_ate": "30/12/2026",
+   "cidade": "Severínia",
+   "lat": -20.8108,
+   "lon": -48.8054,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-cadastro-reserva-de-professores-temporarios#links",
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
+   ],
+   "data_prova": "17/01/2027",
+   "regime_geral": "Processo Seletivo / Temporário",
+   "beneficios_gerais": "Cartão-alimentação e adicional de férias · Cartão-alimentação e férias após 12 meses de efetivo exercício, com adicional de um terço da",
+   "jornada_geral": "30 horas semanais",
+   "isencao": "A isenção poderá ser solicitada de 16 a 18 de dezembro de 2026 por candidatos que atendam aos requisitos previstos para pessoas inscritas no CadÚnico ou doadores de sangue.",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2026-12-30",
+    "dias_restantes": 14,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 14 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental",
+    "Professor de Educação Básica II Arte",
+    "Professor de Educação Básica II Ciências",
+    "Professor de Educação Básica II Educação Física",
+    "Professor de Educação Básica II Geografia",
+    "Professor de Educação Básica II História",
+    "Professor de Educação Básica II Língua Inglesa",
+    "Professor de Educação Básica II Língua Portuguesa",
+    "Professor de Educação Básica II Matemática"
+   ],
+   "cargos_salarios": {},
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": null,
+   "superior_itens": [
+    {
+     "nome": "Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental / Professor de Educação Básica II Arte / Professor de Educação Básica II Ciências / Professor de Educação Básica II Educação Física (+5 cargos)",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": null,
+     "salario_bruto": null,
+     "salario_total": null,
+     "salario_detalhe": "Faixa bruta no edital: Consultar edital (+ auxílios legais)",
+     "carga_horaria": "30 horas semanais",
+     "regime": "Processo Seletivo / Temporário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Cartão-alimentação e adicional de férias · Cartão-alimentação e férias após 12 meses de efetivo exercício, com adicional de um terço da",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/professor-de-educacao-basica-i-creche-pre",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/professor-de-educacao-basica-i-creche-pre",
+     "url_banca": "",
+     "cargo_busca": "Professor de Educação Básica I Creche, Pré",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Professor de Educação Básica I Creche, Pré"
+    }
+   }
+  },
+  {
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas",
+   "orgao": "Prefeitura de Severínia",
+   "titulo": "Prefeitura de Severínia - SP abre processo seletivo para professores temporários em diversas áreas",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "Cadastro reserva até R$ 25,65 por hora-aula",
+   "cargos_resumo": "Professor de Educação Básica I, Professor de Educação Básica II",
+   "niveis": "Superior",
+   "salario_max_listagem": null,
+   "salario_min_listagem": null,
+   "inscricao_ate": "30/12/2026",
+   "cidade": "Severínia",
+   "lat": -20.8108,
+   "lon": -48.8054,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas#links",
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
+   ],
+   "data_prova": "17/01/2027",
+   "regime_geral": "Processo Seletivo / Temporário",
+   "beneficios_gerais": "Cartão-alimentação e direito a férias · Cartão-alimentação e, após 12 meses de efetivo exercício, a férias com adicional de um terço",
+   "jornada_geral": "30 horas semanais",
+   "isencao": "Candidatos inscritos no CadÚnico que atendam ao critério de renda e doadores de sangue poderão solicitar isenção de 16 de dezembro de 2026 a 18 de dezembro de 2026, pela área do candidato no mesmo site.",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2026-12-30",
+    "dias_restantes": 14,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 14 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental",
+    "Professor de Educação Básica II Arte",
+    "Professor de Educação Básica II Ciências",
+    "Professor de Educação Básica II Educação Física",
+    "Professor de Educação Básica II Geografia",
+    "Professor de Educação Básica II História",
+    "Professor de Educação Básica II Língua Inglesa",
+    "Professor de Educação Básica II Língua Portuguesa",
+    "Professor de Educação Básica II Matemática"
+   ],
+   "cargos_salarios": {},
+   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": null,
+   "superior_itens": [
+    {
+     "nome": "Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental / Professor de Educação Básica II Arte / Professor de Educação Básica II Ciências / Professor de Educação Básica II Educação Física (+5 cargos)",
+     "vagas": "Cadastro de Reserva (CR)",
+     "vagas_imediatas": 0,
+     "tem_cr": true,
+     "salario": null,
+     "salario_bruto": null,
+     "salario_total": null,
+     "salario_detalhe": "Faixa bruta no edital: Consultar edital (+ auxílios legais)",
+     "carga_horaria": "30 horas semanais",
+     "regime": "Processo Seletivo / Temporário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Cartão-alimentação e direito a férias · Cartão-alimentação e, após 12 meses de efetivo exercício, a férias com adicional de um terço",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/professor-de-educacao-basica-i-creche-pre",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/professor-de-educacao-basica-i-creche-pre",
+     "url_banca": "",
+     "cargo_busca": "Professor de Educação Básica I Creche, Pré",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Professor de Educação Básica I Creche, Pré"
     }
    }
   },

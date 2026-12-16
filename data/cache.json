@@ -23192,5 +23192,882 @@
    "salario_min_texto": null,
    "salario_max_texto": null
   }
+ },
+ "https://www.pciconcursos.com.br/noticias/famesp-sp-anuncia-7-vagas-e-cadastro-reserva-com-salarios-de-ate-2456-em-bauru": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "26066d18c81d",
+  "fisio_linhas": [],
+  "salario_max_texto": 2456.27,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Oficial administrativo (1 vaga)",
+    "Técnico de enfermagem (1 vaga)",
+    "Técnico de farmácia (1 vaga)",
+    "Técnico de imobilização ortopédica (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 339/2026",
+    "EDITAL Nº 340/2026",
+    "EDITAL Nº 341/2026",
+    "EDITAL Nº 342/2026",
+    "EDITAL Nº 343/2026",
+    "EDITAL Nº 344/2026",
+    "EDITAL Nº 345/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "09/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Auxílio-alimentação e transporte · Auxílio-alimentação e vale-transporte para quem não utiliza condução própria",
+   "beneficios_total": 0.0,
+   "jornada": "36 a 40 horas semanais",
+   "isencao": "Não haverá isenção da taxa.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática",
+   "cargos_salarios": {
+    "oficial administrativo": 2099.16,
+    "tecnico de enfermagem": 2236.25,
+    "tecnico de farmacia": 2456.27
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/usp-sao-carlos-sp-abre-concurso-publico-para-professor-doutor-na-area-de-quimica-ambiental": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "3ab1d338f567",
+  "fisio_linhas": [],
+  "salario_max_texto": 16994.01,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor Doutor em Química Ambiental (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 026/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "Consultar edital",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "professor doutor na area de quimica ambiental excelente oportunidade para quem possui titulo de": 16994.01
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-arapei-sp-abre-selecao-com-5-vagas-imediatas-para-motorista": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "d2b4d7e49387",
+  "fisio_linhas": [],
+  "salario_max_texto": 1621.0,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Motorista (5 vagas)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 003/2026/PMA"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Cartão alimentação · Cartão alimentação",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Não haverá cobrança de taxa de inscrição.",
+   "taxa_inscricao": "Gratuita (sem taxa de inscrição)",
+   "taxa_min": 0.0,
+   "taxa_max": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "f93ff4d21e49",
+  "fisio_linhas": [],
+  "salario_max_texto": 5373.98,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Agente de Controle de Vetores",
+    "Almoxarife",
+    "Monitor",
+    "Monitor de Creche",
+    "Técnico de Imobilização Ortopédica",
+    "Coordenador Pedagógico de Unidade Escolar",
+    "Engenheiro de Segurança do Trabalho",
+    "Farmacêutico",
+    "Professor Adjunto II",
+    "Professor de Educação Básica III Matemática"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "17/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "150 a 200 horas mensais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "cargos_salarios": {
+    "ca": 5373.98,
+    "coordenador pedagogico de unidade escolar": 5373.98,
+    "engenheiro de seguranca do trabalho": 5373.98,
+    "farmaceutico": 5373.98
+   },
+   "faixa_salarial": "R$ 1.652,06 a R$ 5.373,98",
+   "salario_min_texto": 1652.06,
+   "salario_max_texto": 5373.98
+  },
+  "ia": {
+   "cidade": "Capela do Alto",
+   "banca": "GL Consultoria",
+   "data_prova": "17/01/2027",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios": null,
+   "isencao": "Taxa de inscrição de R$ 30,00 para ensino médio e técnico, e R$ 40,00 para ensino superior.",
+   "jornada_geral": "150 a 200 horas mensais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Agente de Controle de Vetores",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Almoxarife",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Monitor",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Monitor de Creche",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino médio"
+    },
+    {
+     "nome": "Técnico de Imobilização Ortopédica",
+     "escolaridade": "tecnico",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino técnico"
+    },
+    {
+     "nome": "Coordenador Pedagógico de Unidade Escolar",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Engenheiro de Segurança do Trabalho",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Farmacêutico",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Professor Adjunto II",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "150 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Professor de Educação Básica III Matemática",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": 5373.98,
+     "carga_horaria": "120 a 200 horas mensais",
+     "regime": "CLT (Celetista)",
+     "requisitos": "Ensino superior"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "dc3fb25db759",
+  "fisio_linhas": [],
+  "salario_max_texto": 1890.84,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Merendeiro",
+    "Motorista",
+    "Ajudante de Serviços Gerais",
+    "Auxiliar de Desenvolvimento Educacional",
+    "Cuidador de Alunos de Educação Especial",
+    "Monitor de Transporte de Alunos",
+    "PEB I Professor de Classe Especial",
+    "PEB I Professor de Educação Básica EMEI/Creche",
+    "PEB I Professor de Educação Básica I",
+    "PEB I Professor de Pré-Escola I e II",
+    "PEB I Professor de Libras",
+    "PEB II Professor de Educação Básica II Área de Arte",
+    "PEB II Professor de Educação Básica II Área de Ciências",
+    "PEB II Professor de Educação Básica II Área de Educação Física",
+    "PEB II Professor de Educação Básica II Área de Geografia",
+    "PEB II Professor de Educação Básica II Área de História",
+    "PEB II Professor de Educação Básica II Área de Inglês",
+    "PEB II Professor de Educação Básica II Área de Língua Portuguesa",
+    "PEB II Professor de Educação Básica II Área de Matemática",
+    "PEB II Professor de Educação Musical",
+    "PEB II Professor de Informática Educacional",
+    "Professor de EMEI",
+    "PEB I Professor de Hora da Leitura",
+    "PEB I Professor de Acompanhamento Escolar",
+    "PEB II Professor de Dança",
+    "PEB II Professor de Voleibol",
+    "PEB II Professor de Capoeira",
+    "PEB II Professor de Karatê",
+    "PEB II Professor de Natação",
+    "PEB II Professor de Futebol de Campo",
+    "PEB II Professor de Atletismo",
+    "PEB II Professor de Atividades Recreativas",
+    "PEB II Professor de Educação Física (Iniciação Esportiva)",
+    "PEB II Professor de Teatro",
+    "PEB II Professor de Educação Musical (Canto Coral)",
+    "PEB II Professor de Educação Musical (Percussão)",
+    "PEB II Professor de Educação Musical (Sopro)",
+    "PEB II Professor para Curso Técnico em Eletrotécnica e Mecânica",
+    "PEB II Professor de Tênis de Mesa"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 002"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "17/01/2027",
+   "regime": "Estatutário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "A isenção poderá ser solicitada em 16 e 17 de dezembro de 2026 por candidatos com renda familiar mensal por pessoa de até um salário mínimo, desempregados e mulheres vítimas de violência doméstica e familiar, conforme as condições do edital.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
+   "cargos_salarios": {
+    "cadastro de reserva na educacao est": 1890.84,
+    "motorista": 1625.14,
+    "ajudante de servicos gerais": 1625.14,
+    "auxiliar de desenvolvimento educacional": 1625.14
+   },
+   "faixa_salarial": "R$ 1.625,14 a R$ 1.890,84",
+   "salario_min_texto": 1625.14,
+   "salario_max_texto": 1890.84
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "a8222bae0a6b",
+  "fisio_linhas": [],
+  "salario_max_texto": null,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "PEB I Professor de Classe Especial",
+    "PEB I Professor de Educação Básica EMEI/Creche",
+    "PEB I Professor de Educação Básica I",
+    "PEB I Professor de Pré-Escola I e II",
+    "PEB I Professor de Libras",
+    "PEB II Professor de Educação Básica II Área de Arte",
+    "PEB II Professor de Educação Básica II Área de Ciências",
+    "PEB II Professor de Educação Básica II Área de Educação Física",
+    "PEB II Professor de Educação Básica II Área de Geografia",
+    "PEB II Professor de Educação Básica II Área de História",
+    "PEB II Professor de Educação Básica II Área de Inglês",
+    "PEB II Professor de Educação Básica II Área de Língua Portuguesa",
+    "PEB II Professor de Educação Básica II Área de Matemática",
+    "PEB II Professor de Educação Musical",
+    "PEB II Professor de Informática Educacional",
+    "Professor de EMEI",
+    "PEB I Professor de Hora da Leitura",
+    "PEB I Professor de Acompanhamento Escolar",
+    "PEB II Professor de Dança",
+    "PEB II Professor de Voleibol",
+    "PEB II Professor de Capoeira",
+    "PEB II Professor de Karatê",
+    "PEB II Professor de Natação",
+    "PEB II Professor de Futebol de Campo",
+    "PEB II Professor de Atletismo",
+    "PEB II Professor de Tênis de Mesa",
+    "PEB II Professor de Atividades Recreativas",
+    "PEB II Professor de Educação Física (Iniciação Esportiva)",
+    "PEB II Professor de Teatro",
+    "PEB II Professor de Educação Musical (Canto Coral)",
+    "PEB II Professor de Educação Musical (Percussão)",
+    "PEB II Professor de Educação Musical (Sopro)",
+    "PEB II Professor para Curso Técnico em Eletrotécnica e Mecânica"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 003"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "24/01/2027",
+   "regime": "Estatutário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "30 horas semanais",
+   "isencao": "A isenção poderá ser solicitada nos dias 16 e 17 de dezembro de 2026 por candidatos com hipossuficiência financeira, desempregados e mulheres vítimas de violência doméstica e familiar, conforme os critérios do edital.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "Dracena",
+   "banca": "Instituto Dom",
+   "data_prova": "24/01/2027",
+   "regime_geral": "Estatutário temporário",
+   "beneficios": null,
+   "isencao": "Taxa de inscrição de R$ 8,00. Isenção solicitada nos dias 16 e 17/12/2026 para hipossuficientes, desempregados e mulheres vítimas de violência doméstica e familiar.",
+   "jornada_geral": "Variável por hora-aula ou 30 a 40 horas semanais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "PEB I Professor de Classe Especial",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior na área de educação"
+    },
+    {
+     "nome": "PEB I Professor de Educação Básica EMEI/Creche",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "30 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB I Professor de Educação Básica I",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB I Professor de Pré-Escola I e II",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB I Professor de Libras",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com habilitação em Libras"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de Arte",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Arte"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de Ciências",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Ciências"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de Educação Física",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Educação Física"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de Geografia",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Geografia"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de História",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em História"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de Inglês",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Letras Inglês"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de Língua Portuguesa",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Letras"
+    },
+    {
+     "nome": "PEB II Professor de Educação Básica II Área de Matemática",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Matemática"
+    },
+    {
+     "nome": "PEB II Professor de Educação Musical",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Música"
+    },
+    {
+     "nome": "PEB II Professor de Informática Educacional",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Professor de EMEI",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB I Professor de Hora da Leitura",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB I Professor de Acompanhamento Escolar",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Dança",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Voleibol",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Capoeira",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Karatê",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Natação",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Futebol de Campo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Atletismo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Tênis de Mesa",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Atividades Recreativas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Educação Física (Iniciação Esportiva)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Educação Física"
+    },
+    {
+     "nome": "PEB II Professor de Teatro",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "PEB II Professor de Educação Musical (Canto Coral)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Música"
+    },
+    {
+     "nome": "PEB II Professor de Educação Musical (Percussão)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Música"
+    },
+    {
+     "nome": "PEB II Professor de Educação Musical (Sopro)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior em Música"
+    },
+    {
+     "nome": "PEB II Professor para Curso Técnico em Eletrotécnica e Mecânica",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Estatutário",
+     "requisitos": "Ensino superior com curso técnico na área ou Licenciatura em Pedagogia com especializações específicas"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-cadastro-reserva-de-professores-temporarios": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "343ba549742b",
+  "fisio_linhas": [],
+  "salario_max_texto": null,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental",
+    "Professor de Educação Básica II Arte",
+    "Professor de Educação Básica II Ciências",
+    "Professor de Educação Básica II Educação Física",
+    "Professor de Educação Básica II Geografia",
+    "Professor de Educação Básica II História",
+    "Professor de Educação Básica II Língua Inglesa",
+    "Professor de Educação Básica II Língua Portuguesa",
+    "Professor de Educação Básica II Matemática"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "17/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Cartão-alimentação e adicional de férias · Cartão-alimentação e férias após 12 meses de efetivo exercício, com adicional de um terço da",
+   "beneficios_total": 0.0,
+   "jornada": "30 horas semanais",
+   "isencao": "A isenção poderá ser solicitada de 16 a 18 de dezembro de 2026 por candidatos que atendam aos requisitos previstos para pessoas inscritas no CadÚnico ou doadores de sangue.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "ee747f530002",
+  "fisio_linhas": [],
+  "salario_max_texto": null,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental",
+    "Professor de Educação Básica II Arte",
+    "Professor de Educação Básica II Ciências",
+    "Professor de Educação Básica II Educação Física",
+    "Professor de Educação Básica II Geografia",
+    "Professor de Educação Básica II História",
+    "Professor de Educação Básica II Língua Inglesa",
+    "Professor de Educação Básica II Língua Portuguesa",
+    "Professor de Educação Básica II Matemática"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "17/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Cartão-alimentação e direito a férias · Cartão-alimentação e, após 12 meses de efetivo exercício, a férias com adicional de um terço",
+   "beneficios_total": 0.0,
+   "jornada": "30 horas semanais",
+   "isencao": "Candidatos inscritos no CadÚnico que atendam ao critério de renda e doadores de sangue poderão solicitar isenção de 16 de dezembro de 2026 a 18 de dezembro de 2026, pela área do candidato no mesmo site.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-assistente-em-assis": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "fe5b06000de6",
+  "fisio_linhas": [],
+  "salario_max_texto": 16994.01,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor Assistente na área de Linguística, Letras e Artes (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 475/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Poderão solicitar redução de 50% da taxa, nos cinco primeiros dias do período de inscrições, candidatos que atendam aos requisitos de matrícula em curso superior e renda ou desemprego previstos no edital.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "professor assistente em assis a oportunidade para docen": 16994.01
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-no-instituto-de-matematica-e-estatistica": {
+  "first_seen": "2026-12-16",
+  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "ccedb4fc03d9",
+  "fisio_linhas": [],
+  "salario_max_texto": 25261.98,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor Titular no Departamento de Estatística (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 056/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "Consultar edital",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "professor titular no instituto de matematica e estatistica excelente oportunidade": 25261.98
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
  }
 }
