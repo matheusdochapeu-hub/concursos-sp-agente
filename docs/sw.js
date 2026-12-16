@@ -1,7 +1,7 @@
 // Service Worker — Concursos
 // Estratégia: rede primeiro (para pegar a atualização diária) e cache como reserva offline.
 // Só intercepta a própria origem: OAuth do Google e planilha da contagem passam direto.
-const CACHE_NAME = "concursos-sp-v24";
+const CACHE_NAME = "concursos-sp-v25";
 const OFFLINE_FALLBACK = "./index.html";
 const ASSETS = [
   "./",

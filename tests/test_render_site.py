@@ -60,6 +60,23 @@ class TestRenderSite(unittest.TestCase):
         # Webhook nunca vem embutido por padrão: só de variável de ambiente/painel.
         self.assertNotIn("script.google.com/macros/s/AKfy", self.html)
 
+    def test_contador_global_abacus(self):
+        # Contador global (únicos/dia + aberturas) no padrão do app CBS/IBS.
+        self.assertIn("https://abacus.jasoncameron.dev", self.html)
+        self.assertIn("concursos-sp-agente-mrr", self.html)
+        self.assertIn('id="kpiTotalUnicosGlobais"', self.html)
+        for fn in (
+            "function isLocalhostDev",
+            "function deveContarUnicoAbacusHoje",
+            "function registrarVisitaGlobalAbacus",
+            "function mostrarPilulaDevContador",
+            "async function verificarChaveDev",
+        ):
+            self.assertIn(fn, self.html, f"faltando {fn}")
+        # Proteções: não inflar em localhost, lembrar aparelho, bloqueio anti-força-bruta.
+        self.assertIn("DEV_LOCK_KEY", self.html)
+        self.assertIn("lembrarAparelhoDev", self.html)
+
     def test_busca_compartilhavel(self):
         self.assertIn('id="btnCompartilharBusca"', self.html)
         self.assertIn("function estadoDaBuscaParaParams", self.html)

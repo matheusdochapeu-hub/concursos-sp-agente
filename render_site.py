@@ -2626,6 +2626,48 @@ def render_html(
   }}
   .btn-dev-secret.visivel {{ display: inline-flex !important; }}
 
+  /* Pílula Flutuante Exclusiva do Desenvolvedor (Abacus Global Counter) */
+  #dev-contador {{
+    position: fixed;
+    left: 14px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    z-index: 940;
+    display: none;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: calc(100vw - 28px);
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: #0f172a;
+    color: #ffffff;
+    font-size: 12px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.34);
+    border: 1px solid rgba(254, 221, 0, 0.35);
+  }}
+  .dev-contador-rotulo {{ opacity: 0.9; font-weight: 700; }}
+  .dev-contador-num {{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; color: #FCE9C4; }}
+  .dev-contador-local {{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; opacity: 0.78; }}
+  .dev-contador-btn {{
+    border: none;
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }}
+  .dev-contador-btn:hover {{ background: rgba(255, 255, 255, 0.28); }}
+  .dev-contador-btn:disabled {{ opacity: 0.5; cursor: wait; }}
+  @media print {{
+    #dev-contador, .btn-dev-secret {{ display: none !important; }}
+  }}
+
   /* ===== Cidade de referência, blocos de busca, veredito da comparação ===== */
   .chip-km-ref[hidden] {{ display: none !important; }}
   .ref-body {{ display: flex; flex-direction: column; gap: 6px; min-width: 0; }}
@@ -3448,23 +3490,27 @@ def render_html(
         </div>
       </div>
 
-      <!-- Banner do modo de contagem (local x nuvem) -->
+      <!-- Banner do modo de contagem (global Abacus + planilha opcional) -->
       <div id="bannerNuvem" style="background:#f0fdf4;border:1.5px solid #bbf7d0;border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:0.83rem;color:#166534;">
-        Verificando conexão com a planilha…
+        Verificando contador global…
       </div>
 
-      <div class="cmp-summary-banner" style="margin-bottom:10px;">
+      <div class="cmp-summary-banner" style="margin-bottom:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));">
         <div class="cmp-kpi">
-          <span>🌐 Acessos na Nuvem</span>
+          <span>🌐 Únicos/Dia (Global)</span>
+          <strong id="kpiTotalUnicosGlobais">—</strong>
+        </div>
+        <div class="cmp-kpi">
+          <span>👁️ Aberturas Totais (Global)</span>
           <strong id="kpiTotalAcessosGlobais">—</strong>
         </div>
         <div class="cmp-kpi">
-          <span>🔑 Logins Registrados</span>
-          <strong id="kpiTotalLoginsGlobais">—</strong>
+          <span>💻 Neste Dispositivo</span>
+          <strong id="kpiAcessosLocais">0</strong>
         </div>
         <div class="cmp-kpi">
-          <span>💻 Acessos Neste Dispositivo</span>
-          <strong id="kpiAcessosLocais">0</strong>
+          <span>🔑 Logins (Planilha)</span>
+          <strong id="kpiTotalLoginsGlobais">—</strong>
         </div>
         <div class="cmp-kpi">
           <span>👥 Contas Únicas</span>
@@ -3472,9 +3518,7 @@ def render_html(
         </div>
       </div>
       <p id="avisoModoLocal" style="display:none;margin:0 0 16px;font-size:0.78rem;line-height:1.45;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:9px 12px;">
-        ⚠️ <b>Modo local:</b> os números acima são <b>somente deste navegador</b>. Para contar todos os
-        usuários, coloque a URL do App da Web no arquivo <code>docs/contador.json</code> do repositório
-        (jeito mais simples) — ou defina o secret <code>AUDIT_WEBHOOK_URL</code> e rode o agente.
+        ⚠️ <b>Modo local/offline:</b> o contador global não respondeu agora, portanto os acessos acima são <b>somente deste navegador</b>. Para histórico nominal de logins Google, configure <code>docs/contador.json</code> ou o secret <code>AUDIT_WEBHOOK_URL</code>.
       </p>
 
       <div style="margin-bottom:16px;">
@@ -6847,6 +6891,149 @@ def render_html(
     '66c256084aaf7fa6b0223307f4d3a72faa1b704e94c13a10408f6fa5963a51db'
   ]);
 
+  // Contador global anônimo via Abacus (mesma arquitetura do app CBS/IBS)
+  // Registra em produção: acessos (únicos/navegador/dia) e views (aberturas totais).
+  // Em localhost/127.0.0.1 apenas lê os valores sem inflar a contagem global.
+  const ABACUS_CFG = {{
+    base: 'https://abacus.jasoncameron.dev',
+    namespace: 'concursos-sp-agente-mrr',
+    keyUnicos: 'acessos',
+    keyTotais: 'views',
+    LOCAL_HIT_KEY: 'concursos_abacus_ultimo_hit_v1',
+    DEV_DEVICE_KEY: 'concursos_dev_device_v1',
+    DEV_LOCK_KEY: 'concursos_dev_lock_v1',
+    DEV_CBS_SALT: 'calc-cbs-ibs-dev-v1::',
+    DEV_CBS_HASH: 'af5671453dea2c7776437c1c513cdba6541f7adc4df0714f41b2ee83b7c9eeca'
+  }};
+  let abacusStats = {{ unicos: null, totais: null }};
+  let promessaAbacus = null;
+
+  function timingSafeEqualDev(a, b) {{
+    if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false;
+    let diff = 0;
+    for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+    return diff === 0;
+  }}
+
+  function readDevLock() {{
+    try {{
+      const obj = JSON.parse(localStorage.getItem(ABACUS_CFG.DEV_LOCK_KEY) || '{{}}');
+      return {{
+        fails: Math.max(0, parseInt(obj.fails, 10) || 0),
+        until: Math.max(0, parseInt(obj.until, 10) || 0)
+      }};
+    }} catch (_) {{
+      return {{ fails: 0, until: 0 }};
+    }}
+  }}
+
+  function registerDevFailSilent() {{
+    const st = readDevLock();
+    st.fails += 1;
+    const waitSec = st.fails >= 5 ? 600 : (st.fails === 4 ? 120 : (st.fails === 3 ? 30 : 0));
+    st.until = waitSec > 0 ? (Date.now() + waitSec * 1000) : 0;
+    try {{ localStorage.setItem(ABACUS_CFG.DEV_LOCK_KEY, JSON.stringify(st)); }} catch (_) {{}}
+  }}
+
+  function resetDevLock() {{
+    try {{ localStorage.setItem(ABACUS_CFG.DEV_LOCK_KEY, JSON.stringify({{ fails: 0, until: 0 }})); }} catch (_) {{}}
+  }}
+
+  function lembrarAparelhoDev(chave) {{
+    try {{ localStorage.setItem(ABACUS_CFG.DEV_DEVICE_KEY, String(chave || '')); }} catch (_) {{}}
+  }}
+
+  function esquecerAparelhoDev() {{
+    try {{ localStorage.removeItem(ABACUS_CFG.DEV_DEVICE_KEY); }} catch (_) {{}}
+  }}
+
+  function chaveDoAparelhoDev() {{
+    try {{ return localStorage.getItem(ABACUS_CFG.DEV_DEVICE_KEY) || ''; }} catch (_) {{ return ''; }}
+  }}
+
+  async function verificarChaveDev(rawPass) {{
+    const st = readDevLock();
+    if (st.until > Date.now()) return false;
+    const clean = String(rawPass || '').trim();
+    if (!clean) return false;
+    const hPrincipal = await sha256Hex(clean);
+    if (timingSafeEqualDev(hPrincipal, DEV_TOKEN_SHA256)) return true;
+    const hCbs = await sha256Hex(ABACUS_CFG.DEV_CBS_SALT + clean);
+    return timingSafeEqualDev(hCbs, ABACUS_CFG.DEV_CBS_HASH);
+  }}
+
+  function isLocalhostDev() {{
+    try {{
+      if (window.location.protocol === 'file:') return true;
+      const h = window.location.hostname;
+      return !h || h === 'localhost' || h === '127.0.0.1' || h === '::1';
+    }} catch (_) {{
+      return true;
+    }}
+  }}
+
+  function deveContarUnicoAbacusHoje() {{
+    if (isLocalhostDev()) return false;
+    try {{
+      const hoje = new Date().toISOString().slice(0, 10);
+      const marca = localStorage.getItem(ABACUS_CFG.LOCAL_HIT_KEY);
+      if (marca === hoje) return false;
+      localStorage.setItem(ABACUS_CFG.LOCAL_HIT_KEY, hoje);
+      return true;
+    }} catch (_) {{
+      return true;
+    }}
+  }}
+
+  function abacusEndpoint(acao, key) {{
+    return ABACUS_CFG.base + '/' + acao + '/' + encodeURIComponent(ABACUS_CFG.namespace) + '/' + encodeURIComponent(key);
+  }}
+
+  function parseValorAbacus(d) {{
+    if (!d || typeof d.value !== 'number') return null;
+    return d.value < 0 ? 0 : d.value;
+  }}
+
+  async function consultarAbacus(acao, key) {{
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 7000);
+    try {{
+      const r = await fetch(abacusEndpoint(acao, key), {{ cache: 'no-store', signal: ctrl.signal }});
+      if (r.status === 404) return 0;
+      if (!r.ok) return null;
+      const d = await r.json();
+      return parseValorAbacus(d);
+    }} catch (_) {{
+      return null;
+    }} finally {{
+      clearTimeout(timer);
+    }}
+  }}
+
+  function registrarVisitaGlobalAbacus() {{
+    if (promessaAbacus) return promessaAbacus;
+    const local = isLocalhostDev();
+    const acaoUnicos = deveContarUnicoAbacusHoje() ? 'hit' : 'get';
+    const acaoTotais = local ? 'get' : 'hit';
+    promessaAbacus = Promise.all([
+      consultarAbacus(acaoUnicos, ABACUS_CFG.keyUnicos),
+      consultarAbacus(acaoTotais, ABACUS_CFG.keyTotais)
+    ]).then((res) => {{
+      abacusStats = {{ unicos: res[0], totais: res[1] }};
+      return abacusStats;
+    }});
+    return promessaAbacus;
+  }}
+
+  async function lerStatsGlobaisAbacus() {{
+    const res = await Promise.all([
+      consultarAbacus('get', ABACUS_CFG.keyUnicos),
+      consultarAbacus('get', ABACUS_CFG.keyTotais)
+    ]);
+    abacusStats = {{ unicos: res[0], totais: res[1] }};
+    return abacusStats;
+  }}
+
   const loginGateOverlay = document.getElementById('loginGateOverlay');
   const formLoginGoogle = document.getElementById('formLoginGoogle');
   const inputGoogleNome = document.getElementById('inputGoogleNome');
@@ -7040,8 +7227,9 @@ def render_html(
       }}
     }} catch (_) {{}}
 
-    // A URL do contador pode estar em ./contador.json: espera carregar antes de enviar.
-    await carregarConfigContador();
+    // Dispara contagem global Abacus (únicos/dia + aberturas) e carrega webhook opcional em paralelo.
+    const abacusReq = registrarVisitaGlobalAbacus();
+    await Promise.all([carregarConfigContador(), abacusReq]);
 
     const sessaoExistente = lerSessaoGoogle();
     atualizarUIUsuario(sessaoExistente);
@@ -7377,7 +7565,57 @@ def render_html(
     }}
   }}
 
-  async function atualizarPainelDevStats() {{
+  function mostrarPilulaDevContador(stats) {{
+    let painel = document.getElementById('dev-contador');
+    if (!painel) {{
+      painel = document.createElement('div');
+      painel.id = 'dev-contador';
+      painel.setAttribute('role', 'status');
+      document.body.appendChild(painel);
+    }}
+    const st = stats || abacusStats;
+    const nUnicos = (st && st.unicos !== null && st.unicos !== undefined) ? fmtNumDev(st.unicos) : '—';
+    const nTotais = (st && st.totais !== null && st.totais !== undefined) ? fmtNumDev(st.totais) : '—';
+    const localBadge = isLocalhostDev()
+      ? '<span class="dev-contador-local" title="Em localhost apenas lê os dados globais sem somar">(localhost)</span>'
+      : '';
+    painel.innerHTML =
+      '<span class="dev-contador-rotulo">🌐 Global</span>' +
+      '<strong class="dev-contador-num" title="Visitantes únicos/dia no mundo inteiro">' + escHtml(nUnicos) + '</strong>' +
+      '<span class="dev-contador-local" title="Total de aberturas de página no mundo inteiro">únicos · <strong style="color:#fff;">' + escHtml(nTotais) + '</strong> aberturas</span>' +
+      localBadge +
+      '<button type="button" class="dev-contador-btn" data-dev-refresh aria-label="Atualizar" title="Atualizar contagem global">↻</button>' +
+      '<button type="button" class="dev-contador-btn" data-dev-modal aria-label="Abrir painel completo" title="Abrir painel detalhado">📊</button>' +
+      '<button type="button" class="dev-contador-btn" data-dev-logout aria-label="Esquecer este aparelho" title="Sair do Modo Dev e esquecer este aparelho">🔒</button>';
+    painel.style.display = 'flex';
+
+    const btnRef = painel.querySelector('[data-dev-refresh]');
+    const btnMod = painel.querySelector('[data-dev-modal]');
+    const btnOut = painel.querySelector('[data-dev-logout]');
+    if (btnRef) {{
+      btnRef.addEventListener('click', async () => {{
+        btnRef.disabled = true;
+        await atualizarPainelDevStats(true);
+      }});
+    }}
+    if (btnMod) {{
+      btnMod.addEventListener('click', async () => {{
+        await atualizarPainelDevStats(true);
+        modalDevStats.classList.add('aberto');
+      }});
+    }}
+    if (btnOut) {{
+      btnOut.addEventListener('click', () => {{
+        try {{ sessionStorage.removeItem('concursos_dev_autenticado'); }} catch (_) {{}}
+        esquecerAparelhoDev();
+        painel.style.display = 'none';
+        if (btnDevPanel) btnDevPanel.classList.remove('visivel');
+        if (modalDevStats) modalDevStats.classList.remove('aberto');
+      }});
+    }}
+  }}
+
+  async function atualizarPainelDevStats(forcarRefreshAbacus = false) {{
     await carregarConfigContador();
     let viewsLocais = 0;
     let logsLocais = [];
@@ -7390,23 +7628,40 @@ def render_html(
     );
     const loginsLocais = logsLocais.filter(l => String((l && l.evento) || '').toLowerCase().includes('login')).length;
     const nuvem = contagemNuvemAtiva();
-    const consulta = await buscarStatsNuvem();
+    const [abRes, consulta] = await Promise.all([
+      forcarRefreshAbacus ? lerStatsGlobaisAbacus() : (promessaAbacus || lerStatsGlobaisAbacus()),
+      buscarStatsNuvem()
+    ]);
     const dados = consulta.dados;
+    const abacusOk = !!(abRes && (abRes.unicos !== null || abRes.totais !== null));
+    const sheetsOk = !!(consulta.status === 'ok' && dados);
 
     const banner = document.getElementById('bannerNuvem');
     const aviso = document.getElementById('avisoModoLocal');
     let msgBanner = '';
-    if (consulta.status === 'ok' && dados) {{
+    if (abacusOk) {{
+      msgBanner = '🌐 <b>Contador Global Ativo (Abacus):</b> '
+        + '<b>' + escHtml(fmtNumDev(abRes.unicos)) + '</b> visitante(s) único(s)/dia e '
+        + '<b>' + escHtml(fmtNumDev(abRes.totais)) + '</b> abertura(s) totais no mundo inteiro.';
+      if (isLocalhostDev()) {{
+        msgBanner += ' <i>(Em localhost apenas lê os dados globais sem somar.)</i>';
+      }}
+      if (sheetsOk) {{
+        msgBanner += '<br>📊 <b>Planilha Google conectada:</b> histórico nominal de logins ativo.';
+      }} else if (consulta.status === 'sem_chave') {{
+        msgBanner += '<br>🔑 <i>Planilha opcional:</i> cole a chave de admin abaixo se quiser ver nomes/e-mails de logins.';
+      }}
+    }} else if (sheetsOk) {{
       msgBanner = '📊 <b>Planilha Google conectada:</b> os números de nuvem somam os acessos de todos os usuários.';
     }} else if (consulta.status === 'sem_chave') {{
-      msgBanner = '🔑 <b>Planilha configurada.</b> Cole a <b>chave de admin</b> (aba abaixo) para ver os totais de todos os usuários.';
+      msgBanner = '🔑 <b>Planilha configurada, e contador global offline agora.</b> Cole a <b>chave de admin</b> abaixo ou tente atualizar.';
     }} else if (consulta.status === 'erro') {{
-      msgBanner = '⏳ <b>Planilha configurada, mas não respondeu agora.</b> Confira a chave de admin e a implantação do Apps Script. Mostrando dados deste dispositivo.';
-    }} else if (consulta.status === 'sem_url') {{
-      msgBanner = '💾 <b>Sem planilha conectada:</b> a contagem é feita somente neste dispositivo (nada é enviado para fora).';
+      msgBanner = '⏳ <b>Servidores em nuvem não responderam agora.</b> Mostrando dados deste dispositivo.';
+    }} else {{
+      msgBanner = '💾 <b>Modo local/offline:</b> não foi possível alcançar o contador global nem há planilha conectada agora.';
     }}
     if (banner) banner.innerHTML = msgBanner;
-    if (aviso) aviso.style.display = (consulta.status === 'ok' && dados) ? 'none' : 'block';
+    if (aviso) aviso.style.display = (abacusOk || sheetsOk) ? 'none' : 'block';
 
     // Diagnóstico da chave no bloco de configuração
     const stAdmin = document.getElementById('statusAdminKey');
@@ -7414,7 +7669,7 @@ def render_html(
       if (!nuvem) {{
         stAdmin.textContent = 'Nenhuma URL do contador configurada no app (contador.json ou secret): a chave não é usada.';
       }} else if (!obterAdminKey()) {{
-        stAdmin.textContent = 'Nenhuma chave salva neste navegador — os totais da nuvem ficam ocultos.';
+        stAdmin.textContent = 'Nenhuma chave salva neste navegador — os logs nominais da planilha ficam ocultos.';
       }} else if (consulta.status === 'ok') {{
         stAdmin.textContent = '✅ Chave aceita pela planilha.';
       }} else {{
@@ -7440,25 +7695,32 @@ def render_html(
       }}
     }}
 
-    globalViewsCount = gViews;
+    globalViewsCount = (abRes && abRes.totais !== null) ? abRes.totais : gViews;
     globalLoginsCount = gLogins;
 
+    const elUnicosGlobais = document.getElementById('kpiTotalUnicosGlobais');
     const elGlobais = document.getElementById('kpiTotalAcessosGlobais');
     const elLogins = document.getElementById('kpiTotalLoginsGlobais');
     const elLocais = document.getElementById('kpiAcessosLocais');
     const elUnicos = document.getElementById('kpiUsuariosUnicos');
 
-    if (elGlobais) elGlobais.textContent = gViews !== null ? fmtNumDev(gViews) : (nuvem ? '—' : 'Sem planilha');
+    if (elUnicosGlobais) elUnicosGlobais.textContent = (abRes && abRes.unicos !== null) ? fmtNumDev(abRes.unicos) : '—';
+    if (elGlobais) elGlobais.textContent = (abRes && abRes.totais !== null) ? fmtNumDev(abRes.totais) : (gViews !== null ? fmtNumDev(gViews) : '—');
     if (elLogins) elLogins.textContent = gLogins !== null ? fmtNumDev(gLogins) : (nuvem ? '—' : fmtNumDev(loginsLocais));
     if (elLocais) elLocais.textContent = fmtNumDev(viewsLocais);
     if (elUnicos) elUnicos.textContent = fmtNumDev(gUnicos !== null ? gUnicos : contasLocais.size);
 
     if (btnDevPanel) {{
-      const numero = (gViews !== null) ? gViews : viewsLocais;
-      const rotulo = (gViews !== null) ? 'Acessos' : 'Acessos (local)';
-      btnDevPanel.innerHTML = `📊 ${{rotulo}}: <b>${{fmtNumDev(numero)}}</b> (Dev)`;
+      if (abacusOk) {{
+        btnDevPanel.innerHTML = `🌐 Global: <b>${{fmtNumDev(abRes.unicos)}}</b> únicos · <b>${{fmtNumDev(abRes.totais)}}</b> views`;
+      }} else if (gViews !== null) {{
+        btnDevPanel.innerHTML = `📊 Acessos (Planilha): <b>${{fmtNumDev(gViews)}}</b> (Dev)`;
+      }} else {{
+        btnDevPanel.innerHTML = `💻 Acessos (local): <b>${{fmtNumDev(viewsLocais)}}</b> (Dev)`;
+      }}
     }}
 
+    mostrarPilulaDevContador(abRes);
     renderLogsDev(logs);
 
     const inpClient = document.getElementById('inputDevGoogleClientId');
@@ -7467,10 +7729,32 @@ def render_html(
     if (inpHook) inpHook.value = obterAuditWebhookUrl();
   }}
 
+  function limparParamDevDaUrl() {{
+    try {{
+      const u = new URL(window.location.href);
+      let mudou = false;
+      if (u.searchParams.has('dev')) {{
+        u.searchParams.delete('dev');
+        mudou = true;
+      }}
+      if (u.hash === '#dev') {{
+        u.hash = '';
+        mudou = true;
+      }}
+      if (mudou) {{
+        window.history.replaceState({{}}, document.title, u.pathname + (u.search ? u.search : '') + u.hash);
+      }}
+    }} catch (_) {{}}
+  }}
+
   (async function verificarLinkDesenvolvedor() {{
     const params = new URLSearchParams(window.location.search);
     const devParam = params.get('dev') || '';
+    if (params.has('dev') || window.location.hash === '#dev') {{
+      limparParamDevDaUrl();
+    }}
     let autorizadoDev = false;
+    let veioDeLinkDev = false;
 
     // 1) E-mail do desenvolvedor, mas só com credencial Google verificada
     const sessaoAtual = lerSessaoGoogle();
@@ -7479,41 +7763,54 @@ def render_html(
       if (DEV_EMAILS_SHA256.has(hEmail)) autorizadoDev = true;
     }}
 
-    // 2) Parâmetro secreto ?dev=TOKEN
+    // 2) Parâmetro secreto ?dev=TOKEN (com proteção anti-força-bruta + lembrar aparelho)
     if (devParam) {{
-      const hashParam = await sha256Hex(devParam);
-      if (hashParam === DEV_TOKEN_SHA256) {{
+      const ok = await verificarChaveDev(devParam);
+      if (ok) {{
+        resetDevLock();
         autorizadoDev = true;
-        try {{
-          sessionStorage.setItem('concursos_dev_autenticado', '1');
-          // Limpa ?dev= da URL para não ir para o histórico nem ser compartilhado sem querer
-          const u = new URL(window.location.href);
-          u.searchParams.delete('dev');
-          window.history.replaceState({{}}, document.title, u.pathname + (u.search ? u.search : '') + u.hash);
-        }} catch (_) {{}}
+        veioDeLinkDev = true;
+        lembrarAparelhoDev(devParam);
+        try {{ sessionStorage.setItem('concursos_dev_autenticado', '1'); }} catch (_) {{}}
       }} else {{
+        registerDevFailSilent();
         console.warn('Parâmetro ?dev= inválido.');
       }}
     }}
 
-    // 3) Sessão de dev já liberada nesta aba (independe de ?dev= inválido na URL)
+    // 3) Sessão de dev já liberada nesta aba ou aparelho lembrado (revalida hash)
     if (!autorizadoDev) {{
       try {{
         if (sessionStorage.getItem('concursos_dev_autenticado') === '1') autorizadoDev = true;
       }} catch (_) {{}}
     }}
+    if (!autorizadoDev) {{
+      const chaveSalva = chaveDoAparelhoDev();
+      if (chaveSalva) {{
+        const okSalva = await verificarChaveDev(chaveSalva);
+        if (okSalva) {{
+          autorizadoDev = true;
+          try {{ sessionStorage.setItem('concursos_dev_autenticado', '1'); }} catch (_) {{}}
+        }} else {{
+          esquecerAparelhoDev();
+        }}
+      }}
+    }}
 
     if (autorizadoDev) {{
       btnDevPanel.classList.add('visivel');
-      await atualizarPainelDevStats();
-      if (devParam) modalDevStats.classList.add('aberto');
+      mostrarPilulaDevContador(abacusStats);
+      await atualizarPainelDevStats(false);
+      if (veioDeLinkDev) modalDevStats.classList.add('aberto');
     }} else {{
       btnDevPanel.classList.remove('visivel');
+      const pilula = document.getElementById('dev-contador');
+      if (pilula) pilula.style.display = 'none';
     }}
   }})();
 
   btnDevPanel.addEventListener('click', async () => {{
-    await atualizarPainelDevStats();
+    await atualizarPainelDevStats(true);
     modalDevStats.classList.add('aberto');
   }});
   document.getElementById('fecharModalDevStats').addEventListener('click', () => modalDevStats.classList.remove('aberto'));
@@ -7526,9 +7823,12 @@ def render_html(
   if (btnSairModoDev) {{
     btnSairModoDev.addEventListener('click', () => {{
       try {{ sessionStorage.removeItem('concursos_dev_autenticado'); }} catch (_) {{}}
+      esquecerAparelhoDev();
       btnDevPanel.classList.remove('visivel');
+      const pilula = document.getElementById('dev-contador');
+      if (pilula) pilula.style.display = 'none';
       modalDevStats.classList.remove('aberto');
-      alert('Modo Desenvolvedor desativado! O botão [🔐 Contador de Acessos] foi completamente ocultado, exatamente como qualquer visitante comum visualiza o site.');
+      alert('Modo Desenvolvedor desativado e aparelho esquecido! O contador global foi completamente ocultado, exatamente como qualquer visitante comum visualiza o site.');
     }});
   }}
 
@@ -7649,7 +7949,9 @@ def render_html(
   document.getElementById('btnExportarLogsDev').addEventListener('click', () => {{
     const relatorio = {{
       exportado_em: new Date().toISOString(),
-      modo: contagemNuvemAtiva() ? 'nuvem+local' : 'local',
+      modo: contagemNuvemAtiva() ? 'abacus+planilha+local' : 'abacus+local',
+      unicos_dia_globais: abacusStats.unicos,
+      aberturas_globais: abacusStats.totais,
       acessos_locais: Number(localStorage.getItem(LOCAL_VIEWS_KEY) || '0'),
       acessos_globais: globalViewsCount,
       logins_globais: globalLoginsCount,
