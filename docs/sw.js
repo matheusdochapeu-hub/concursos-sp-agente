@@ -1,7 +1,7 @@
 // Service Worker — Concursos
 // Estratégia: rede primeiro (para pegar a atualização diária) e cache como reserva offline.
 // Só intercepta a própria origem: OAuth do Google e planilha da contagem passam direto.
-const CACHE_NAME = "concursos-sp-v25";
+const CACHE_NAME = "concursos-sp-v26";
 const OFFLINE_FALLBACK = "./index.html";
 const ASSETS = [
   "./",
@@ -38,8 +38,11 @@ self.addEventListener("fetch", (event) => {
   const reqUrl = new URL(event.request.url);
   if (reqUrl.origin !== self.location.origin) return;
 
+  const isDocHtml = event.request.mode === "navigate" || reqUrl.pathname.endsWith("/") || reqUrl.pathname.endsWith("/index.html");
+  const netReq = isDocHtml ? new Request(reqUrl.href, { cache: "no-cache" }) : event.request;
+
   event.respondWith(
-    fetch(event.request)
+    fetch(netReq)
       .then((response) => {
         if (response && response.status === 200 && response.type === "basic") {
           const clone = response.clone();

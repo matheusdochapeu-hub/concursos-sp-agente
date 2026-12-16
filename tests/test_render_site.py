@@ -76,6 +76,9 @@ class TestRenderSite(unittest.TestCase):
         # Proteções: não inflar em localhost, lembrar aparelho, bloqueio anti-força-bruta.
         self.assertIn("DEV_LOCK_KEY", self.html)
         self.assertIn("lembrarAparelhoDev", self.html)
+        # ?dev= precisa ser capturado ANTES de aplicarEstadoDaURL/sincronizarURLBusca limparem a URL.
+        self.assertIn("const DEV_PARAM_INICIAL", self.html)
+        self.assertLess(self.html.index("const DEV_PARAM_INICIAL"), self.html.index("aplicarEstadoDaURL()"))
 
     def test_busca_compartilhavel(self):
         self.assertIn('id="btnCompartilharBusca"', self.html)

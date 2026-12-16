@@ -3684,6 +3684,30 @@ def render_html(
   </div>
 
 <script>
+  // Captura ?dev= (ou #dev=) ANTES que aplicarEstadoDaURL/sincronizarURLBusca limpem a query string.
+  const DEV_PARAM_INICIAL = (() => {{
+    try {{
+      const u = new URL(window.location.href);
+      let val = (u.searchParams.get('dev') || '').trim();
+      let mudou = false;
+      if (u.searchParams.has('dev')) {{
+        u.searchParams.delete('dev');
+        mudou = true;
+      }}
+      if (u.hash && (u.hash === '#dev' || u.hash.startsWith('#dev='))) {{
+        if (!val && u.hash.startsWith('#dev=')) val = decodeURIComponent(u.hash.slice(5)).trim();
+        u.hash = '';
+        mudou = true;
+      }}
+      if (mudou) {{
+        window.history.replaceState({{}}, document.title, u.pathname + (u.search ? u.search : '') + u.hash);
+      }}
+      return val;
+    }} catch (_) {{
+      return '';
+    }}
+  }})();
+
   let CATALOGO_BRASIL = [];
   let catalogoBrasilCarregado = false;
   let carregandoCatalogoBrasil = false;
@@ -4657,17 +4681,17 @@ def render_html(
         }}
       }}
       if (km && ['50', '100', '150', '250', '350'].includes(km) && cidadeRef) estadoFiltros.kmRef = km;
+      document.querySelectorAll('.uf-btn').forEach(b => b.classList.toggle('ativo', b.dataset.uf === ufSelecionada));
+      const valNorm = normStr(inputCargo ? inputCargo.value.trim() : '');
+      document.querySelectorAll('.cargo-quick').forEach(b => {{
+        b.classList.toggle('ativo', normStr(b.dataset.cargo) === valNorm);
+      }});
+      sincronizarBotoesFiltro();
+      aplicarFiltrosSp(false);
+      atualizarUIFiltrosSidebar();
     }} finally {{
       sincronizandoURL = false;
     }}
-    document.querySelectorAll('.uf-btn').forEach(b => b.classList.toggle('ativo', b.dataset.uf === ufSelecionada));
-    const valNorm = normStr(inputCargo ? inputCargo.value.trim() : '');
-    document.querySelectorAll('.cargo-quick').forEach(b => {{
-      b.classList.toggle('ativo', normStr(b.dataset.cargo) === valNorm);
-    }});
-    sincronizarBotoesFiltro();
-    aplicarFiltrosSp(false);
-    atualizarUIFiltrosSidebar();
     return true;
   }}
 
@@ -7628,105 +7652,111 @@ def render_html(
     );
     const loginsLocais = logsLocais.filter(l => String((l && l.evento) || '').toLowerCase().includes('login')).length;
     const nuvem = contagemNuvemAtiva();
-    const [abRes, consulta] = await Promise.all([
-      forcarRefreshAbacus ? lerStatsGlobaisAbacus() : (promessaAbacus || lerStatsGlobaisAbacus()),
-      buscarStatsNuvem()
-    ]);
-    const dados = consulta.dados;
+
+    // Atualiza Abacus imediatamente (sem esperar timeout da planilha Google)
+    const abRes = await (forcarRefreshAbacus ? lerStatsGlobaisAbacus() : (promessaAbacus || lerStatsGlobaisAbacus()));
     const abacusOk = !!(abRes && (abRes.unicos !== null || abRes.totais !== null));
-    const sheetsOk = !!(consulta.status === 'ok' && dados);
-
-    const banner = document.getElementById('bannerNuvem');
-    const aviso = document.getElementById('avisoModoLocal');
-    let msgBanner = '';
-    if (abacusOk) {{
-      msgBanner = '🌐 <b>Contador Global Ativo (Abacus):</b> '
-        + '<b>' + escHtml(fmtNumDev(abRes.unicos)) + '</b> visitante(s) único(s)/dia e '
-        + '<b>' + escHtml(fmtNumDev(abRes.totais)) + '</b> abertura(s) totais no mundo inteiro.';
-      if (isLocalhostDev()) {{
-        msgBanner += ' <i>(Em localhost apenas lê os dados globais sem somar.)</i>';
-      }}
-      if (sheetsOk) {{
-        msgBanner += '<br>📊 <b>Planilha Google conectada:</b> histórico nominal de logins ativo.';
-      }} else if (consulta.status === 'sem_chave') {{
-        msgBanner += '<br>🔑 <i>Planilha opcional:</i> cole a chave de admin abaixo se quiser ver nomes/e-mails de logins.';
-      }}
-    }} else if (sheetsOk) {{
-      msgBanner = '📊 <b>Planilha Google conectada:</b> os números de nuvem somam os acessos de todos os usuários.';
-    }} else if (consulta.status === 'sem_chave') {{
-      msgBanner = '🔑 <b>Planilha configurada, e contador global offline agora.</b> Cole a <b>chave de admin</b> abaixo ou tente atualizar.';
-    }} else if (consulta.status === 'erro') {{
-      msgBanner = '⏳ <b>Servidores em nuvem não responderam agora.</b> Mostrando dados deste dispositivo.';
-    }} else {{
-      msgBanner = '💾 <b>Modo local/offline:</b> não foi possível alcançar o contador global nem há planilha conectada agora.';
-    }}
-    if (banner) banner.innerHTML = msgBanner;
-    if (aviso) aviso.style.display = (abacusOk || sheetsOk) ? 'none' : 'block';
-
-    // Diagnóstico da chave no bloco de configuração
-    const stAdmin = document.getElementById('statusAdminKey');
-    if (stAdmin) {{
-      if (!nuvem) {{
-        stAdmin.textContent = 'Nenhuma URL do contador configurada no app (contador.json ou secret): a chave não é usada.';
-      }} else if (!obterAdminKey()) {{
-        stAdmin.textContent = 'Nenhuma chave salva neste navegador — os logs nominais da planilha ficam ocultos.';
-      }} else if (consulta.status === 'ok') {{
-        stAdmin.textContent = '✅ Chave aceita pela planilha.';
-      }} else {{
-        stAdmin.textContent = '⚠️ Chave salva, mas a planilha não respondeu. Confira se ela é igual à CHAVE_ADMIN do Apps Script.';
-      }}
-    }}
-    const inpAdmin = document.getElementById('inputDevAdminKey');
-    if (inpAdmin && !inpAdmin.value) inpAdmin.value = obterAdminKey();
-
-    let gViews = null, gLogins = null, gUnicos = null, logs = logsLocais;
-    if (dados) {{
-      const total = Number(dados.totalAcessos);
-      const totalLogins = Number(dados.totalLogins);
-      const unicos = Number(dados.usuariosUnicos);
-      if (Number.isFinite(total) && dados.totalAcessos !== null && dados.totalAcessos !== '') gViews = total;
-      if (Number.isFinite(totalLogins) && dados.totalLogins !== null && dados.totalLogins !== '') gLogins = totalLogins;
-      if (Number.isFinite(unicos) && dados.usuariosUnicos !== null && dados.usuariosUnicos !== '') gUnicos = unicos;
-      if (Array.isArray(dados.logs) && dados.logs.length > 0) {{
-        logs = dados.logs;
-        if (gLogins === null) {{
-          gLogins = dados.logs.filter(l => String((l && l.evento) || '').toLowerCase().includes('login')).length;
-        }}
-      }}
-    }}
-
-    globalViewsCount = (abRes && abRes.totais !== null) ? abRes.totais : gViews;
-    globalLoginsCount = gLogins;
 
     const elUnicosGlobais = document.getElementById('kpiTotalUnicosGlobais');
     const elGlobais = document.getElementById('kpiTotalAcessosGlobais');
     const elLogins = document.getElementById('kpiTotalLoginsGlobais');
     const elLocais = document.getElementById('kpiAcessosLocais');
     const elUnicos = document.getElementById('kpiUsuariosUnicos');
+    const banner = document.getElementById('bannerNuvem');
+    const aviso = document.getElementById('avisoModoLocal');
+    const stAdmin = document.getElementById('statusAdminKey');
 
-    if (elUnicosGlobais) elUnicosGlobais.textContent = (abRes && abRes.unicos !== null) ? fmtNumDev(abRes.unicos) : '—';
-    if (elGlobais) elGlobais.textContent = (abRes && abRes.totais !== null) ? fmtNumDev(abRes.totais) : (gViews !== null ? fmtNumDev(gViews) : '—');
-    if (elLogins) elLogins.textContent = gLogins !== null ? fmtNumDev(gLogins) : (nuvem ? '—' : fmtNumDev(loginsLocais));
-    if (elLocais) elLocais.textContent = fmtNumDev(viewsLocais);
-    if (elUnicos) elUnicos.textContent = fmtNumDev(gUnicos !== null ? gUnicos : contasLocais.size);
-
-    if (btnDevPanel) {{
+    const aplicarRenderStats = (consulta) => {{
+      const dados = consulta ? consulta.dados : null;
+      const sheetsOk = !!(consulta && consulta.status === 'ok' && dados);
+      let msgBanner = '';
       if (abacusOk) {{
-        btnDevPanel.innerHTML = `🌐 Global: <b>${{fmtNumDev(abRes.unicos)}}</b> únicos · <b>${{fmtNumDev(abRes.totais)}}</b> views`;
-      }} else if (gViews !== null) {{
-        btnDevPanel.innerHTML = `📊 Acessos (Planilha): <b>${{fmtNumDev(gViews)}}</b> (Dev)`;
+        msgBanner = '🌐 <b>Contador Global Ativo (Abacus):</b> '
+          + '<b>' + escHtml(fmtNumDev(abRes.unicos)) + '</b> visitante(s) único(s)/dia e '
+          + '<b>' + escHtml(fmtNumDev(abRes.totais)) + '</b> abertura(s) totais no mundo inteiro.';
+        if (isLocalhostDev()) {{
+          msgBanner += ' <i>(Em localhost apenas lê os dados globais sem somar.)</i>';
+        }}
+        if (sheetsOk) {{
+          msgBanner += '<br>📊 <b>Planilha Google conectada:</b> histórico nominal de logins ativo.';
+        }} else if (consulta && consulta.status === 'sem_chave') {{
+          msgBanner += '<br>🔑 <i>Planilha opcional:</i> cole a chave de admin abaixo se quiser ver nomes/e-mails de logins.';
+        }}
+      }} else if (sheetsOk) {{
+        msgBanner = '📊 <b>Planilha Google conectada:</b> os números de nuvem somam os acessos de todos os usuários.';
+      }} else if (consulta && consulta.status === 'sem_chave') {{
+        msgBanner = '🔑 <b>Planilha configurada, e contador global offline agora.</b> Cole a <b>chave de admin</b> abaixo ou tente atualizar.';
+      }} else if (consulta && consulta.status === 'erro') {{
+        msgBanner = '⏳ <b>Servidores em nuvem não responderam agora.</b> Mostrando dados deste dispositivo.';
       }} else {{
-        btnDevPanel.innerHTML = `💻 Acessos (local): <b>${{fmtNumDev(viewsLocais)}}</b> (Dev)`;
+        msgBanner = '💾 <b>Modo local/offline:</b> não foi possível alcançar o contador global nem há planilha conectada agora.';
       }}
-    }}
+      if (banner) banner.innerHTML = msgBanner;
+      if (aviso) aviso.style.display = (abacusOk || sheetsOk) ? 'none' : 'block';
 
-    mostrarPilulaDevContador(abRes);
-    renderLogsDev(logs);
+      if (stAdmin) {{
+        if (!nuvem) {{
+          stAdmin.textContent = 'Nenhuma URL do contador configurada no app (contador.json ou secret): a chave não é usada.';
+        }} else if (!obterAdminKey()) {{
+          stAdmin.textContent = 'Nenhuma chave salva neste navegador — os logs nominais da planilha ficam ocultos.';
+        }} else if (!consulta) {{
+          stAdmin.textContent = 'Consultando planilha…';
+        }} else if (consulta.status === 'ok') {{
+          stAdmin.textContent = '✅ Chave aceita pela planilha.';
+        }} else {{
+          stAdmin.textContent = '⚠️ Chave salva, mas a planilha não respondeu. Confira se ela é igual à CHAVE_ADMIN do Apps Script.';
+        }}
+      }}
+      const inpAdmin = document.getElementById('inputDevAdminKey');
+      if (inpAdmin && !inpAdmin.value) inpAdmin.value = obterAdminKey();
 
+      let gViews = null, gLogins = null, gUnicos = null, logs = logsLocais;
+      if (dados) {{
+        const total = Number(dados.totalAcessos);
+        const totalLogins = Number(dados.totalLogins);
+        const unicos = Number(dados.usuariosUnicos);
+        if (Number.isFinite(total) && dados.totalAcessos !== null && dados.totalAcessos !== '') gViews = total;
+        if (Number.isFinite(totalLogins) && dados.totalLogins !== null && dados.totalLogins !== '') gLogins = totalLogins;
+        if (Number.isFinite(unicos) && dados.usuariosUnicos !== null && dados.usuariosUnicos !== '') gUnicos = unicos;
+        if (Array.isArray(dados.logs) && dados.logs.length > 0) {{
+          logs = dados.logs;
+          if (gLogins === null) {{
+            gLogins = dados.logs.filter(l => String((l && l.evento) || '').toLowerCase().includes('login')).length;
+          }}
+        }}
+      }}
+
+      globalViewsCount = (abRes && abRes.totais !== null) ? abRes.totais : gViews;
+      globalLoginsCount = gLogins;
+
+      if (elUnicosGlobais) elUnicosGlobais.textContent = (abRes && abRes.unicos !== null) ? fmtNumDev(abRes.unicos) : '—';
+      if (elGlobais) elGlobais.textContent = (abRes && abRes.totais !== null) ? fmtNumDev(abRes.totais) : (gViews !== null ? fmtNumDev(gViews) : '—');
+      if (elLogins) elLogins.textContent = gLogins !== null ? fmtNumDev(gLogins) : (nuvem ? '—' : fmtNumDev(loginsLocais));
+      if (elLocais) elLocais.textContent = fmtNumDev(viewsLocais);
+      if (elUnicos) elUnicos.textContent = fmtNumDev(gUnicos !== null ? gUnicos : contasLocais.size);
+
+      if (btnDevPanel) {{
+        if (abacusOk) {{
+          btnDevPanel.innerHTML = `🌐 Global: <b>${{fmtNumDev(abRes.unicos)}}</b> únicos · <b>${{fmtNumDev(abRes.totais)}}</b> views`;
+        }} else if (gViews !== null) {{
+          btnDevPanel.innerHTML = `📊 Acessos (Planilha): <b>${{fmtNumDev(gViews)}}</b> (Dev)`;
+        }} else {{
+          btnDevPanel.innerHTML = `💻 Acessos (local): <b>${{fmtNumDev(viewsLocais)}}</b> (Dev)`;
+        }}
+      }}
+
+      mostrarPilulaDevContador(abRes);
+      renderLogsDev(logs);
+    }};
+
+    aplicarRenderStats(null);
     const inpClient = document.getElementById('inputDevGoogleClientId');
     if (inpClient) inpClient.value = obterClientId();
     const inpHook = document.getElementById('inputDevWebhookUrl');
     if (inpHook) inpHook.value = obterAuditWebhookUrl();
+
+    const consulta = await buscarStatsNuvem();
+    aplicarRenderStats(consulta);
   }}
 
   function limparParamDevDaUrl() {{
@@ -7737,7 +7767,7 @@ def render_html(
         u.searchParams.delete('dev');
         mudou = true;
       }}
-      if (u.hash === '#dev') {{
+      if (u.hash === '#dev' || (u.hash && u.hash.startsWith('#dev='))) {{
         u.hash = '';
         mudou = true;
       }}
@@ -7749,8 +7779,8 @@ def render_html(
 
   (async function verificarLinkDesenvolvedor() {{
     const params = new URLSearchParams(window.location.search);
-    const devParam = params.get('dev') || '';
-    if (params.has('dev') || window.location.hash === '#dev') {{
+    const devParam = (DEV_PARAM_INICIAL || params.get('dev') || '').trim();
+    if (params.has('dev') || window.location.hash === '#dev' || window.location.hash.startsWith('#dev=')) {{
       limparParamDevDaUrl();
     }}
     let autorizadoDev = false;
@@ -7800,8 +7830,8 @@ def render_html(
     if (autorizadoDev) {{
       btnDevPanel.classList.add('visivel');
       mostrarPilulaDevContador(abacusStats);
-      await atualizarPainelDevStats(false);
       if (veioDeLinkDev) modalDevStats.classList.add('aberto');
+      await atualizarPainelDevStats(false);
     }} else {{
       btnDevPanel.classList.remove('visivel');
       const pilula = document.getElementById('dev-contador');
