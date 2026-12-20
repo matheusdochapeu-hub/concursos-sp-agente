@@ -1,151 +1,4 @@
 {
- "https://www.pciconcursos.com.br/noticias/setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428": {
-  "first_seen": "2026-10-21",
-  "hash": "0dbb87d1fc3c",
-  "fisio_linhas": [],
-  "salario_max_texto": 10428.05,
-  "tem_medio": true,
-  "ia": {
-   "cargos": [
-    {
-     "nome": "Agente de Apoio Operacional",
-     "escolaridade": "fundamental",
-     "vagas": "6 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Agente de Suporte Funerário",
-     "escolaridade": "fundamental",
-     "vagas": "3 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Agente Funerário",
-     "escolaridade": "fundamental",
-     "vagas": "4 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Condutor de Veículos e Máquinas",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga + CR",
-     "salario": null
-    },
-    {
-     "nome": "Motorista Especializado",
-     "escolaridade": "fundamental",
-     "vagas": "3 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Oficial de Serviços",
-     "escolaridade": "fundamental",
-     "vagas": "1 vaga + CR",
-     "salario": null
-    },
-    {
-     "nome": "Agente Administrativo",
-     "escolaridade": "medio",
-     "vagas": "8 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Agente de Fiscalização",
-     "escolaridade": "medio",
-     "vagas": "5 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Agente de Suporte Técnico",
-     "escolaridade": "medio",
-     "vagas": "4 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Assistente de S.V.O.",
-     "escolaridade": "medio",
-     "vagas": "2 vagas + CR",
-     "salario": null
-    },
-    {
-     "nome": "Técnico em Segurança do Trabalho",
-     "escolaridade": "tecnico",
-     "vagas": "1 vaga + CR",
-     "salario": null
-    },
-    {
-     "nome": "Analista Técnico (Informática)",
-     "escolaridade": "superior",
-     "vagas": "1 vaga + CR",
-     "salario": null
-    },
-    {
-     "nome": "Assistente Social",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null
-    },
-    {
-     "nome": "Engenheiro Civil",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": null
-    }
-   ],
-   "salario_min": 2571.28,
-   "salario_max": 10428.05
-  },
-  "ia_model": "gemini-3.5-flash-lite",
-  "first_seen_ts": "2026-10-20T07:00:00-03:00",
-  "is_baseline": true,
-  "schema_version": 3,
-  "detalhes": {
-   "arquivos_edital": [
-    "EDITAL Nº 01/2026"
-   ],
-   "link_provas": "https://www.pciconcursos.com.br/provas/campinas-sp",
-   "link_banca": "https://setec.sp.gov.br/https:/setec.sp.gov.br/",
-   "nome_banca": "SETEC - Serviços Técnicos Gerais",
-   "data_prova": "17/01/2027",
-   "regime": "Estatutário",
-   "beneficios": "Vale-alimentação/refeição no valor de R$ 2.150,12. Para o cargo de Agente de Fiscalização pode haver prêmio de · Prêmio de produtividade de até 85%",
-   "jornada": "30 horas semanais",
-   "cargos_li": [
-    "Agente de Apoio Operacional (6 vagas + CR)",
-    "Agente de Suporte Funerário (3 vagas + CR)",
-    "Agente Funerário (4 vagas + CR)",
-    "Condutor de Veículos e Máquinas (1 vaga + CR)",
-    "Motorista Especializado (3 vagas + CR)",
-    "Oficial de Serviços (1 vaga + CR)",
-    "Agente Administrativo (8 vagas + CR)",
-    "Agente de Fiscalização (5 vagas + CR)",
-    "Agente de Suporte Técnico (4 vagas + CR)",
-    "Assistente de S.V.O. (2 vagas + CR)",
-    "Técnico em Segurança do Trabalho (1 vaga + CR)",
-    "Analista Técnico (Informática) (1 vaga + CR)",
-    "Assistente Social (CR)",
-    "Engenheiro Civil (CR)"
-   ],
-   "isencao": "As taxas de inscrição variam conforme o cargo ( R$ 48,00 para fundamental, R$ 55,00 para médio/técnico, R$ 78,00 para superior). Haverá possibilidade de isenção conforme critérios do edital, com solicitações entre 8 e 18 de setembro de 2026.",
-   "salario_min": 2571.28,
-   "salario_max": 10428.05,
-   "faixa_salarial": "R$ 2.571,28 a R$ 10.428,05",
-   "cargos_salarios": {
-    "agente de apoio operacional": 2571.28,
-    "motorista especializado": 2571.28,
-    "analista tecnico": 10428.05,
-    "engenheiro civil": 10428.05
-   },
-   "taxa_inscricao": "R$ 48,00 a R$ 78,00",
-   "taxa_min": 48.0,
-   "taxa_max": 78.0,
-   "beneficios_total": 2150.12,
-   "etapas_prova": "Prova Objetiva"
-  },
-  "salario_min": 2571.28,
-  "salario_max": 10428.05,
-  "faixa_salarial": "R$ 2.571,28 a R$ 10.428,05"
- },
  "https://www.pciconcursos.com.br/noticias/ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos": {
   "first_seen": "2026-10-21",
   "hash": "d801b146bf96",
@@ -884,40 +737,6 @@
    "taxa_max": 384.2,
    "beneficios_total": 0.0,
    "etapas_prova": "Prova Objetiva"
-  }
- },
- "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-para-professor-titular-na-faculdade-de-filosofia-e-ciencias-de-marilia-sp": {
-  "first_seen": "2026-11-03",
-  "first_seen_ts": "2026-11-03T14:41:05.874969-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "3347d6da07ab",
-  "fisio_linhas": [],
-  "salario_max_texto": 25261.98,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Professor Titular na disciplina de Produção e Percepção da Fala, junto ao Departamento de Fonoaudiologia (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 229/2026"
-   ],
-   "link_banca": "https://www.unesp.br/",
-   "nome_banca": "Universidade Estadual Paulista \"Júlio de Mesquita Filho\" (UNESP)",
-   "data_prova": "Consultar edital",
-   "regime": "Consultar edital",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "Consultar edital",
-   "isencao": "A taxa de inscrição é de R$ 286,00. (Hipóteses de isenção/redução: consultar edital — geralmente CadÚnico/baixa renda ou doadores de sangue/medula).",
-   "taxa_inscricao": "R$ 286,00",
-   "taxa_min": 286.0,
-   "taxa_max": 286.0,
-   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
   }
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540": {
@@ -26173,5 +25992,44 @@
    ]
   },
   "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-salarios-de-ate-3405": {
+  "first_seen": "2026-12-20",
+  "first_seen_ts": "2026-12-20T12:37:31.829494-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "e72add10b353",
+  "fisio_linhas": [],
+  "salario_max_texto": 3405.96,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Auxiliar de Saúde Bucal (1 vaga)",
+    "Agente Comunitário de Saúde (1 vaga)",
+    "Operador de Máquinas (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 03/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "14/02/2027",
+   "regime": "Estatutário",
+   "beneficios": "Vale-alimentação de R$ 920,00 e contratações sob regime estatutário para diversos setores municipais · Vale-alimentação de R$ 920,00.",
+   "beneficios_total": 920.0,
+   "jornada": "40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática",
+   "cargos_salarios": {
+    "auxiliar de saude bucal": 2096.52,
+    "operador de maquinas": 2096.52
+   },
+   "faixa_salarial": "R$ 2.096,52 a R$ 3.405,96",
+   "salario_min_texto": 2096.52,
+   "salario_max_texto": 3405.96
+  }
  }
 }
