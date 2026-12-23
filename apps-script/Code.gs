@@ -375,7 +375,9 @@ function getAba() {
 }
 
 function limpar(valor, padrao, max) {
-  const s = (valor === null || valor === undefined) ? '' : String(valor).trim();
+  let s = (valor === null || valor === undefined) ? '' : String(valor).trim();
+  // Neutraliza formula injection do Google Sheets (=, +, -, @) antes de gravar.
+  if (s && /^[\t\r\n ]*[=+\-@]/.test(s)) s = "'" + s;
   return (s || padrao).slice(0, max);
 }
 
