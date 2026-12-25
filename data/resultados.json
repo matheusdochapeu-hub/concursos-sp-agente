@@ -1,12 +1,12 @@
 {
- "gerado_em": "24/12/2026 14:09",
- "gerado_em_iso": "2026-12-24T14:09:31.975513-03:00",
+ "gerado_em": "25/12/2026 14:10",
+ "gerado_em_iso": "2026-12-25T14:10:38.885811-03:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/sudeste/",
- "total_sp": 229,
- "total_brasil": 935,
+ "total_sp": 232,
+ "total_brasil": 979,
  "ia_ativa": true,
- "novos_ultimas_24h": 37,
- "encerrando_proximos_dias": 45,
+ "novos_ultimas_24h": 3,
+ "encerrando_proximos_dias": 64,
  "fisioterapia": [
   {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil",
@@ -45,10 +45,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Ajudante Geral Masculino (20 vagas)",
@@ -503,6 +503,195 @@
    }
   },
   {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
+   "orgao": "Comando do 8º Distrito Naval - Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 8º Distrito Naval prorroga seleções com 39 vagas de Oficiais RM2 em SP e PR",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "39 vagas",
+   "cargos_resumo": "Oficiais temporários RM2",
+   "niveis": "Superior",
+   "salario_max_listagem": null,
+   "salario_min_listagem": null,
+   "inscricao_ate": "Prorrogado até 11/01/2027",
+   "cidade": "São Paulo",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "banca": "Comando do 8º Distrito Naval (Marinha do Brasil)",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr#links",
+   "arquivos_edital": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD)",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 02 ACRÉSCIMO DE VAGA",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 01 RETIFICAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 03/2026 PRORROGAÇÃO",
+    "AVISO Nº 03/2026 NOTA INFORMATIVA Nº 02/2026 PRORROGAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 04 ACRÉSCIMO DE VAGAS",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 VERSÃO RETIFICADA",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 VERSÃO RETIFICADA"
+   ],
+   "data_prova": "Consultar edital",
+   "regime_geral": "Temporário",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "Consultar edital",
+   "isencao": "Taxa de inscrição de R$ 150,00. Informações sobre isenção constam no edital completo.",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "R$ 150,00",
+   "taxa_min": 150.0,
+   "taxa_max": 150.0,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
+   "inscricao_status": {
+    "data_fim_iso": "2027-01-11",
+    "dias_restantes": 17,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 17 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Medicina - Auditoria Médica, São Paulo - SP (1 vaga)",
+    "Medicina - Endocrinologia, São Paulo - SP (1 vaga)",
+    "STA - Segurança do Tráfego Aquaviário, Santos - SP (2 vagas)",
+    "STA - Segurança do Tráfego Aquaviário, Paranaguá - PR (1 vaga)",
+    "Inglês (Letras), São Paulo - SP (1 vaga)",
+    "Fisioterapia, São Paulo - SP (1 vaga)",
+    "Administração, São Paulo - SP (2 vagas)",
+    "Administração, Iperó - SP (1 vaga)",
+    "Ciências Contábeis, São Paulo - SP (3 vagas)",
+    "Comunicação Social, São Paulo - SP (1 vaga)",
+    "Informática, São Paulo - SP (1 vaga)",
+    "Engenharia Civil, São Paulo - SP (2 vagas)",
+    "Engenharia Civil, Iperó - SP (1 vaga)",
+    "Engenharia de Materiais, São Paulo - SP (1 vaga)",
+    "Engenharia de Produção, Iperó - SP (1 vaga)",
+    "Engenharia de Produção, São Paulo - SP (2 vagas)",
+    "Engenharia de Sistemas de Computação, Iperó - SP (1 vaga)",
+    "Engenharia de Sistemas de Computação, São Paulo - SP (1 vaga)",
+    "Engenharia de Telecomunicações, São Paulo - SP (1 vaga)",
+    "Engenharia Elétrica, São Paulo - SP (4 vagas)",
+    "Engenharia Elétrica, Iperó - SP (2 vagas)",
+    "Engenharia Eletrônica, Iperó - SP (1 vaga)",
+    "Engenharia Eletrônica, São Paulo - SP (4 vagas)",
+    "Engenharia Mecânica, São Paulo - SP (1 vaga)",
+    "Engenharia Naval, São Paulo - SP (1 vaga)",
+    "Engenharia Química, São Paulo - SP (1 vaga)",
+    "Medicina - Auditoria Médica",
+    "Medicina - Endocrinologia",
+    "STA - Segurança do Tráfego Aquaviário",
+    "Inglês (Letras)",
+    "Fisioterapia",
+    "Administração",
+    "Ciências Contábeis",
+    "Comunicação Social",
+    "Informática",
+    "Engenharia Civil",
+    "Engenharia de Materiais",
+    "Engenharia de Produção",
+    "Engenharia de Sistemas de Computação",
+    "Engenharia de Telecomunicações",
+    "Engenharia Elétrica",
+    "Engenharia Eletrônica",
+    "Engenharia Mecânica",
+    "Engenharia Naval",
+    "Engenharia Química"
+   ],
+   "cargos_salarios": {},
+   "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [
+    "Fisioterapia, São Paulo - SP (1 vaga)"
+   ],
+   "fisio": true,
+   "fisio_detalhes": {
+    "cargo": "Fisioterapia",
+    "vagas": "1 vaga imediata",
+    "vagas_imediatas": 1,
+    "tem_cr": false,
+    "salario": null,
+    "salario_bruto": null,
+    "salario_total": null,
+    "salario_exibicao": "Consultar edital",
+    "salario_detalhe": "Faixa bruta no edital: Consultar edital (+ auxílios legais)",
+    "carga_horaria": "Consultar edital",
+    "regime": "Temporário (Oficial RM2)",
+    "escolaridade_tipo": "superior",
+    "requisitos": "Ensino superior em Fisioterapia",
+    "beneficios": "Consultar edital",
+    "resumo_conteudo": [
+     "Língua Portuguesa (Comando do 8º Distrito Naval (Marinha do Brasil)): Interpretação de textos, ortografia oficial, morfologia, sintaxe, concordância, regência, crase e pontuação",
+     "Políticas Públicas de Saúde e Legislação do SUS: Constituição Federal (arts. 196 a 200), Leis Orgânicas da Saúde (8.080/90 e 8.142/90), PNAB e Redes de Atenção à Saúde",
+     "Fundamentos de Fisioterapia: Anatomia, fisiologia humana e do exercício, neurofisiologia, biomecânica, cinesiologia, semiologia e avaliação cinético-funcional",
+     "Recursos Terapêuticos: Cinesioterapia, eletrotermofototerapia, mecanoterapia, terapia manual, hidroterapia, órteses e próteses",
+     "Fisioterapia Clínica e Preventiva: Traumato-ortopédica, reumatológica, neurofuncional (adulto e infantil), cardiorrespiratória, uroginecológica, geriátrica e Saúde da Família",
+     "Ética e Legislação Profissional: Código de Ética e Deontologia da Fisioterapia e resoluções do COFFITO/CREFITO"
+    ]
+   },
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": null,
+   "superior_itens": [
+    {
+     "nome": "Fisioterapia",
+     "vagas": "39 vagas imediatas",
+     "vagas_imediatas": 39,
+     "tem_cr": false,
+     "salario": null,
+     "salario_bruto": null,
+     "salario_total": null,
+     "salario_detalhe": "Faixa bruta no edital: Consultar edital (+ auxílios legais)",
+     "carga_horaria": "Consultar edital",
+     "regime": "Temporário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Aceita formações diversas: Direito, Ciências Contábeis, Economia, Administração, Fisioterapia (CREFITO), Medicina (CRM) (confirmar no edital). Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa (Comando do 8º Distrito Naval (Marinha do Brasil)): Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Fisioterapia): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Aceita formações diversas: Direito, Ciências Contábeis, Economia, Administração, Fisioterapia (CREFITO), Medicina (CRM) (confirmar no edital).",
+   "termos_formacao": [
+    "advogado",
+    "bacharel em direito",
+    "direito",
+    "contador",
+    "contabilidade",
+    "ciencias contabeis",
+    "ciências contábeis",
+    "economista",
+    "economia",
+    "ciencias economicas",
+    "administrador",
+    "administracao",
+    "administração",
+    "fisioterapia",
+    "medicina"
+   ],
+   "links_provas_map": {
+    "fisio": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/fisioterapeuta-comando-do-8o-distrito-naval",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/fisioterapeuta",
+     "url_banca": "https://www.pciconcursos.com.br/provas/comando-do-8o-distrito-naval",
+     "cargo_busca": "Fisioterapeuta",
+     "banca_busca": "Comando do 8º Distrito Naval",
+     "label_combo": "Fisioterapeuta · Comando do 8º Distrito Naval"
+    },
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/fisioterapeuta-comando-do-8o-distrito-naval",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/fisioterapeuta",
+     "url_banca": "https://www.pciconcursos.com.br/provas/comando-do-8o-distrito-naval",
+     "cargo_busca": "Fisioterapeuta",
+     "banca_busca": "Comando do 8º Distrito Naval",
+     "label_combo": "Fisioterapeuta · Comando do 8º Distrito Naval"
+    }
+   }
+  },
+  {
    "url": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu",
    "orgao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
    "titulo": "FAMESP - SP abre oito processos seletivos com salários de até R$ 6.577,10 em Bauru e Botucatu",
@@ -543,10 +732,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Enfermagem (1 vaga)",
@@ -722,10 +911,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Enfermagem (2 vagas)",
@@ -863,10 +1052,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Operador de Equipamento Pesado (1 vaga)",
@@ -1270,10 +1459,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Apreensor de Animais (CR)",
@@ -1618,10 +1807,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Operacional",
@@ -1898,10 +2087,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Operador de Máquina (5 vagas)",
@@ -2118,10 +2307,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Obras e Serviços",
@@ -2354,10 +2543,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Básica Infantil (PEBIN) (1 vaga e cadastro reserva)",
@@ -2525,10 +2714,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Fisioterapeuta",
@@ -2715,10 +2904,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Adm PPI/VS",
@@ -2954,10 +3143,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -3181,10 +3370,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2026-12-29",
-    "dias_restantes": 5,
+    "dias_restantes": 4,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Diversos (1 vaga)",
@@ -3315,7 +3504,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta (1 vaga)"
    ],
@@ -3467,10 +3656,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-13",
-    "dias_restantes": 20,
+    "dias_restantes": 19,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 20 dias para encerrar"
+    "aviso_texto": "Faltam 19 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -3690,10 +3879,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2026-12-29",
-    "dias_restantes": 5,
+    "dias_restantes": 4,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais Feminino (cadastro reserva)",
@@ -3899,10 +4088,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-24",
-    "dias_restantes": 31,
+    "dias_restantes": 30,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 31 dias para encerrar"
+    "aviso_texto": "Faltam 30 dias para encerrar"
    },
    "cargos_lista": [
     "Assessor de Imprensa",
@@ -4129,10 +4318,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -4398,10 +4587,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar Administrativo (1 vaga)",
@@ -4604,10 +4793,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Atendente Feminino (1 vaga e cadastro reserva)",
@@ -4746,10 +4935,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Professor substituto na área de Ciências da Saúde, subárea de Fisioterapia e Terapia Ocupacional (1 vaga)",
@@ -4885,10 +5074,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Edital Nº 242/2026: Professor Substituto na área de Ciências da Saúde, subárea de conhecimento: Fisioterapia e Terapia Ocupacional (1 vaga com inscrições prorrogadas)",
@@ -5021,10 +5210,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Ciências Humanas e Ciências Sociais",
@@ -5373,10 +5562,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-26",
-    "dias_restantes": 33,
+    "dias_restantes": 32,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 33 dias para encerrar"
+    "aviso_texto": "Faltam 32 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Administrativo II, área de atuação: Administrativa (1 vaga)",
@@ -5492,10 +5681,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-26",
-    "dias_restantes": 33,
+    "dias_restantes": 32,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 33 dias para encerrar"
+    "aviso_texto": "Faltam 32 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Administrativo II (Área de atuação: Acadêmica) (1 vaga)",
@@ -5611,10 +5800,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Aluno-Soldado PM (2.000 vagas)",
@@ -5731,10 +5920,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Agente de Infraestrutura (Condutor de Veículos de Urgência) (3 vagas)",
@@ -5853,10 +6042,10 @@
    "etapas_prova": "Prova Objetiva · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Guarda Municipal 3ª Classe (100 vagas)"
@@ -5940,10 +6129,10 @@
    "etapas_prova": "Prova Objetiva · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Guarda Civil Municipal Feminino (10 vagas)",
@@ -6028,10 +6217,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-17",
-    "dias_restantes": 24,
+    "dias_restantes": 23,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 24 dias para encerrar"
+    "aviso_texto": "Faltam 23 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Saúde Bucal (1 vaga)",
@@ -6118,10 +6307,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Apreensor de Animais (CR)",
@@ -6466,10 +6655,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-26",
-    "dias_restantes": 33,
+    "dias_restantes": 32,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 33 dias para encerrar"
+    "aviso_texto": "Faltam 32 dias para encerrar"
    },
    "cargos_lista": [
     "Técnico em Radiologia (1 vaga)"
@@ -6551,10 +6740,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Combate às Endemias (1 vaga e cadastro reserva)"
@@ -6639,10 +6828,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Comunitário de Saúde, Bairro Iperó (1 vaga)",
@@ -6727,10 +6916,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-03",
-    "dias_restantes": 10,
+    "dias_restantes": 9,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
    },
    "cargos_lista": [
     "Agente Comunitário de Saúde (3 vagas)",
@@ -6817,10 +7006,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-02-04",
-    "dias_restantes": 42,
+    "dias_restantes": 41,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 42 dias para encerrar"
+    "aviso_texto": "Faltam 41 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Comunitário de Saúde, UBS Braz Cavenaghi",
@@ -6913,10 +7102,10 @@
    "etapas_prova": "Prova Objetiva · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-31",
-    "dias_restantes": 38,
+    "dias_restantes": 37,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 38 dias para encerrar"
+    "aviso_texto": "Faltam 37 dias para encerrar"
    },
    "cargos_lista": [
     "Bombeiro Municipal (16 vagas)",
@@ -6928,7 +7117,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -7002,10 +7191,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Administrativo (29 vagas)",
@@ -7164,10 +7353,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Ajudante Geral Masculino (20 vagas)",
@@ -7655,10 +7844,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Fiscal de Meio Ambiente, 1ª Classe (2 vagas)",
@@ -7819,10 +8008,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-26",
-    "dias_restantes": 33,
+    "dias_restantes": 32,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 33 dias para encerrar"
+    "aviso_texto": "Faltam 32 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Administrativo (3 vagas e cadastro reserva)",
@@ -7949,10 +8138,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Programador de Computador (1 vaga)",
@@ -8086,10 +8275,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-02-04",
-    "dias_restantes": 42,
+    "dias_restantes": 41,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 42 dias para encerrar"
+    "aviso_texto": "Faltam 41 dias para encerrar"
    },
    "cargos_lista": [
     "Motorista Parlamentar (cadastro reserva)",
@@ -8223,10 +8412,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (4 vagas)",
@@ -8374,10 +8563,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-18",
-    "dias_restantes": 56,
+    "dias_restantes": 55,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 56 dias para encerrar"
+    "aviso_texto": "Faltam 55 dias para encerrar"
    },
    "cargos_lista": [
     "Técnico em Segurança do Trabalho (1 vaga)",
@@ -8564,10 +8753,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Técnico Administrativo (17 vagas)",
@@ -8769,10 +8958,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Administrativo",
@@ -8891,10 +9080,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-03",
-    "dias_restantes": 41,
+    "dias_restantes": 40,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 41 dias para encerrar"
+    "aviso_texto": "Faltam 40 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (2 vagas)",
@@ -9045,10 +9234,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Enfermagem (1 vaga)",
@@ -9225,10 +9414,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Médico Radiologista (1 vaga)",
@@ -9355,10 +9544,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Social (1 vaga)",
@@ -9487,10 +9676,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Técnico de Enfermagem (1 vaga)",
@@ -9612,10 +9801,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Educador(a) Social, área Barbearia e Cabeleireiro (cadastro reserva)",
@@ -9816,10 +10005,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Técnico de Laboratório, área Informática (3 vagas)",
@@ -9951,10 +10140,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Limpeza (7 vagas)",
@@ -9984,7 +10173,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -10107,10 +10296,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Operador de Equipamento Pesado (1 vaga)",
@@ -10514,10 +10703,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Ajudante de Obras e Serviços",
@@ -10675,10 +10864,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Sanitário (1 vaga)",
@@ -10836,10 +11025,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Desenvolvimento Infantil",
@@ -10982,10 +11171,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-02-05",
-    "dias_restantes": 43,
+    "dias_restantes": 42,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 43 dias para encerrar"
+    "aviso_texto": "Faltam 42 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Comunitário de Saúde (1 vaga e cadastro reserva)",
@@ -11005,7 +11194,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -11115,10 +11304,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Operacional",
@@ -11394,10 +11583,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-25",
-    "dias_restantes": 1,
+    "dias_restantes": 0,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⚠️ INSCRIÇÕES ENCERRANDO · Termina amanhã (1 dia)!"
+    "aviso_texto": "🚨 ÚLTIMO DIA DE INSCRIÇÃO (Encerra hoje!)"
    },
    "cargos_lista": [
     "Diretor de Escola Educação Infantil",
@@ -11566,10 +11755,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Agente de Controle de Vetores",
@@ -11705,10 +11894,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Operador de Máquina (5 vagas)",
@@ -11925,10 +12114,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Obras e Serviços",
@@ -12160,10 +12349,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Desenvolvimento Infantil (ADI) (10 vagas)",
@@ -12304,10 +12493,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Procurador Jurídico (1 vaga)",
@@ -12513,10 +12702,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Limpeza I (15 vagas)",
@@ -12679,10 +12868,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Limpeza I (10 vagas)",
@@ -12840,10 +13029,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Básica Infantil (PEBIN) (1 vaga e cadastro reserva)",
@@ -13011,10 +13200,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Fisioterapeuta",
@@ -13201,10 +13390,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Adm PPI/VS",
@@ -13440,10 +13629,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-19",
-    "dias_restantes": 26,
+    "dias_restantes": 25,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 26 dias para encerrar"
+    "aviso_texto": "Faltam 25 dias para encerrar"
    },
    "cargos_lista": [
     "Ajudante de Serviços Gerais Feminino (2 vagas)",
@@ -13654,10 +13843,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Faxineira",
@@ -13804,10 +13993,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Trânsito",
@@ -13973,10 +14162,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Monitor de Transporte (1 vaga e cadastro reserva)",
@@ -14115,10 +14304,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -14339,10 +14528,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-17",
-    "dias_restantes": 24,
+    "dias_restantes": 23,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 24 dias para encerrar"
+    "aviso_texto": "Faltam 23 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Sanitário (1 vaga)",
@@ -14478,10 +14667,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Motorista Nível I",
@@ -14644,10 +14833,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2026-12-29",
-    "dias_restantes": 5,
+    "dias_restantes": 4,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Diversos (1 vaga)",
@@ -14778,7 +14967,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta (1 vaga)"
    ],
@@ -14930,10 +15119,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços (3 vagas)",
@@ -15068,10 +15257,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-13",
-    "dias_restantes": 20,
+    "dias_restantes": 19,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 20 dias para encerrar"
+    "aviso_texto": "Faltam 19 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -15291,10 +15480,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2026-12-29",
-    "dias_restantes": 5,
+    "dias_restantes": 4,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais Feminino (cadastro reserva)",
@@ -15500,10 +15689,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Merendeira (1 vaga)",
@@ -15718,10 +15907,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-24",
-    "dias_restantes": 31,
+    "dias_restantes": 30,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 31 dias para encerrar"
+    "aviso_texto": "Faltam 30 dias para encerrar"
    },
    "cargos_lista": [
     "Assessor de Imprensa",
@@ -15947,10 +16136,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Assistente Social",
@@ -16123,10 +16312,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Ajudante Geral Feminino (2 vagas)",
@@ -16293,10 +16482,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-09",
-    "dias_restantes": 16,
+    "dias_restantes": 15,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 16 dias para encerrar"
+    "aviso_texto": "Faltam 15 dias para encerrar"
    },
    "cargos_lista": [
     "Fonoaudiólogo Educacional (1 vaga)",
@@ -16429,10 +16618,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-12",
-    "dias_restantes": 19,
+    "dias_restantes": 18,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 19 dias para encerrar"
+    "aviso_texto": "Faltam 18 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -16575,10 +16764,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Escolar (5 vagas)",
@@ -16613,7 +16802,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -16723,10 +16912,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-02-12",
-    "dias_restantes": 50,
+    "dias_restantes": 49,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 50 dias para encerrar"
+    "aviso_texto": "Faltam 49 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Fiscalização (1 vaga)",
@@ -16909,10 +17098,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -17179,10 +17368,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Agente de Serviços Gerais (cadastro reserva)",
@@ -17367,10 +17556,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Analista de Planejamento Orçamentário e Financeiro (1 vaga)",
@@ -17567,10 +17756,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Motorista (9 vagas)",
@@ -17701,10 +17890,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-03",
-    "dias_restantes": 10,
+    "dias_restantes": 9,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
    },
    "cargos_lista": [
     "Agente de Contratação (1 vaga e cadastro reserva)",
@@ -17877,10 +18066,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar Administrativo (1 vaga)",
@@ -18083,10 +18272,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Técnico Administrativo Previdenciário (3 vagas)",
@@ -18217,10 +18406,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-02-11",
-    "dias_restantes": 49,
+    "dias_restantes": 48,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 49 dias para encerrar"
+    "aviso_texto": "Faltam 48 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar Administrativo I (cadastro reserva de até 50 candidatos)",
@@ -18365,10 +18554,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Especialista em Laboratório, especialidade: Aceleradores de Partículas: Instrumentação/Automação (1 vaga)",
@@ -18718,10 +18907,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-10",
-    "dias_restantes": 17,
+    "dias_restantes": 16,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 17 dias para encerrar"
+    "aviso_texto": "Faltam 16 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar Administrativo (1 vaga)",
@@ -18738,7 +18927,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -18846,10 +19035,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Auxiliar Educacional",
@@ -18977,10 +19166,10 @@
    "etapas_prova": "Prova Objetiva · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Guarda Civil Municipal Feminino 1ª Classe (1 vaga)"
@@ -19064,10 +19253,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Motorista (3 vagas)",
@@ -19190,10 +19379,10 @@
    "etapas_prova": "Prova Objetiva · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Guarda Civil Feminino (1 vaga)",
@@ -19279,10 +19468,10 @@
    "etapas_prova": "Prova Objetiva · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-01",
-    "dias_restantes": 8,
+    "dias_restantes": 7,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 8 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 7 dias!"
    },
    "cargos_lista": [
     "Guarda Civil Municipal (1 vaga e cadastro de reserva)"
@@ -19367,10 +19556,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-10",
-    "dias_restantes": 17,
+    "dias_restantes": 16,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 17 dias para encerrar"
+    "aviso_texto": "Faltam 16 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Médico Veterinário (10 vagas para cadastro reserva)"
@@ -19460,10 +19649,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Oficial administrativo (1 vaga)",
@@ -19552,10 +19741,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-03",
-    "dias_restantes": 10,
+    "dias_restantes": 9,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
    },
    "cargos_lista": [
     "Monitor de Transporte Escolar",
@@ -19681,10 +19870,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor PEB I",
@@ -19816,10 +20005,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Guarda Civil Municipal de 3ª Classe"
@@ -19901,10 +20090,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Agente de Desenvolvimento Infantil (ADI)"
@@ -19988,10 +20177,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-26",
-    "dias_restantes": 2,
+    "dias_restantes": 1,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
+    "aviso_texto": "⚠️ INSCRIÇÕES ENCERRANDO · Termina amanhã (1 dia)!"
    },
    "cargos_lista": [
     "Merendeiro",
@@ -20150,10 +20339,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-03",
-    "dias_restantes": 10,
+    "dias_restantes": 9,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
    },
    "cargos_lista": [
     "Agente de Apoio Educacional (40 vagas)"
@@ -20238,10 +20427,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Coletor de Lixo (1 vaga)",
@@ -20376,10 +20565,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Profissional de Apoio Escolar",
@@ -20391,7 +20580,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -20499,10 +20688,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Monitor da Casa da Criança e do Adolescente (Feminino) (1 vaga e cadastro de reserva)"
@@ -20586,10 +20775,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Eletrônica (50 vagas)",
@@ -20689,10 +20878,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-10",
-    "dias_restantes": 17,
+    "dias_restantes": 16,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 17 dias para encerrar"
+    "aviso_texto": "Faltam 16 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Desenvolvimento Infantil (ADI), habilitado",
@@ -20827,10 +21016,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-07-05",
-    "dias_restantes": 193,
+    "dias_restantes": 192,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 193 dias para encerrar"
+    "aviso_texto": "Faltam 192 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Computação (1 vaga)",
@@ -20921,10 +21110,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-11",
-    "dias_restantes": 169,
+    "dias_restantes": 168,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 169 dias para encerrar"
+    "aviso_texto": "Faltam 168 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Ciências Farmacêuticas (1 vaga)"
@@ -21014,10 +21203,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-07-05",
-    "dias_restantes": 193,
+    "dias_restantes": 192,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 193 dias para encerrar"
+    "aviso_texto": "Faltam 192 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Língua e Literatura Italiana, disciplina de Literatura Italiana (1 vaga)"
@@ -21027,7 +21216,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -21105,10 +21294,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-14",
-    "dias_restantes": 172,
+    "dias_restantes": 171,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 172 dias para encerrar"
+    "aviso_texto": "Faltam 171 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Filologia e Língua Portuguesa (1 vaga)"
@@ -21116,7 +21305,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -21194,10 +21383,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-11",
-    "dias_restantes": 169,
+    "dias_restantes": 168,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 169 dias para encerrar"
+    "aviso_texto": "Faltam 168 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Literatura Brasileira (1 vaga)"
@@ -21207,7 +21396,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -21286,10 +21475,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-06-01",
-    "dias_restantes": 159,
+    "dias_restantes": 158,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 159 dias para encerrar"
+    "aviso_texto": "Faltam 158 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular nas áreas de Clínicas Médicas, Clínicas Cirúrgicas, Saúde da Mulher, Saúde da Criança e do Adolescente, Saúde Mental e Saúde Coletiva (3 vagas)",
@@ -21378,10 +21567,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-03-08",
-    "dias_restantes": 74,
+    "dias_restantes": 73,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 74 dias para encerrar"
+    "aviso_texto": "Faltam 73 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular no Departamento de Clínica Médica, Disciplina de Endocrinologia e Metabologia (1 vaga)",
@@ -21390,7 +21579,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -21470,10 +21659,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-05-03",
-    "dias_restantes": 130,
+    "dias_restantes": 129,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 130 dias para encerrar"
+    "aviso_texto": "Faltam 129 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na disciplina de Topografia Estrutural Humana (1 vaga)",
@@ -21484,7 +21673,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -21562,10 +21751,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-05-17",
-    "dias_restantes": 144,
+    "dias_restantes": 143,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 144 dias para encerrar"
+    "aviso_texto": "Faltam 143 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Clínica das Doenças Nutricionais e Metabólicas (1 vaga)"
@@ -21575,7 +21764,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -21654,10 +21843,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-01",
-    "dias_restantes": 39,
+    "dias_restantes": 38,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 39 dias para encerrar"
+    "aviso_texto": "Faltam 38 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular em Anestesiologia Veterinária (1 vaga)"
@@ -21668,7 +21857,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -21746,10 +21935,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-06-14",
-    "dias_restantes": 172,
+    "dias_restantes": 171,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 172 dias para encerrar"
+    "aviso_texto": "Faltam 171 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular (1 vaga)"
@@ -21836,10 +22025,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-19",
-    "dias_restantes": 57,
+    "dias_restantes": 56,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 57 dias para encerrar"
+    "aviso_texto": "Faltam 56 dias para encerrar"
    },
    "cargos_lista": [
     "Professor titular na disciplina de Análise de Circuitos Elétricos sob Condições Não Senoidais e/ou Desequilibradas (1 vaga)",
@@ -21930,10 +22119,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-27",
-    "dias_restantes": 34,
+    "dias_restantes": 33,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 34 dias para encerrar"
+    "aviso_texto": "Faltam 33 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Substituto na área de Ciências da Saúde, subárea de Educação Física, na disciplina de Aprendizagem Motora, Atletismo e Processos de Produção do Conhecimento Científico em Educação Física II (1 vaga)",
@@ -22022,10 +22211,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-04",
-    "dias_restantes": 42,
+    "dias_restantes": 41,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 42 dias para encerrar"
+    "aviso_texto": "Faltam 41 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular no conjunto de disciplinas Metodologia do Ensino em Ciências Sociais I e Metodologia do Ensino em Ciências Sociais II (1 vaga)"
@@ -22115,10 +22304,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na disciplina de Química Medicinal (1 vaga)"
@@ -22205,10 +22394,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor Titular na disciplina de Metaheurísticas e Otimização Multiobjetivo, junto ao Departamento de Biodiversidade e Bioestatística (1 vaga)"
@@ -22298,10 +22487,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na disciplina de Tecnologias de Automação e Informática Industrial, junto ao Departamento de Engenharia de Controle e Automação (1 vaga)"
@@ -22389,10 +22578,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular nas disciplinas de Dinâmica e Vibrações Mecânicas, junto ao Departamento de Engenharia Mecânica (1 vaga)"
@@ -22483,10 +22672,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-03-17",
-    "dias_restantes": 83,
+    "dias_restantes": 82,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 83 dias para encerrar"
+    "aviso_texto": "Faltam 82 dias para encerrar"
    },
    "cargos_lista": [
     "Professor titular na disciplina de Biofotônica: Aplicações Biológicas dos Lasers e Led's (1 vaga)",
@@ -22497,7 +22686,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -22575,10 +22764,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Professor titular na disciplina de Cirurgia e Traumatologia Buco-Maxilo-Facial (1 vaga)"
@@ -22669,10 +22858,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-18",
-    "dias_restantes": 56,
+    "dias_restantes": 55,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 56 dias para encerrar"
+    "aviso_texto": "Faltam 55 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular (1 vaga)"
@@ -22682,7 +22871,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -22761,10 +22950,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-27",
-    "dias_restantes": 65,
+    "dias_restantes": 64,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 65 dias para encerrar"
+    "aviso_texto": "Faltam 64 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Psicologia Clínica (1 vaga)",
@@ -22852,10 +23041,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-03-15",
-    "dias_restantes": 81,
+    "dias_restantes": 80,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 81 dias para encerrar"
+    "aviso_texto": "Faltam 80 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Planejamento Urbano e Regional (1 vaga)"
@@ -22941,10 +23130,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-04-06",
-    "dias_restantes": 103,
+    "dias_restantes": 102,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 103 dias para encerrar"
+    "aviso_texto": "Faltam 102 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Química Geral (1 vaga)"
@@ -23031,10 +23220,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-04-16",
-    "dias_restantes": 113,
+    "dias_restantes": 112,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 113 dias para encerrar"
+    "aviso_texto": "Faltam 112 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular junto ao Departamento de Administração (1 vaga)",
@@ -23126,10 +23315,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-05-31",
-    "dias_restantes": 158,
+    "dias_restantes": 157,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 158 dias para encerrar"
+    "aviso_texto": "Faltam 157 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Moralidade: Normatividade, Desenvolvimento e Domínios Sociais (1 vaga)",
@@ -23219,10 +23408,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-05-31",
-    "dias_restantes": 158,
+    "dias_restantes": 157,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 158 dias para encerrar"
+    "aviso_texto": "Faltam 157 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de conhecimento em Biologia (1 vaga)"
@@ -23311,10 +23500,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-06-04",
-    "dias_restantes": 162,
+    "dias_restantes": 161,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 162 dias para encerrar"
+    "aviso_texto": "Faltam 161 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Diversidade, Evolução e Biologia Funcional (1 vaga)"
@@ -23403,10 +23592,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-11",
-    "dias_restantes": 169,
+    "dias_restantes": 168,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 169 dias para encerrar"
+    "aviso_texto": "Faltam 168 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular em Artes Plásticas, na área de Pintura (1 vaga)",
@@ -23495,10 +23684,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-14",
-    "dias_restantes": 172,
+    "dias_restantes": 171,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 172 dias para encerrar"
+    "aviso_texto": "Faltam 171 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Audiovisual (1 vaga)"
@@ -23586,10 +23775,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-14",
-    "dias_restantes": 172,
+    "dias_restantes": 171,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 172 dias para encerrar"
+    "aviso_texto": "Faltam 171 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Audiovisual (1 vaga)"
@@ -23678,10 +23867,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-15",
-    "dias_restantes": 173,
+    "dias_restantes": 172,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 173 dias para encerrar"
+    "aviso_texto": "Faltam 172 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular no Departamento de Prótese (1 vaga)",
@@ -23768,10 +23957,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-06-15",
-    "dias_restantes": 173,
+    "dias_restantes": 172,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 173 dias para encerrar"
+    "aviso_texto": "Faltam 172 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular no Departamento de Estatística (1 vaga)"
@@ -23861,10 +24050,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-06-07",
-    "dias_restantes": 165,
+    "dias_restantes": 164,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 165 dias para encerrar"
+    "aviso_texto": "Faltam 164 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de Língua e Literatura Grega (2 vagas)"
@@ -23872,7 +24061,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -23950,10 +24139,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na disciplina de Teoria do Conhecimento e Filosofia da Ciência (1 vaga)"
@@ -24040,10 +24229,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-17",
-    "dias_restantes": 55,
+    "dias_restantes": 54,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 55 dias para encerrar"
+    "aviso_texto": "Faltam 54 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular (1 vaga)"
@@ -24055,7 +24244,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -24134,10 +24323,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-15",
-    "dias_restantes": 22,
+    "dias_restantes": 21,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 22 dias para encerrar"
+    "aviso_texto": "Faltam 21 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na Disciplina de Nefrologia, área de Terapias Avançadas em Nefrologia Clínica: Terapia Gênica e Terapias Celulares aplicadas em Doenças Renais (1 vaga)"
@@ -24145,7 +24334,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -24224,10 +24413,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-15",
-    "dias_restantes": 22,
+    "dias_restantes": 21,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 22 dias para encerrar"
+    "aviso_texto": "Faltam 21 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular na área de História das Relações Internacionais (1 vaga)"
@@ -24313,10 +24502,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular no Departamento de Sistemas de Computação, na área de Sistemas de Computação (1 vaga)"
@@ -24402,10 +24591,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-06",
-    "dias_restantes": 44,
+    "dias_restantes": 43,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 44 dias para encerrar"
+    "aviso_texto": "Faltam 43 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular das áreas de Lepidoptera e Diptera (1 vaga)"
@@ -24491,10 +24680,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Analista de Planejamento Orçamentário e Financeiro (1 vaga)",
@@ -24691,10 +24880,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Operador de Equipamento Pesado (1 vaga)",
@@ -25099,10 +25288,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Procurador Legislativo (1 vaga e cadastro reserva)"
@@ -25190,10 +25379,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-12",
-    "dias_restantes": 19,
+    "dias_restantes": 18,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 19 dias para encerrar"
+    "aviso_texto": "Faltam 18 dias para encerrar"
    },
    "cargos_lista": [
     "Advogado Sênior (1 vaga)"
@@ -25283,10 +25472,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-13",
-    "dias_restantes": 20,
+    "dias_restantes": 19,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 20 dias para encerrar"
+    "aviso_texto": "Faltam 19 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Modelos Probabilísticos e de Regressão (1 vaga)"
@@ -25374,10 +25563,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-26",
-    "dias_restantes": 33,
+    "dias_restantes": 32,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 33 dias para encerrar"
+    "aviso_texto": "Faltam 32 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Física Teórica (1 vaga)",
@@ -25464,10 +25653,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-03-05",
-    "dias_restantes": 71,
+    "dias_restantes": 70,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 71 dias para encerrar"
+    "aviso_texto": "Faltam 70 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Métodos Modernos de Computação em Química, disciplina QG110 Química Geral Teórica (1 vaga)"
@@ -25478,7 +25667,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -25557,10 +25746,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-29",
-    "dias_restantes": 36,
+    "dias_restantes": 35,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 36 dias para encerrar"
+    "aviso_texto": "Faltam 35 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Química, disciplina de Química Geral Teórica (1 vaga)"
@@ -25568,7 +25757,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -25646,10 +25835,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-17",
-    "dias_restantes": 55,
+    "dias_restantes": 54,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 55 dias para encerrar"
+    "aviso_texto": "Faltam 54 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor nas áreas de Economia Internacional e Microeconomia (1 vaga)"
@@ -25657,7 +25846,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -25735,10 +25924,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-02",
-    "dias_restantes": 40,
+    "dias_restantes": 39,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 40 dias para encerrar"
+    "aviso_texto": "Faltam 39 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Patologia Oral (1 vaga)"
@@ -25826,10 +26015,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-04-06",
-    "dias_restantes": 103,
+    "dias_restantes": 102,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 103 dias para encerrar"
+    "aviso_texto": "Faltam 102 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Materiais e Dispositivos Eletrônicos (1 vaga)"
@@ -25840,7 +26029,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -25920,10 +26109,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor em Química Geral (1 vaga)",
@@ -25935,7 +26124,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -26013,10 +26202,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-04-12",
-    "dias_restantes": 109,
+    "dias_restantes": 108,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 109 dias para encerrar"
+    "aviso_texto": "Faltam 108 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor em Química Ambiental (1 vaga)"
@@ -26104,10 +26293,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-03",
-    "dias_restantes": 41,
+    "dias_restantes": 40,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 41 dias para encerrar"
+    "aviso_texto": "Faltam 40 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Assistente na área de Linguística, Letras e Artes (1 vaga)"
@@ -26196,10 +26385,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-26",
-    "dias_restantes": 2,
+    "dias_restantes": 1,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
+    "aviso_texto": "⚠️ INSCRIÇÕES ENCERRANDO · Termina amanhã (1 dia)!"
    },
    "cargos_lista": [
     "Professor Assistente na área de Ciências Agrárias, junto ao Departamento de Produção Animal (1 vaga)"
@@ -26285,10 +26474,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Assistente na área de Anatomia (1 vaga)"
@@ -26374,10 +26563,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor Assistente na área de Manejo Florestal (1 vaga)"
@@ -26465,10 +26654,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Assistente na área de Parasitologia (1 vaga)"
@@ -26557,10 +26746,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-15",
-    "dias_restantes": 22,
+    "dias_restantes": 21,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 22 dias para encerrar"
+    "aviso_texto": "Faltam 21 dias para encerrar"
    },
    "cargos_lista": [
     "Professor colaborador na área de Ecologia (1 vaga)"
@@ -26649,10 +26838,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-02",
-    "dias_restantes": 40,
+    "dias_restantes": 39,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 40 dias para encerrar"
+    "aviso_texto": "Faltam 39 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Assistente na área de Ciências da Saúde (1 vaga)"
@@ -26740,10 +26929,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-01",
-    "dias_restantes": 39,
+    "dias_restantes": 38,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 39 dias para encerrar"
+    "aviso_texto": "Faltam 38 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Elevação e Processos de Produção (1 vaga)"
@@ -26831,10 +27020,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-12",
-    "dias_restantes": 50,
+    "dias_restantes": 49,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 50 dias para encerrar"
+    "aviso_texto": "Faltam 49 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Sistemática, Evolução e Biogeografia de Angiospermas (1 vaga)"
@@ -26923,10 +27112,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-19",
-    "dias_restantes": 26,
+    "dias_restantes": 25,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 26 dias para encerrar"
+    "aviso_texto": "Faltam 25 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Epidemiologia e Farmacoepidemiologia (1 vaga)"
@@ -27013,10 +27202,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de empreendedorismo tecnológico com análise de investimento e estratégia (1 vaga)"
@@ -27102,10 +27291,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-22",
-    "dias_restantes": 29,
+    "dias_restantes": 28,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 29 dias para encerrar"
+    "aviso_texto": "Faltam 28 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Enfermagem em Saúde Coletiva (1 vaga)"
@@ -27191,10 +27380,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor na área de Sistemas de Informação (1 vaga)"
@@ -27280,10 +27469,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor, na área de conhecimento de Psicologia e Psicanálise (1 vaga)"
@@ -27372,10 +27561,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Teste de Aptidão Física (TAF) · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Operacional",
@@ -27651,10 +27840,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-18",
-    "dias_restantes": 56,
+    "dias_restantes": 55,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 56 dias para encerrar"
+    "aviso_texto": "Faltam 55 dias para encerrar"
    },
    "cargos_lista": [
     "Técnico em Segurança do Trabalho (1 vaga)",
@@ -27854,10 +28043,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-04",
-    "dias_restantes": 42,
+    "dias_restantes": 41,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 42 dias para encerrar"
+    "aviso_texto": "Faltam 41 dias para encerrar"
    },
    "cargos_lista": [
     "Especialista em Saúde Médico Médico Dermatologista (1 vaga)",
@@ -27911,7 +28100,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -27993,10 +28182,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-02-04",
-    "dias_restantes": 42,
+    "dias_restantes": 41,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 42 dias para encerrar"
+    "aviso_texto": "Faltam 41 dias para encerrar"
    },
    "cargos_lista": [
     "Motorista Parlamentar (cadastro reserva)",
@@ -28130,10 +28319,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Médico Alergista (cadastro reserva)",
@@ -28250,10 +28439,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Programador de Computador (1 vaga)",
@@ -28390,10 +28579,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2026-12-29",
-    "dias_restantes": 5,
+    "dias_restantes": 4,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Diversos (1 vaga)",
@@ -28524,7 +28713,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [
     "Fisioterapeuta (1 vaga)"
    ],
@@ -28676,10 +28865,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Apreensor de Animais (CR)",
@@ -29024,10 +29213,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-28",
-    "dias_restantes": 35,
+    "dias_restantes": 34,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 35 dias para encerrar"
+    "aviso_texto": "Faltam 34 dias para encerrar"
    },
    "cargos_lista": [
     "Professor assistente em Ciência da Computação, subárea Computação Gráfica (1 vaga)",
@@ -29390,10 +29579,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Procurador Jurídico (1 vaga)",
@@ -29599,10 +29788,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-19",
-    "dias_restantes": 26,
+    "dias_restantes": 25,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 26 dias para encerrar"
+    "aviso_texto": "Faltam 25 dias para encerrar"
    },
    "cargos_lista": [
     "Ajudante de Serviços Gerais Feminino (2 vagas)",
@@ -29813,10 +30002,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-12",
-    "dias_restantes": 19,
+    "dias_restantes": 18,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 19 dias para encerrar"
+    "aviso_texto": "Faltam 18 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -29961,10 +30150,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Ajudante Geral Masculino (20 vagas)",
@@ -30453,10 +30642,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Técnico Administrativo (17 vagas)",
@@ -30666,10 +30855,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Especialista em Laboratório, especialidade: Aceleradores de Partículas: Instrumentação/Automação (1 vaga)",
@@ -30807,10 +30996,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (4 vagas)",
@@ -30959,10 +31148,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular em Direito Civil (1 vaga)",
@@ -30973,7 +31162,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -31051,10 +31240,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Administrativo (29 vagas)",
@@ -31210,10 +31399,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Trânsito",
@@ -31379,10 +31568,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Organização Escolar (2 vagas)",
@@ -31398,7 +31587,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -31477,10 +31666,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Agente de Serviços Gerais (cadastro reserva)",
@@ -31665,10 +31854,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-02-12",
-    "dias_restantes": 50,
+    "dias_restantes": 49,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 50 dias para encerrar"
+    "aviso_texto": "Faltam 49 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Fiscalização (1 vaga)",
@@ -31850,10 +32039,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Técnico Administrativo Previdenciário (3 vagas)",
@@ -31984,10 +32173,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Administrativo",
@@ -32106,10 +32295,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Fiscal de Meio Ambiente, 1ª Classe (2 vagas)",
@@ -32270,10 +32459,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Merendeira (1 vaga)",
@@ -32489,10 +32678,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Gestor Pedagógico de Unidade Escolar (13 vagas e cadastro reserva)",
@@ -32597,10 +32786,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Professor substituto de História (1 vaga)",
@@ -32725,10 +32914,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-25",
-    "dias_restantes": 1,
+    "dias_restantes": 0,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⚠️ INSCRIÇÕES ENCERRANDO · Termina amanhã (1 dia)!"
+    "aviso_texto": "🚨 ÚLTIMO DIA DE INSCRIÇÃO (Encerra hoje!)"
    },
    "cargos_lista": [
     "Diretor de Escola Educação Infantil",
@@ -32897,10 +33086,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Sanitário (1 vaga)",
@@ -33058,10 +33247,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-31",
-    "dias_restantes": 38,
+    "dias_restantes": 37,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 38 dias para encerrar"
+    "aviso_texto": "Faltam 37 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Contratação e Compras (1 vaga e 4 em cadastro reserva)",
@@ -33082,7 +33271,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -33164,10 +33353,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-24",
-    "dias_restantes": 31,
+    "dias_restantes": 30,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 31 dias para encerrar"
+    "aviso_texto": "Faltam 30 dias para encerrar"
    },
    "cargos_lista": [
     "Assessor de Imprensa",
@@ -33393,10 +33582,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Ajudante de Obras e Serviços",
@@ -33554,10 +33743,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Obras e Serviços",
@@ -33789,10 +33978,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Limpeza I (15 vagas)",
@@ -33956,10 +34145,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -34225,10 +34414,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-22",
-    "dias_restantes": 60,
+    "dias_restantes": 59,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 60 dias para encerrar"
+    "aviso_texto": "Faltam 59 dias para encerrar"
    },
    "cargos_lista": [
     "Contador (1 vaga)"
@@ -34320,10 +34509,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Escolar (5 vagas)",
@@ -34358,7 +34547,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -34468,10 +34657,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar Administrativo (1 vaga)",
@@ -34674,10 +34863,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Tratorista (1 vaga)",
@@ -34788,10 +34977,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Enfermagem (1 vaga)",
@@ -34968,10 +35157,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Médico Radiologista (1 vaga)",
@@ -35098,10 +35287,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-18",
-    "dias_restantes": 25,
+    "dias_restantes": 24,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 25 dias para encerrar"
+    "aviso_texto": "Faltam 24 dias para encerrar"
    },
    "cargos_lista": [
     "Agente de Apoio Adm PPI/VS",
@@ -35337,10 +35526,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Motorista (9 vagas)",
@@ -35471,10 +35660,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-14",
-    "dias_restantes": 21,
+    "dias_restantes": 20,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 21 dias para encerrar"
+    "aviso_texto": "Faltam 20 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Educação Básica I, PEB I, Quadro 1 (25 vagas)",
@@ -35577,10 +35766,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Substituto A, na área de Terapia Ocupacional e Saúde Mental (1 vaga)"
@@ -35590,7 +35779,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -35668,10 +35857,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-26",
-    "dias_restantes": 33,
+    "dias_restantes": 32,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 33 dias para encerrar"
+    "aviso_texto": "Faltam 32 dias para encerrar"
    },
    "cargos_lista": [
     "Professor substituto do magistério superior, na área de Engenharia Química e subárea de Operações Unitárias (1 vaga)"
@@ -35679,7 +35868,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -35724,6 +35913,97 @@
    }
   },
   {
+   "url": "https://www.pciconcursos.com.br/noticias/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodologia-cientifica",
+   "orgao": "Unifesp - Universidade Federal de São Paulo",
+   "titulo": "Unifesp - SP abre vaga para professor substituto na área de Direito e Metodologia Científica",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "1 vaga até R$ 6.157,29",
+   "cargos_resumo": "Professor substituto",
+   "niveis": "Superior",
+   "salario_max_listagem": 6157.29,
+   "salario_min_listagem": null,
+   "inscricao_ate": "05/01 a 03/02/2027",
+   "cidade": "São Paulo",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodologia-cientifica#links",
+   "arquivos_edital": [
+    "EXTRATO DO EDITAL Nº 893/2026"
+   ],
+   "data_prova": "Consultar edital",
+   "regime_geral": "Processo Seletivo / Temporário",
+   "beneficios_gerais": "Auxílio-alimentação de R$ 1.192,00 em jornada de 40 horas semanais no campus de Osasco · Auxílio-alimentação de R$ 1.192,00.",
+   "jornada_geral": "40 horas semanais",
+   "isencao": "A taxa de inscrição é de R$ 153,93. (Hipóteses de isenção/redução: consultar edital — geralmente CadÚnico/baixa renda ou doadores de sangue/medula).",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "R$ 153,93",
+   "taxa_min": 153.93,
+   "taxa_max": 153.93,
+   "beneficios_total": 1192.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "inscricao_status": {
+    "data_fim_iso": "2027-02-03",
+    "dias_restantes": 40,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 40 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Professor substituto na área de Direito, Metodologia Científica e Pesquisa Aplicada ao Direito (1 vaga)"
+   ],
+   "cargos_salarios": {
+    "professor substituto na area de direito e metodologia cientifica excelente oportuni": 6157.29
+   },
+   "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": 6157.29,
+   "superior_itens": [
+    {
+     "nome": "Professor substituto na área de Direito, Metodologia Científica e Pesquisa Aplicada ao Direito",
+     "vagas": "1 vaga imediata",
+     "vagas_imediatas": 1,
+     "tem_cr": false,
+     "salario": 6157.29,
+     "salario_bruto": 6157.29,
+     "salario_total": 7349.29,
+     "salario_detalhe": "Bruto: R$ 6.157,29 + R$ 1.192,00 (auxílios) = R$ 7.349,29 com auxílios",
+     "carga_horaria": "40 horas semanais",
+     "regime": "Processo Seletivo / Temporário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Auxílio-alimentação de R$ 1.192,00 em jornada de 40 horas semanais no campus de Osasco · Auxílio-alimentação de R$ 1.192,00.",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Professor substituto na área de Direito, Metodologia Científica e Pesquisa Aplicada ao Direito): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/professor-substituto-na-area-de-direito-metodologia-cientifica-e-pesquisa-aplicada-ao-direito",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/professor-substituto-na-area-de-direito-metodologia-cientifica-e-pesquisa-aplicada-ao-direito",
+     "url_banca": "",
+     "cargo_busca": "Professor substituto na área de Direito, Metodologia Científica e Pesquisa Aplicada ao Direito",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Professor substituto na área de Direito, Metodologia Científica e Pesquisa Aplicada ao Direito"
+    }
+   }
+  },
+  {
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-24-vagas-e-cadastro-reserva",
    "orgao": "Prefeitura de Capela do Alto",
    "titulo": "Prefeitura de Capela do Alto - SP abre concurso com 24 vagas e cadastro reserva",
@@ -35758,10 +36038,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Operador de Máquina (5 vagas)",
@@ -35978,10 +36258,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-02-11",
-    "dias_restantes": 49,
+    "dias_restantes": 48,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 49 dias para encerrar"
+    "aviso_texto": "Faltam 48 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar Administrativo I (cadastro reserva de até 50 candidatos)",
@@ -36118,10 +36398,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-26",
-    "dias_restantes": 33,
+    "dias_restantes": 32,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 33 dias para encerrar"
+    "aviso_texto": "Faltam 32 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Administrativo (3 vagas e cadastro reserva)",
@@ -36248,10 +36528,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Assistente Social",
@@ -36426,10 +36706,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-02-15",
-    "dias_restantes": 53,
+    "dias_restantes": 52,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 53 dias para encerrar"
+    "aviso_texto": "Faltam 52 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Ensino Fundamental e Médio (2.000 vagas)",
@@ -36516,10 +36796,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-02-03",
-    "dias_restantes": 41,
+    "dias_restantes": 40,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 41 dias para encerrar"
+    "aviso_texto": "Faltam 40 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (2 vagas)",
@@ -36664,10 +36944,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Básica II (1 vaga)",
@@ -36766,10 +37046,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Agente de Controle de Vetores",
@@ -36904,10 +37184,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-21",
-    "dias_restantes": 28,
+    "dias_restantes": 27,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 28 dias para encerrar"
+    "aviso_texto": "Faltam 27 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Educação Física (10 vagas)"
@@ -36995,10 +37275,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-17",
-    "dias_restantes": 24,
+    "dias_restantes": 23,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 24 dias para encerrar"
+    "aviso_texto": "Faltam 23 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Sanitário (1 vaga)",
@@ -37134,10 +37414,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Substituto (1 vaga)"
@@ -37225,10 +37505,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Técnico de Laboratório, área Informática (3 vagas)",
@@ -37360,10 +37640,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Motorista Nível I",
@@ -37526,10 +37806,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Assistente Social (1 vaga)",
@@ -37657,10 +37937,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-08",
-    "dias_restantes": 15,
+    "dias_restantes": 14,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 15 dias para encerrar"
+    "aviso_texto": "Faltam 14 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -37881,10 +38161,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Limpeza I (10 vagas)",
@@ -38041,10 +38321,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Educação Básica I (Educação Infantil e Ensino Fundamental, do 1º ao 5º ano)",
@@ -38072,7 +38352,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -38150,10 +38430,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-20",
-    "dias_restantes": 27,
+    "dias_restantes": 26,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 27 dias para encerrar"
+    "aviso_texto": "Faltam 26 dias para encerrar"
    },
    "cargos_lista": [
     "Analista de Tecnologia da Informação Sistemas (3 vagas)",
@@ -38248,10 +38528,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Educador(a) Social, área Barbearia e Cabeleireiro (cadastro reserva)",
@@ -38467,10 +38747,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Médico Neurologista Pediátrico (1 vaga)",
@@ -38567,10 +38847,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Limpeza (7 vagas)",
@@ -38600,7 +38880,7 @@
    },
    "first_seen_ts": "2026-12-23T14:09:41.745493-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -38723,10 +39003,10 @@
    "etapas_prova": "Prova Objetiva · Prova Discursiva/Redação · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Desenvolvimento Infantil (ADI) (10 vagas)",
@@ -38865,10 +39145,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor Educação Infantil I (Creche)",
@@ -38969,10 +39249,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Fonoaudiólogo"
@@ -39059,10 +39339,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-03",
-    "dias_restantes": 10,
+    "dias_restantes": 9,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
    },
    "cargos_lista": [
     "Agente de Contratação (1 vaga e cadastro reserva)",
@@ -39235,10 +39515,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Monitor de Transporte (1 vaga e cadastro reserva)",
@@ -39377,10 +39657,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2026-12-29",
-    "dias_restantes": 5,
+    "dias_restantes": 4,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais Feminino (cadastro reserva)",
@@ -39586,10 +39866,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-03",
-    "dias_restantes": 10,
+    "dias_restantes": 9,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
    },
    "cargos_lista": [
     "Monitor Organizacional de Atividades Educacionais (cadastro de reserva)",
@@ -39680,10 +39960,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Enfermagem (2 vagas)",
@@ -39822,10 +40102,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Oncologia Clínica (1 vaga)"
@@ -39913,10 +40193,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Professor PEB I (1 vaga e cadastro de reserva)",
@@ -40019,10 +40299,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-02-05",
-    "dias_restantes": 43,
+    "dias_restantes": 42,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 43 dias para encerrar"
+    "aviso_texto": "Faltam 42 dias para encerrar"
    },
    "cargos_lista": [
     "Agente Comunitário de Saúde (1 vaga e cadastro reserva)",
@@ -40042,7 +40322,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -40152,10 +40432,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-22",
-    "dias_restantes": 29,
+    "dias_restantes": 28,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 29 dias para encerrar"
+    "aviso_texto": "Faltam 28 dias para encerrar"
    },
    "cargos_lista": [
     "Analista Previdenciário Planejamento e Gestão (1 vaga)"
@@ -40241,10 +40521,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
    "inscricao_status": {
     "data_fim_iso": "2027-01-13",
-    "dias_restantes": 20,
+    "dias_restantes": 19,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 20 dias para encerrar"
+    "aviso_texto": "Faltam 19 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços Gerais (1 vaga)",
@@ -40464,10 +40744,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "PEB I Professor de Educação Infantil",
@@ -40482,7 +40762,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -40560,10 +40840,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Ajudante Geral Feminino (2 vagas)",
@@ -40729,10 +41009,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Faxineira",
@@ -40879,10 +41159,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Saúde Bucal (cadastro reserva)",
@@ -40978,10 +41258,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Professor de Ensino Fundamental I (10 vagas)",
@@ -41081,10 +41361,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Básica Infantil (PEBIN) (1 vaga e cadastro reserva)",
@@ -41252,10 +41532,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Serviços (3 vagas)",
@@ -41391,10 +41671,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-09",
-    "dias_restantes": 16,
+    "dias_restantes": 15,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 16 dias para encerrar"
+    "aviso_texto": "Faltam 15 dias para encerrar"
    },
    "cargos_lista": [
     "Fonoaudiólogo Educacional (1 vaga)",
@@ -41528,10 +41808,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Técnico de Enfermagem (1 vaga)",
@@ -41653,10 +41933,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-27",
-    "dias_restantes": 3,
+    "dias_restantes": 2,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
    },
    "cargos_lista": [
     "Fisioterapeuta",
@@ -41840,10 +42120,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor Substituto na área de Parasitologia (1 vaga)"
@@ -41937,10 +42217,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Substituto na área de Geociências, subárea Geologia, nas disciplinas Geologia Geral e Geologia Ambiental (1 vaga)",
@@ -42038,10 +42318,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Professor substituto em Arquiteturas de Computadores, Sistemas Operacionais, Sistemas Operacionais I e Sistemas Operacionais II (1 vaga)",
@@ -42134,10 +42414,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Substituto na área de Medicina Veterinária, subárea de Clínica e Cirurgia Animal, disciplina Cirurgia de Grandes Animais (1 vaga)"
@@ -42225,10 +42505,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-12",
-    "dias_restantes": 19,
+    "dias_restantes": 18,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 19 dias para encerrar"
+    "aviso_texto": "Faltam 18 dias para encerrar"
    },
    "cargos_lista": [
     "Professor substituto na área de Zoologia, subárea de Zoologia Aplicada, no conjunto de disciplinas Ecologia de Populações, Planejamento e Gestão Ambiental e Zoologia Geral (1 vaga)"
@@ -42320,10 +42600,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-19",
-    "dias_restantes": 26,
+    "dias_restantes": 25,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 26 dias para encerrar"
+    "aviso_texto": "Faltam 25 dias para encerrar"
    },
    "cargos_lista": [
     "Edital 478/2026: Probabilidade e Estatística (Bioestatística, Estatística Descritiva, Estatística Inferencial e Metodologia Científica)",
@@ -42415,10 +42695,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Professor substituto na área de Ciências da Saúde, subárea de Fisioterapia e Terapia Ocupacional (1 vaga)",
@@ -42510,6 +42790,97 @@
    }
   },
   {
+   "url": "https://www.pciconcursos.com.br/noticias/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-sociais-na-faculdade-de-odontologia",
+   "orgao": "Unesp - Universidade Estadual Paulista",
+   "titulo": "Unesp Araçatuba - SP abre concurso para professor de Ciências Humanas e Sociais na Faculdade de Odontologia",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "1 vaga até R$ 3.511,90",
+   "cargos_resumo": "Professor substituto",
+   "niveis": "Superior",
+   "salario_max_listagem": 3511.9,
+   "salario_min_listagem": null,
+   "inscricao_ate": "04 a 18/01/2027",
+   "cidade": "Araçatuba",
+   "lat": -21.2076,
+   "lon": -50.4401,
+   "banca": "Consultar edital",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-sociais-na-faculdade-de-odontologia#links",
+   "arquivos_edital": [
+    "EDITAL Nº 183/2026"
+   ],
+   "data_prova": "Consultar edital",
+   "regime_geral": "CLT (Celetista)",
+   "beneficios_gerais": "Vale-alimentação de R$ 2.000,02. A seleção exige nível superior e contará com provas escrita, didática e anális · Vale-alimentação de R$ 2.000,02.",
+   "jornada_geral": "12 horas semanais",
+   "isencao": "Estudantes de graduação ou pós-graduação que tenham remuneração mensal inferior a dois salários mínimos ou estejam desempregados podem solicitar redução de 50% da taxa, das 9h de 4 de janeiro de 2027 às 23h59 de 8 de janeiro de 2027.",
+   "faixa_salarial": "R$ 1.423,69 a R$ 3.511,90",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "beneficios_total": 2000.02,
+   "etapas_prova": "Prova Objetiva",
+   "inscricao_status": {
+    "data_fim_iso": "2027-01-18",
+    "dias_restantes": 24,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 24 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Professor substituto de Ciências Humanas e Sociais (1 vaga)"
+   ],
+   "cargos_salarios": {
+    "professor de ciencias humanas e sociais na faculdade de odontologia": 3511.9
+   },
+   "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [],
+   "fisio": false,
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": 3511.9,
+   "superior_itens": [
+    {
+     "nome": "Professor substituto de Ciências Humanas e Sociais",
+     "vagas": "1 vaga imediata",
+     "vagas_imediatas": 1,
+     "tem_cr": false,
+     "salario": 3511.9,
+     "salario_bruto": 3511.9,
+     "salario_total": 5511.92,
+     "salario_detalhe": "Bruto: R$ 3.511,90 + R$ 2.000,02 (auxílios) = R$ 5.511,92 com auxílios",
+     "carga_horaria": "12 horas semanais",
+     "regime": "CLT (Celetista)",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Vale-alimentação de R$ 2.000,02. A seleção exige nível superior e contará com provas escrita, didática e anális · Vale-alimentação de R$ 2.000,02.",
+     "resumo_conteudo": [
+      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Professor substituto de Ciências Humanas e Sociais): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
+   "termos_formacao": [
+    "licenciatura na disciplina"
+   ],
+   "links_provas_map": {
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/professor-substituto-de-ciencias-humanas-e-sociais",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/professor-substituto-de-ciencias-humanas-e-sociais",
+     "url_banca": "",
+     "cargo_busca": "Professor substituto de Ciências Humanas e Sociais",
+     "banca_busca": "Todas as Bancas",
+     "label_combo": "Professor substituto de Ciências Humanas e Sociais"
+    }
+   }
+  },
+  {
    "url": "https://www.pciconcursos.com.br/noticias/unesp-abre-vaga-para-professor-substituto-de-matematica-no-campus-de-botucatu-sp",
    "orgao": "UNESP - Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
    "titulo": "UNESP abre vaga para professor substituto de Matemática no campus de Botucatu - SP",
@@ -42543,10 +42914,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor Substituto na área de Matemática, subárea de Matemática Aplicada (1 vaga)"
@@ -42632,10 +43003,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Professor substituto na área de Engenharia Química, subárea de Processos Industriais de Engenharia Química (1 vaga)"
@@ -42723,10 +43094,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-25",
-    "dias_restantes": 32,
+    "dias_restantes": 31,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 32 dias para encerrar"
+    "aviso_texto": "Faltam 31 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Substituto na área de Geociências, subárea de Geologia, para as disciplinas de Elementos de Geologia e Mineralogia (1 vaga)"
@@ -42817,10 +43188,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor substituto na área de Saúde, subárea de Fonoaudiologia, na disciplina Estágio Supervisionado em Terapia Fonoaudiológica em Linguagem IV: Intervenção na Primeira Infância (1 vaga)",
@@ -42923,10 +43294,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Edital Nº 242/2026: Professor Substituto na área de Ciências da Saúde, subárea de conhecimento: Fisioterapia e Terapia Ocupacional (1 vaga com inscrições prorrogadas)",
@@ -43059,10 +43430,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-28",
-    "dias_restantes": 4,
+    "dias_restantes": 3,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 4 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 3 dias!"
    },
    "cargos_lista": [
     "Auxiliar de Desenvolvimento Infantil",
@@ -43206,10 +43577,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-10",
-    "dias_restantes": 17,
+    "dias_restantes": 16,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 17 dias para encerrar"
+    "aviso_texto": "Faltam 16 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar Administrativo (1 vaga)",
@@ -43226,7 +43597,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -43334,10 +43705,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Auxiliar Educacional",
@@ -43431,97 +43802,6 @@
    }
   },
   {
-   "url": "https://www.pciconcursos.com.br/noticias/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da-saude",
-   "orgao": "ETEC - Escola Técnica Estadual Parque Belém",
-   "titulo": "CEETEPS - SP: ETEC Parque Belém abre vaga para auxiliar de docente na área da saúde",
-   "uf": "SP",
-   "regiao": "Sudeste",
-   "vagas_salario": "1 vaga até R$ 3.113,11",
-   "cargos_resumo": "Auxiliar de Docente",
-   "niveis": "Técnico / Superior",
-   "salario_max_listagem": 3113.11,
-   "salario_min_listagem": null,
-   "inscricao_ate": "24/12/2026",
-   "cidade": "São Paulo (Estado)",
-   "lat": -23.5505,
-   "lon": -46.6333,
-   "banca": "Consultar edital",
-   "site_banca": "",
-   "link_edital": "https://www.pciconcursos.com.br/noticias/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da-saude#links",
-   "arquivos_edital": [
-    "EDITAL Nº 220/03/2026"
-   ],
-   "data_prova": "Consultar edital",
-   "regime_geral": "CLT (Celetista)",
-   "beneficios_gerais": "Consultar edital",
-   "jornada_geral": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "faixa_salarial": "Consultar edital",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "beneficios_total": 0.0,
-   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
-   "inscricao_status": {
-    "data_fim_iso": "2026-12-24",
-    "dias_restantes": 0,
-    "encerrando": true,
-    "encerrada": false,
-    "aviso_texto": "🚨 ÚLTIMO DIA DE INSCRIÇÃO (Encerra hoje!)"
-   },
-   "cargos_lista": [
-    "Auxiliar de Docente, área de Saúde (1 vaga)"
-   ],
-   "cargos_salarios": {
-    "auxiliar de docente na area da saude oportunidade exige formacao tecnica ou superior para atuacao em": 3113.11
-   },
-   "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
-   "is_baseline": false,
-   "novo": true,
-   "fisio_linhas": [],
-   "fisio": false,
-   "medio_confirmado": [],
-   "medio_outros": [],
-   "salario_max": 3113.11,
-   "superior_itens": [
-    {
-     "nome": "Auxiliar de Docente",
-     "vagas": "1 vaga imediata",
-     "vagas_imediatas": 1,
-     "tem_cr": false,
-     "salario": 3113.11,
-     "salario_bruto": 3113.11,
-     "salario_total": 3113.11,
-     "salario_detalhe": "Bruto: R$ 3.113,11 (vencimento base no edital) + benefícios legais",
-     "carga_horaria": "40 horas semanais",
-     "regime": "CLT (Celetista)",
-     "escolaridade_tipo": "superior",
-     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Formação: Licenciatura na disciplina. Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
-     "beneficios": "Consultar edital",
-     "resumo_conteudo": [
-      "Língua Portuguesa: Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
-      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
-      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
-      "Conhecimentos Específicos (Auxiliar de Docente): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
-     ]
-    }
-   ],
-   "formacoes_aceitas": "Formação: Licenciatura na disciplina.",
-   "termos_formacao": [
-    "licenciatura na disciplina"
-   ],
-   "links_provas_map": {
-    "superior_sp": {
-     "url_combo": "https://www.pciconcursos.com.br/provas/auxiliar-de-docente",
-     "url_cargo": "https://www.pciconcursos.com.br/provas/auxiliar-de-docente",
-     "url_banca": "",
-     "cargo_busca": "Auxiliar de Docente",
-     "banca_busca": "Todas as Bancas",
-     "label_combo": "Auxiliar de Docente"
-    }
-   }
-  },
-  {
    "url": "https://www.pciconcursos.com.br/noticias/unicamp-sp-abre-processo-seletivo-para-professor-doutor-em-enfermagem",
    "orgao": "Unicamp - Universidade Estadual de Campinas",
    "titulo": "Unicamp - SP abre processo seletivo para professor doutor em enfermagem",
@@ -43555,10 +43835,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-12",
-    "dias_restantes": 19,
+    "dias_restantes": 18,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 19 dias para encerrar"
+    "aviso_texto": "Faltam 18 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Doutor (1 vaga)"
@@ -43566,7 +43846,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -43644,10 +43924,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Controlador(a) Interno(a) (1 vaga)"
@@ -43747,10 +44027,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Motorista (3 vagas)",
@@ -43874,10 +44154,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Educação Básica I (15 vagas imediatas e 45 em cadastro reserva)",
@@ -43974,10 +44254,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Atendente Feminino (1 vaga e cadastro reserva)",
@@ -44116,10 +44396,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-03",
-    "dias_restantes": 10,
+    "dias_restantes": 9,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
    },
    "cargos_lista": [
     "Monitor de Transporte Escolar",
@@ -44245,10 +44525,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor PEB I",
@@ -44378,10 +44658,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-26",
-    "dias_restantes": 2,
+    "dias_restantes": 1,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 2 dias!"
+    "aviso_texto": "⚠️ INSCRIÇÕES ENCERRANDO · Termina amanhã (1 dia)!"
    },
    "cargos_lista": [
     "Merendeiro",
@@ -44540,10 +44820,10 @@
    "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Coletor de Lixo (1 vaga)",
@@ -44678,10 +44958,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Profissional de Apoio Escolar",
@@ -44693,7 +44973,7 @@
    },
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -44801,10 +45081,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-02",
-    "dias_restantes": 9,
+    "dias_restantes": 8,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 8 dias!"
    },
    "cargos_lista": [
     "Neurocirurgia (1 vaga)",
@@ -44889,10 +45169,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-02",
-    "dias_restantes": 9,
+    "dias_restantes": 8,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 9 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 8 dias!"
    },
    "cargos_lista": [
     "Clínica Médica (3 vagas)",
@@ -44980,10 +45260,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-27",
-    "dias_restantes": 34,
+    "dias_restantes": 33,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 34 dias para encerrar"
+    "aviso_texto": "Faltam 33 dias para encerrar"
    },
    "cargos_lista": [
     "Medicina Intensiva (2 vagas)"
@@ -44991,7 +45271,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -45069,10 +45349,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Avaliação Psicológica",
    "inscricao_status": {
     "data_fim_iso": "2027-01-07",
-    "dias_restantes": 14,
+    "dias_restantes": 13,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 14 dias para encerrar"
+    "aviso_texto": "Faltam 13 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Ciências Humanas e Ciências Sociais",
@@ -45386,6 +45666,195 @@
    }
   },
   {
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
+   "orgao": "Comando do 8º Distrito Naval - Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 8º Distrito Naval prorroga seleções com 39 vagas de Oficiais RM2 em SP e PR",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "vagas_salario": "39 vagas",
+   "cargos_resumo": "Oficiais temporários RM2",
+   "niveis": "Superior",
+   "salario_max_listagem": null,
+   "salario_min_listagem": null,
+   "inscricao_ate": "Prorrogado até 11/01/2027",
+   "cidade": "São Paulo",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "banca": "Comando do 8º Distrito Naval (Marinha do Brasil)",
+   "site_banca": "",
+   "link_edital": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr#links",
+   "arquivos_edital": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD)",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 02 ACRÉSCIMO DE VAGA",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 01 RETIFICAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 03/2026 PRORROGAÇÃO",
+    "AVISO Nº 03/2026 NOTA INFORMATIVA Nº 02/2026 PRORROGAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 04 ACRÉSCIMO DE VAGAS",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 VERSÃO RETIFICADA",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 VERSÃO RETIFICADA"
+   ],
+   "data_prova": "Consultar edital",
+   "regime_geral": "Temporário",
+   "beneficios_gerais": "Consultar edital",
+   "jornada_geral": "Consultar edital",
+   "isencao": "Taxa de inscrição de R$ 150,00. Informações sobre isenção constam no edital completo.",
+   "faixa_salarial": "Consultar edital",
+   "taxa_inscricao": "R$ 150,00",
+   "taxa_min": 150.0,
+   "taxa_max": 150.0,
+   "beneficios_total": 0.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
+   "inscricao_status": {
+    "data_fim_iso": "2027-01-11",
+    "dias_restantes": 17,
+    "encerrando": false,
+    "encerrada": false,
+    "aviso_texto": "Faltam 17 dias para encerrar"
+   },
+   "cargos_lista": [
+    "Medicina - Auditoria Médica, São Paulo - SP (1 vaga)",
+    "Medicina - Endocrinologia, São Paulo - SP (1 vaga)",
+    "STA - Segurança do Tráfego Aquaviário, Santos - SP (2 vagas)",
+    "STA - Segurança do Tráfego Aquaviário, Paranaguá - PR (1 vaga)",
+    "Inglês (Letras), São Paulo - SP (1 vaga)",
+    "Fisioterapia, São Paulo - SP (1 vaga)",
+    "Administração, São Paulo - SP (2 vagas)",
+    "Administração, Iperó - SP (1 vaga)",
+    "Ciências Contábeis, São Paulo - SP (3 vagas)",
+    "Comunicação Social, São Paulo - SP (1 vaga)",
+    "Informática, São Paulo - SP (1 vaga)",
+    "Engenharia Civil, São Paulo - SP (2 vagas)",
+    "Engenharia Civil, Iperó - SP (1 vaga)",
+    "Engenharia de Materiais, São Paulo - SP (1 vaga)",
+    "Engenharia de Produção, Iperó - SP (1 vaga)",
+    "Engenharia de Produção, São Paulo - SP (2 vagas)",
+    "Engenharia de Sistemas de Computação, Iperó - SP (1 vaga)",
+    "Engenharia de Sistemas de Computação, São Paulo - SP (1 vaga)",
+    "Engenharia de Telecomunicações, São Paulo - SP (1 vaga)",
+    "Engenharia Elétrica, São Paulo - SP (4 vagas)",
+    "Engenharia Elétrica, Iperó - SP (2 vagas)",
+    "Engenharia Eletrônica, Iperó - SP (1 vaga)",
+    "Engenharia Eletrônica, São Paulo - SP (4 vagas)",
+    "Engenharia Mecânica, São Paulo - SP (1 vaga)",
+    "Engenharia Naval, São Paulo - SP (1 vaga)",
+    "Engenharia Química, São Paulo - SP (1 vaga)",
+    "Medicina - Auditoria Médica",
+    "Medicina - Endocrinologia",
+    "STA - Segurança do Tráfego Aquaviário",
+    "Inglês (Letras)",
+    "Fisioterapia",
+    "Administração",
+    "Ciências Contábeis",
+    "Comunicação Social",
+    "Informática",
+    "Engenharia Civil",
+    "Engenharia de Materiais",
+    "Engenharia de Produção",
+    "Engenharia de Sistemas de Computação",
+    "Engenharia de Telecomunicações",
+    "Engenharia Elétrica",
+    "Engenharia Eletrônica",
+    "Engenharia Mecânica",
+    "Engenharia Naval",
+    "Engenharia Química"
+   ],
+   "cargos_salarios": {},
+   "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+   "is_baseline": false,
+   "novo": true,
+   "fisio_linhas": [
+    "Fisioterapia, São Paulo - SP (1 vaga)"
+   ],
+   "fisio": true,
+   "fisio_detalhes": {
+    "cargo": "Fisioterapia",
+    "vagas": "1 vaga imediata",
+    "vagas_imediatas": 1,
+    "tem_cr": false,
+    "salario": null,
+    "salario_bruto": null,
+    "salario_total": null,
+    "salario_exibicao": "Consultar edital",
+    "salario_detalhe": "Faixa bruta no edital: Consultar edital (+ auxílios legais)",
+    "carga_horaria": "Consultar edital",
+    "regime": "Temporário (Oficial RM2)",
+    "escolaridade_tipo": "superior",
+    "requisitos": "Ensino superior em Fisioterapia",
+    "beneficios": "Consultar edital",
+    "resumo_conteudo": [
+     "Língua Portuguesa (Comando do 8º Distrito Naval (Marinha do Brasil)): Interpretação de textos, ortografia oficial, morfologia, sintaxe, concordância, regência, crase e pontuação",
+     "Políticas Públicas de Saúde e Legislação do SUS: Constituição Federal (arts. 196 a 200), Leis Orgânicas da Saúde (8.080/90 e 8.142/90), PNAB e Redes de Atenção à Saúde",
+     "Fundamentos de Fisioterapia: Anatomia, fisiologia humana e do exercício, neurofisiologia, biomecânica, cinesiologia, semiologia e avaliação cinético-funcional",
+     "Recursos Terapêuticos: Cinesioterapia, eletrotermofototerapia, mecanoterapia, terapia manual, hidroterapia, órteses e próteses",
+     "Fisioterapia Clínica e Preventiva: Traumato-ortopédica, reumatológica, neurofuncional (adulto e infantil), cardiorrespiratória, uroginecológica, geriátrica e Saúde da Família",
+     "Ética e Legislação Profissional: Código de Ética e Deontologia da Fisioterapia e resoluções do COFFITO/CREFITO"
+    ]
+   },
+   "medio_confirmado": [],
+   "medio_outros": [],
+   "salario_max": null,
+   "superior_itens": [
+    {
+     "nome": "Fisioterapia",
+     "vagas": "39 vagas imediatas",
+     "vagas_imediatas": 39,
+     "tem_cr": false,
+     "salario": null,
+     "salario_bruto": null,
+     "salario_total": null,
+     "salario_detalhe": "Faixa bruta no edital: Consultar edital (+ auxílios legais)",
+     "carga_horaria": "Consultar edital",
+     "regime": "Temporário",
+     "escolaridade_tipo": "superior",
+     "requisitos": "Exige Ensino Superior completo (graduação reconhecida pelo MEC). Aceita formações diversas: Direito, Ciências Contábeis, Economia, Administração, Fisioterapia (CREFITO), Medicina (CRM) (confirmar no edital). Verifique no edital registro em conselho de classe, experiência e demais exigências do cargo.",
+     "beneficios": "Consultar edital",
+     "resumo_conteudo": [
+      "Língua Portuguesa (Comando do 8º Distrito Naval (Marinha do Brasil)): Compreensão e interpretação de textos, gramática normativa, concordância, regência, pontuação e redação oficial",
+      "Matemática e Raciocínio Lógico: Operações fundamentais, porcentagem, razão e proporção, regra de três, equações, geometria básica e lógica proposicional",
+      "Noções de Informática: Sistema operacional Windows, editores de texto (Word), planilhas (Excel), internet, correio eletrônico e segurança da informação",
+      "Conhecimentos Específicos (Fisioterapia): Rotinas administrativas/operacionais, atendimento ao público, noções de Administração Pública e legislação específica do órgão"
+     ]
+    }
+   ],
+   "formacoes_aceitas": "Aceita formações diversas: Direito, Ciências Contábeis, Economia, Administração, Fisioterapia (CREFITO), Medicina (CRM) (confirmar no edital).",
+   "termos_formacao": [
+    "advogado",
+    "bacharel em direito",
+    "direito",
+    "contador",
+    "contabilidade",
+    "ciencias contabeis",
+    "ciências contábeis",
+    "economista",
+    "economia",
+    "ciencias economicas",
+    "administrador",
+    "administracao",
+    "administração",
+    "fisioterapia",
+    "medicina"
+   ],
+   "links_provas_map": {
+    "fisio": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/fisioterapeuta-comando-do-8o-distrito-naval",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/fisioterapeuta",
+     "url_banca": "https://www.pciconcursos.com.br/provas/comando-do-8o-distrito-naval",
+     "cargo_busca": "Fisioterapeuta",
+     "banca_busca": "Comando do 8º Distrito Naval",
+     "label_combo": "Fisioterapeuta · Comando do 8º Distrito Naval"
+    },
+    "superior_sp": {
+     "url_combo": "https://www.pciconcursos.com.br/provas/fisioterapeuta-comando-do-8o-distrito-naval",
+     "url_cargo": "https://www.pciconcursos.com.br/provas/fisioterapeuta",
+     "url_banca": "https://www.pciconcursos.com.br/provas/comando-do-8o-distrito-naval",
+     "cargo_busca": "Fisioterapeuta",
+     "banca_busca": "Comando do 8º Distrito Naval",
+     "label_combo": "Fisioterapeuta · Comando do 8º Distrito Naval"
+    }
+   }
+  },
+  {
    "url": "https://www.pciconcursos.com.br/noticias/fatec-ribeirao-preto-sp-abre-processo-seletivo-para-professor-de-ensino-superior-na-area-de-gestao",
    "orgao": "Faculdade de Tecnologia de Ribeirão Preto",
    "titulo": "Fatec Ribeirão Preto - SP abre processo seletivo para professor de ensino superior na área de gestão",
@@ -45419,10 +45888,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-25",
-    "dias_restantes": 1,
+    "dias_restantes": 0,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⚠️ INSCRIÇÕES ENCERRANDO · Termina amanhã (1 dia)!"
+    "aviso_texto": "🚨 ÚLTIMO DIA DE INSCRIÇÃO (Encerra hoje!)"
    },
    "cargos_lista": [
     "Professor de Ensino Superior na disciplina Gestão do Trabalho de Graduação, do curso de Sistemas Biomédicos (1 vaga)"
@@ -45515,10 +45984,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-25",
-    "dias_restantes": 1,
+    "dias_restantes": 0,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⚠️ INSCRIÇÕES ENCERRANDO · Termina amanhã (1 dia)!"
+    "aviso_texto": "🚨 ÚLTIMO DIA DE INSCRIÇÃO (Encerra hoje!)"
    },
    "cargos_lista": [
     "Professor de Ensino Superior na disciplina de Inglês I (1 vaga)",
@@ -45616,10 +46085,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2027-01-06",
-    "dias_restantes": 13,
+    "dias_restantes": 12,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 13 dias para encerrar"
+    "aviso_texto": "Faltam 12 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Ensino Técnico, área de Edificações (1 vaga)",
@@ -45710,10 +46179,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-31",
-    "dias_restantes": 7,
+    "dias_restantes": 6,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 7 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Básica I",
@@ -45819,10 +46288,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-05",
-    "dias_restantes": 12,
+    "dias_restantes": 11,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 12 dias para encerrar"
+    "aviso_texto": "Faltam 11 dias para encerrar"
    },
    "cargos_lista": [
     "PEB I Professor de Classe Especial",
@@ -45940,10 +46409,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-04",
-    "dias_restantes": 11,
-    "encerrando": false,
+    "dias_restantes": 10,
+    "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "Faltam 11 dias para encerrar"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 10 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Básica PEB (125 horas)",
@@ -45961,7 +46430,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],
@@ -46040,10 +46509,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-10",
-    "dias_restantes": 17,
+    "dias_restantes": 16,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 17 dias para encerrar"
+    "aviso_texto": "Faltam 16 dias para encerrar"
    },
    "cargos_lista": [
     "Auxiliar de Desenvolvimento Infantil (ADI), habilitado",
@@ -46171,10 +46640,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Básica I Creche, Pré-Escola e Anos Iniciais do Ensino Fundamental",
@@ -46268,10 +46737,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-10",
-    "dias_restantes": 17,
+    "dias_restantes": 16,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 17 dias para encerrar"
+    "aviso_texto": "Faltam 16 dias para encerrar"
    },
    "cargos_lista": [
     "Professor de Ensino Infantil",
@@ -46371,10 +46840,10 @@
    "etapas_prova": "Prova Objetiva",
    "inscricao_status": {
     "data_fim_iso": "2026-12-30",
-    "dias_restantes": 6,
+    "dias_restantes": 5,
     "encerrando": true,
     "encerrada": false,
-    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 6 dias!"
+    "aviso_texto": "⏳ INSCRIÇÕES ENCERRANDO · Faltam 5 dias!"
    },
    "cargos_lista": [
     "Professor de Educação Infantil",
@@ -46473,10 +46942,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-29",
-    "dias_restantes": 36,
+    "dias_restantes": 35,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 36 dias para encerrar"
+    "aviso_texto": "Faltam 35 dias para encerrar"
    },
    "cargos_lista": [
     "Professor titular na disciplina \"Marcadores Clínicos, Inflamatórios e Nutricionais do Tabagismo e da Doença Pulmonar Obstrutiva Crônica\" (1 vaga)"
@@ -46565,10 +47034,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-27",
-    "dias_restantes": 34,
+    "dias_restantes": 33,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 34 dias para encerrar"
+    "aviso_texto": "Faltam 33 dias para encerrar"
    },
    "cargos_lista": [
     "Professor Titular no Departamento de Infectologia, Dermatologia, Diagnóstico por Imagem e Radioterapia, no conjunto de disciplinas Dermatologia, Semiologia do Adulto I, Semiologia do Adulto II e Semiologia do Adulto III (1 vaga)",
@@ -46656,10 +47125,10 @@
    "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
    "inscricao_status": {
     "data_fim_iso": "2027-01-11",
-    "dias_restantes": 18,
+    "dias_restantes": 17,
     "encerrando": false,
     "encerrada": false,
-    "aviso_texto": "Faltam 18 dias para encerrar"
+    "aviso_texto": "Faltam 17 dias para encerrar"
    },
    "cargos_lista": [
     "Professor do Magistério Secundário Técnico, disciplina de Biologia (1 vaga)"
@@ -46667,7 +47136,7 @@
    "cargos_salarios": {},
    "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
    "is_baseline": false,
-   "novo": true,
+   "novo": false,
    "fisio_linhas": [],
    "fisio": false,
    "medio_confirmado": [],

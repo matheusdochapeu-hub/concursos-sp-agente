@@ -26411,42 +26411,6 @@
    "salario_max_texto": null
   }
  },
- "https://www.pciconcursos.com.br/noticias/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da-saude": {
-  "first_seen": "2026-12-24",
-  "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "3c77b022e955",
-  "fisio_linhas": [],
-  "salario_max_texto": 3113.11,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Auxiliar de Docente, área de Saúde (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 220/03/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
-   "cargos_salarios": {
-    "auxiliar de docente na area da saude oportunidade exige formacao tecnica ou superior para atuacao em": 3113.11
-   },
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/fflch-usp-sp-abre-concurso-para-professor-titular-em-literatura-brasileira": {
   "first_seen": "2026-12-24",
   "first_seen_ts": "2026-12-24T14:09:31.975513-03:00",
@@ -27267,6 +27231,429 @@
    "etapas_prova": "Prova Objetiva",
    "cargos_salarios": {
     "professor titular na faculdade de direito oportunidades voltad": 10696.17
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico": {
+  "first_seen": "2026-12-25",
+  "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "d713861e04f0",
+  "fisio_linhas": [],
+  "salario_max_texto": null,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Metalurgia, em São Paulo (SP) (1 vaga)",
+    "Enfermagem, em São Paulo (SP) (3 vagas)",
+    "Enfermagem, em São Sebastião (SP) (1 vaga)",
+    "Administração, em São Paulo (SP) (1 vaga)",
+    "Administração, em Santos (SP) (1 vaga)",
+    "Comunicação Social, em São Paulo (SP) (1 vaga)",
+    "Processamento de Dados, em São Paulo (SP) (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "AVISO DE CONVOCAÇÃO Nº 03/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "14/03/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "Consultar edital",
+   "isencao": "Há isenção para integrantes de famílias inscritas no Cadastro Único que atendam ao critério de baixa renda, mediante requerimento conforme o aviso.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "São Paulo",
+   "banca": "Comando do 8º Distrito Naval",
+   "data_prova": "14/03/2027",
+   "regime_geral": "Temporário",
+   "beneficios": "Remuneração militar e demais direitos previstos para militares em serviço ativo",
+   "isencao": "Taxa de R$ 75,00. Há isenção para integrantes de famílias inscritas no Cadastro Único que atendam ao critério de baixa renda.",
+   "jornada_geral": null,
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Metalurgia",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário",
+     "requisitos": "Ensino médio e formação técnica na área de Metalurgia"
+    },
+    {
+     "nome": "Enfermagem",
+     "escolaridade": "tecnico",
+     "vagas": "4 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário",
+     "requisitos": "Ensino médio e formação técnica na área de Enfermagem"
+    },
+    {
+     "nome": "Administração",
+     "escolaridade": "tecnico",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário",
+     "requisitos": "Ensino médio e formação técnica na área de Administração"
+    },
+    {
+     "nome": "Comunicação Social",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário",
+     "requisitos": "Ensino médio e formação técnica na área de Comunicação Social"
+    },
+    {
+     "nome": "Processamento de Dados",
+     "escolaridade": "tecnico",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário",
+     "requisitos": "Ensino médio e formação técnica na área de Processamento de Dados"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr": {
+  "first_seen": "2026-12-25",
+  "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "38e4d4a9e2ba",
+  "fisio_linhas": [
+   "Fisioterapia, São Paulo - SP (1 vaga)"
+  ],
+  "salario_max_texto": null,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Medicina - Auditoria Médica, São Paulo - SP (1 vaga)",
+    "Medicina - Endocrinologia, São Paulo - SP (1 vaga)",
+    "STA - Segurança do Tráfego Aquaviário, Santos - SP (2 vagas)",
+    "STA - Segurança do Tráfego Aquaviário, Paranaguá - PR (1 vaga)",
+    "Inglês (Letras), São Paulo - SP (1 vaga)",
+    "Fisioterapia, São Paulo - SP (1 vaga)",
+    "Administração, São Paulo - SP (2 vagas)",
+    "Administração, Iperó - SP (1 vaga)",
+    "Ciências Contábeis, São Paulo - SP (3 vagas)",
+    "Comunicação Social, São Paulo - SP (1 vaga)",
+    "Informática, São Paulo - SP (1 vaga)",
+    "Engenharia Civil, São Paulo - SP (2 vagas)",
+    "Engenharia Civil, Iperó - SP (1 vaga)",
+    "Engenharia de Materiais, São Paulo - SP (1 vaga)",
+    "Engenharia de Produção, Iperó - SP (1 vaga)",
+    "Engenharia de Produção, São Paulo - SP (2 vagas)",
+    "Engenharia de Sistemas de Computação, Iperó - SP (1 vaga)",
+    "Engenharia de Sistemas de Computação, São Paulo - SP (1 vaga)",
+    "Engenharia de Telecomunicações, São Paulo - SP (1 vaga)",
+    "Engenharia Elétrica, São Paulo - SP (4 vagas)",
+    "Engenharia Elétrica, Iperó - SP (2 vagas)",
+    "Engenharia Eletrônica, Iperó - SP (1 vaga)",
+    "Engenharia Eletrônica, São Paulo - SP (4 vagas)",
+    "Engenharia Mecânica, São Paulo - SP (1 vaga)",
+    "Engenharia Naval, São Paulo - SP (1 vaga)",
+    "Engenharia Química, São Paulo - SP (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD)",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 02 ACRÉSCIMO DE VAGA",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 01 RETIFICAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 03/2026 PRORROGAÇÃO",
+    "AVISO Nº 03/2026 NOTA INFORMATIVA Nº 02/2026 PRORROGAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 04 ACRÉSCIMO DE VAGAS",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 VERSÃO RETIFICADA",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 VERSÃO RETIFICADA"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Militar Temporário (RM2)",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "Consultar edital",
+   "isencao": "A taxa de inscrição é de R$ 150,00, com pagamento até 12 de janeiro de 2027. (Hipóteses de isenção/redução: consultar edital — geralmente CadÚnico/baixa renda ou doadores de sangue/medula).",
+   "taxa_inscricao": "R$ 150,00",
+   "taxa_min": 150.0,
+   "taxa_max": 150.0,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos · Teste de Aptidão Física (TAF)",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  },
+  "ia": {
+   "cidade": "São Paulo",
+   "banca": "Comando do 8º Distrito Naval (Marinha do Brasil)",
+   "data_prova": null,
+   "regime_geral": "Temporário",
+   "beneficios": null,
+   "isencao": "Taxa de inscrição de R$ 150,00. Informações sobre isenção constam no edital completo.",
+   "jornada_geral": null,
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Medicina - Auditoria Médica",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Medicina"
+    },
+    {
+     "nome": "Medicina - Endocrinologia",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Medicina com especialização em Endocrinologia"
+    },
+    {
+     "nome": "STA - Segurança do Tráfego Aquaviário",
+     "escolaridade": "superior",
+     "vagas": "3 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior"
+    },
+    {
+     "nome": "Inglês (Letras)",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Letras - Inglês"
+    },
+    {
+     "nome": "Fisioterapia",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Fisioterapia"
+    },
+    {
+     "nome": "Administração",
+     "escolaridade": "superior",
+     "vagas": "3 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Administração"
+    },
+    {
+     "nome": "Ciências Contábeis",
+     "escolaridade": "superior",
+     "vagas": "3 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Ciências Contábeis"
+    },
+    {
+     "nome": "Comunicação Social",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Comunicação Social"
+    },
+    {
+     "nome": "Informática",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior na área de Informática"
+    },
+    {
+     "nome": "Engenharia Civil",
+     "escolaridade": "superior",
+     "vagas": "3 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia Civil"
+    },
+    {
+     "nome": "Engenharia de Materiais",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia de Materiais"
+    },
+    {
+     "nome": "Engenharia de Produção",
+     "escolaridade": "superior",
+     "vagas": "3 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia de Produção"
+    },
+    {
+     "nome": "Engenharia de Sistemas de Computação",
+     "escolaridade": "superior",
+     "vagas": "2 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia de Sistemas de Computação"
+    },
+    {
+     "nome": "Engenharia de Telecomunicações",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia de Telecomunicações"
+    },
+    {
+     "nome": "Engenharia Elétrica",
+     "escolaridade": "superior",
+     "vagas": "6 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia Elétrica"
+    },
+    {
+     "nome": "Engenharia Eletrônica",
+     "escolaridade": "superior",
+     "vagas": "5 vagas",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia Eletrônica"
+    },
+    {
+     "nome": "Engenharia Mecânica",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia Mecânica"
+    },
+    {
+     "nome": "Engenharia Naval",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia Naval"
+    },
+    {
+     "nome": "Engenharia Química",
+     "escolaridade": "superior",
+     "vagas": "1 vaga",
+     "salario": null,
+     "carga_horaria": null,
+     "regime": "Temporário (Oficial RM2)",
+     "requisitos": "Ensino superior em Engenharia Química"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-sociais-na-faculdade-de-odontologia": {
+  "first_seen": "2026-12-25",
+  "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "1ae38078ef7a",
+  "fisio_linhas": [],
+  "salario_max_texto": 3511.9,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor substituto de Ciências Humanas e Sociais (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 183/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "CLT (Celetista)",
+   "beneficios": "Vale-alimentação de R$ 2.000,02. A seleção exige nível superior e contará com provas escrita, didática e anális · Vale-alimentação de R$ 2.000,02.",
+   "beneficios_total": 2000.02,
+   "jornada": "12 horas semanais",
+   "isencao": "Estudantes de graduação ou pós-graduação que tenham remuneração mensal inferior a dois salários mínimos ou estejam desempregados podem solicitar redução de 50% da taxa, das 9h de 4 de janeiro de 2027 às 23h59 de 8 de janeiro de 2027.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "professor de ciencias humanas e sociais na faculdade de odontologia": 3511.9
+   },
+   "faixa_salarial": "R$ 1.423,69 a R$ 3.511,90",
+   "salario_min_texto": 1423.69,
+   "salario_max_texto": 3511.9
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodologia-cientifica": {
+  "first_seen": "2026-12-25",
+  "first_seen_ts": "2026-12-25T14:10:38.885811-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "014394c8cb04",
+  "fisio_linhas": [],
+  "salario_max_texto": 6157.29,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor substituto na área de Direito, Metodologia Científica e Pesquisa Aplicada ao Direito (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EXTRATO DO EDITAL Nº 893/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Auxílio-alimentação de R$ 1.192,00 em jornada de 40 horas semanais no campus de Osasco · Auxílio-alimentação de R$ 1.192,00.",
+   "beneficios_total": 1192.0,
+   "jornada": "40 horas semanais",
+   "isencao": "A taxa de inscrição é de R$ 153,93. (Hipóteses de isenção/redução: consultar edital — geralmente CadÚnico/baixa renda ou doadores de sangue/medula).",
+   "taxa_inscricao": "R$ 153,93",
+   "taxa_min": 153.93,
+   "taxa_max": 153.93,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "professor substituto na area de direito e metodologia cientifica excelente oportuni": 6157.29
    },
    "faixa_salarial": "Consultar edital",
    "salario_min_texto": null,
