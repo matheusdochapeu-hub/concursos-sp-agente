@@ -17575,83 +17575,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": {
-  "first_seen": "2026-12-16",
-  "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "dc3fb25db759",
-  "fisio_linhas": [],
-  "salario_max_texto": 1890.84,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Merendeiro",
-    "Motorista",
-    "Ajudante de Serviços Gerais",
-    "Auxiliar de Desenvolvimento Educacional",
-    "Cuidador de Alunos de Educação Especial",
-    "Monitor de Transporte de Alunos",
-    "PEB I Professor de Classe Especial",
-    "PEB I Professor de Educação Básica EMEI/Creche",
-    "PEB I Professor de Educação Básica I",
-    "PEB I Professor de Pré-Escola I e II",
-    "PEB I Professor de Libras",
-    "PEB II Professor de Educação Básica II Área de Arte",
-    "PEB II Professor de Educação Básica II Área de Ciências",
-    "PEB II Professor de Educação Básica II Área de Educação Física",
-    "PEB II Professor de Educação Básica II Área de Geografia",
-    "PEB II Professor de Educação Básica II Área de História",
-    "PEB II Professor de Educação Básica II Área de Inglês",
-    "PEB II Professor de Educação Básica II Área de Língua Portuguesa",
-    "PEB II Professor de Educação Básica II Área de Matemática",
-    "PEB II Professor de Educação Musical",
-    "PEB II Professor de Informática Educacional",
-    "Professor de EMEI",
-    "PEB I Professor de Hora da Leitura",
-    "PEB I Professor de Acompanhamento Escolar",
-    "PEB II Professor de Dança",
-    "PEB II Professor de Voleibol",
-    "PEB II Professor de Capoeira",
-    "PEB II Professor de Karatê",
-    "PEB II Professor de Natação",
-    "PEB II Professor de Futebol de Campo",
-    "PEB II Professor de Atletismo",
-    "PEB II Professor de Atividades Recreativas",
-    "PEB II Professor de Educação Física (Iniciação Esportiva)",
-    "PEB II Professor de Teatro",
-    "PEB II Professor de Educação Musical (Canto Coral)",
-    "PEB II Professor de Educação Musical (Percussão)",
-    "PEB II Professor de Educação Musical (Sopro)",
-    "PEB II Professor para Curso Técnico em Eletrotécnica e Mecânica",
-    "PEB II Professor de Tênis de Mesa"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 002"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "17/01/2027",
-   "regime": "Estatutário",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "A isenção poderá ser solicitada em 16 e 17 de dezembro de 2026 por candidatos com renda familiar mensal por pessoa de até um salário mínimo, desempregados e mulheres vítimas de violência doméstica e familiar, conforme as condições do edital.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
-   "cargos_salarios": {
-    "cadastro de reserva na educacao est": 1890.84,
-    "motorista": 1625.14,
-    "ajudante de servicos gerais": 1625.14,
-    "auxiliar de desenvolvimento educacional": 1625.14
-   },
-   "faixa_salarial": "R$ 1.625,14 a R$ 1.890,84",
-   "salario_min_texto": 1625.14,
-   "salario_max_texto": 1890.84
-  }
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": {
   "first_seen": "2026-12-16",
   "first_seen_ts": "2026-12-16T16:51:19.982102-03:00",
@@ -23142,41 +23065,6 @@
    "salario_max_texto": null
   }
  },
- "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-para-professor-assistente-de-ciencias-agrarias-em-dracena-sp": {
-  "first_seen": "2026-12-22",
-  "first_seen_ts": "2026-12-22T14:28:55.003583-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "71d893846422",
-  "fisio_linhas": [],
-  "salario_max_texto": 16994.01,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Professor Assistente na área de Ciências Agrárias, junto ao Departamento de Produção Animal (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 107/2026",
-    "DESPACHO DA DIRETORA DA DIVISÃO TÉCNICA ADMINISTRATIVA, DE 25/11/2026"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Consultar edital",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "40 horas semanais",
-   "isencao": "A taxa de inscrição é de R$ 286,00, com possibilidade de redução de 50% para candidatos que atendam aos requisitos do edital.",
-   "taxa_inscricao": "R$ 286,00",
-   "taxa_min": 286.0,
-   "taxa_max": 286.0,
-   "etapas_prova": "Prova Objetiva · Prova Prática · Avaliação de Títulos",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-oito-concursos-publicos-para-professores-substitutos-em-marilia": {
   "first_seen": "2026-12-22",
   "first_seen_ts": "2026-12-22T14:28:55.003583-03:00",
@@ -27027,5 +26915,132 @@
    ]
   },
   "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-cajamar-sp-abre-selecao-para-cadastro-reserva-de-estagiarios-de-nivel-superior": {
+  "first_seen": "2026-12-27",
+  "first_seen_ts": "2026-12-27T13:52:54.223945-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "02c96cf7eb5d",
+  "fisio_linhas": [],
+  "salario_max_texto": 1502.64,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Estagiário de Administração de Empresas",
+    "Estagiário de Arquitetura e Urbanismo",
+    "Estagiário de Direito",
+    "Estagiário de Educação Física (Bacharelado)",
+    "Estagiário de Psicologia",
+    "Estagiário de Serviço Social"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 01/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "04/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Auxílio transporte · Auxílio transporte de R$ 180,32 por mês",
+   "beneficios_total": 180.32,
+   "jornada": "30 horas semanais",
+   "isencao": "Não haverá cobrança de taxa de inscrição.",
+   "taxa_inscricao": "Gratuita (sem taxa de inscrição)",
+   "taxa_min": 0.0,
+   "taxa_max": 0.0,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {},
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-luiz-do-paraitinga-sp-abre-processo-seletivo-para-professores-de-nivel-superior": {
+  "first_seen": "2026-12-27",
+  "first_seen_ts": "2026-12-27T13:52:54.223945-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "c2762849212b",
+  "fisio_linhas": [],
+  "salario_max_texto": 3780.34,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I, Educação Infantil (creche e pré-escola)",
+    "Professor de Educação Básica I, Ensino Fundamental (1º ao 5º ano)",
+    "Professor de Educação Básica II, Artes (Educação Infantil e Ensino Fundamental do 1º ao 9º ano)",
+    "Professor de Educação Básica II, Matemática (Ensino Fundamental do 6º ao 9º ano)",
+    "Professor de Educação Básica II, Língua Portuguesa (Ensino Fundamental do 6º ao 9º ano)",
+    "Professor de Educação Básica II, Ciências (Ensino Fundamental do 6º ao 9º ano)",
+    "Professor de Educação Básica II, Geografia (Ensino Fundamental do 6º ao 9º ano)",
+    "Professor de Educação Básica II, História (Ensino Fundamental do 6º ao 9º ano)",
+    "Professor de Educação Básica II, Inglês (Ensino Fundamental do 6º ao 9º ano)",
+    "Professor de Educação Básica II, Educação Física (Educação Infantil e Ensino Fundamental do 1º ao 9º ano)"
+   ],
+   "arquivos_edital": [
+    "EDITAL Nº 005/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "17/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "20 a 24 horas semanais",
+   "isencao": "Pedidos de isenção poderão ser feitos das 18h de 24 de dezembro de 2026 às 18h de 25 de dezembro de 2026, por inscritos no CadÚnico, doadores de medula óssea ou doadores regulares de sangue, conforme as condições do edital.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "pr": 3150.29
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-tejupa-sp-abre-processo-seletivo-para-professores-de-varias-areas": {
+  "first_seen": "2026-12-27",
+  "first_seen_ts": "2026-12-27T13:52:54.223945-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "b5c8c09fbecf",
+  "fisio_linhas": [],
+  "salario_max_texto": 3997.2,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Professor de Educação Básica I",
+    "PEB III Língua Portuguesa",
+    "PEB III Matemática",
+    "PEB III História/Geografia",
+    "PEB III Ciências",
+    "PEB III Arte",
+    "PEB III Educação Física",
+    "PEB III Inglês"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE PROCESSO SELETIVO Nº 02/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "24/01/2027",
+   "regime": "Processo Seletivo / Temporário",
+   "beneficios": "Consultar edital",
+   "beneficios_total": 0.0,
+   "jornada": "30 horas semanais",
+   "isencao": "Não haverá isenção, ressalvada hipótese obrigatória prevista em norma aplicável ao município.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
+   "cargos_salarios": {
+    "professores de varias areas oportunidades para docentes d": 3997.2
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
  }
 }
