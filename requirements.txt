@@ -1,6 +1,6 @@
-requests>=2.32
-beautifulsoup4>=4.12
-google-genai>=2.30.1
-pydantic>=2.7
-segno>=1.6
-Pillow>=10.0
+requests==2.34.2
+beautifulsoup4==4.15.0
+google-genai==3.12.0
+pydantic==2.14.4
+segno==1.6.6
+Pillow==13.0.0

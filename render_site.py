@@ -7571,9 +7571,13 @@ def render_html(
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 8000);
     try {{
-      const sep = webhookUrl.includes('?') ? '&' : '?';
-      const url = webhookUrl + sep + 'action=stats&_=' + Date.now() + '&admin=' + encodeURIComponent(chave);
-      const r = await fetch(url, {{ cache: 'no-store', signal: ctrl.signal }});
+      const r = await fetch(webhookUrl, {{
+        method: 'POST',
+        headers: {{ 'Content-Type': 'text/plain;charset=utf-8' }},
+        body: JSON.stringify({{ action: 'stats', admin: chave }}),
+        cache: 'no-store',
+        signal: ctrl.signal
+      }});
       if (!r.ok) return {{ status: 'erro', dados: null }};
       const dados = await r.json();
       if (dados && dados.ok === false) {{

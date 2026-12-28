@@ -65,11 +65,11 @@ class TestAppsScript(unittest.TestCase):
         self.assertIn("LockService", self.codigo, "append sem lock pode perder linhas concorrentes")
 
     def test_get_exige_chave_de_admin(self):
-        self.assertIn("p.admin !== CHAVE_ADMIN", self.codigo)
+        self.assertIn("dados.admin !== CHAVE_ADMIN", self.codigo)
         # A listagem de nomes/e-mails nunca pode sair sem a chave
         self.assertLess(
-            self.codigo.index("p.admin !== CHAVE_ADMIN"),
-            self.codigo.index("estatisticas()"),
+            self.codigo.index("dados.admin !== CHAVE_ADMIN"),
+            self.codigo.index("return json(estatisticas())"),
             "a checagem de admin tem que vir antes de devolver as estatísticas",
         )
 
@@ -207,7 +207,8 @@ class TestPainelPlanilha(unittest.TestCase):
         self.assertIn("function obterAdminKey", self.html)
         self.assertIn("AUDIT_ADMIN_KEY_STORAGE", self.html)
         self.assertIn("'sem_chave'", self.html)
-        self.assertIn("&admin=", self.html)
+        self.assertIn("method: 'POST'", self.html)
+        self.assertIn("action: 'stats', admin: chave", self.html)
 
     def test_aviso_explica_como_ligar_a_planilha(self):
         self.assertIn("AUDIT_WEBHOOK_URL", self.html)

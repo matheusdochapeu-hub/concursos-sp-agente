@@ -61,6 +61,21 @@ const CHAVE_ADMIN = lerChave(PROP_ADMIN, 'COLE_AQUI_A_CHAVE_ADMIN');       // s�
 const NOME_ABA = 'Acessos';
 const MAX_LOGS_RESPOSTA = 100;      // itens devolvidos ao painel
 const MAX_CARACTERES_CORPO = 2000;  // proteção contra payload gigante
+const MAX_WRITES_PER_MINUTE = 300;  // limite global para o endpoint público de escrita
+
+function permitirEscrita_() {
+  try {
+    const cache = CacheService.getScriptCache();
+    if (!cache) return true;
+    const chave = 'write_rl_' + Math.floor(Date.now() / 60000);
+    const atual = Number(cache.get(chave) || '0');
+    if (atual >= MAX_WRITES_PER_MINUTE) return false;
+    cache.put(chave, String(atual + 1), 120);
+    return true;
+  } catch (err) {
+    return true;
+  }
+}
 
 // URL pública do App da Web (só existe depois da primeira implantação).
 // O Apps Script às vezes devolve a URL de TESTE (/dev), que só funciona para o
@@ -113,8 +128,8 @@ function mostrarChaves() {
   Logger.log('CHAVE_ADMIN   = %s', CHAVE_ADMIN);
   Logger.log('URL de escrita (secret AUDIT_WEBHOOK_URL) = %s',
     url ? url + '?k=' + TOKEN_ESCRITA : '<implante como App da Web para ver a URL>');
-  Logger.log('URL de teste do painel = %s',
-    url ? url + '?k=' + TOKEN_ESCRITA + '&action=stats&admin=' + CHAVE_ADMIN : '<implante primeiro>');
+  Logger.log('URL de escrita = %s', url ? url + '?k=' + TOKEN_ESCRITA : '<implante primeiro>');
+  Logger.log('O painel consulta estatísticas por POST no corpo JSON com a CHAVE_ADMIN (nunca na URL).');
 }
 
 // Verifica se as chaves estão configuradas e se a planilha responde
@@ -254,6 +269,21 @@ function doPost(e) {
     }
     if (!dados || typeof dados !== 'object') return json({ ok: false, erro: 'payload invalido' });
 
+    // Estatísticas administrativas: a chave de admin vai no corpo, nunca na URL.
+    if (dados.action === 'stats' || dados.action === 'health') {
+      if (dados.admin !== CHAVE_ADMIN) {
+        return json({ ok: false, erro: 'sem permissao: informe a chave de admin' });
+      }
+      if (dados.action === 'health') {
+        return json({ ok: true, aba: NOME_ABA, linhas: getAba().getLastRow(), agora: new Date().toISOString() });
+      }
+      return json(estatisticas());
+    }
+
+    if (!permitirEscrita_()) {
+      return json({ ok: false, erro: 'muitas requisicoes; tente novamente em instantes' });
+    }
+
     const evento = limpar(dados.evento, 'Acesso', 120);
     const nome = limpar(dados.nome, 'Visitante', 120);
     const email = limpar(dados.email, '', 120);
@@ -270,26 +300,24 @@ function doPost(e) {
 
     return json({ ok: true });
   } catch (err) {
-    return json({ ok: false, erro: String(err) });
+    Logger.log('Erro interno no POST: ' + err);
+    return json({ ok: false, erro: 'nao foi possivel concluir a operacao agora' });
   }
 }
 
 // --------------------------------------------------------------------------- //
-// GET — estatísticas para o painel do desenvolvedor (exige CHAVE_ADMIN)
+// GET — apenas verificação de disponibilidade; estatísticas usam POST + admin no corpo
 // --------------------------------------------------------------------------- //
 function doGet(e) {
   try {
     const p = (e && e.parameter) || {};
-    if (p.admin !== CHAVE_ADMIN) {
-      return json({ ok: false, erro: 'sem permissao: informe a chave de admin' });
+    if (p.k !== TOKEN_ESCRITA) {
+      return json({ ok: false, erro: 'chave de escrita invalida' });
     }
-    if (p.action === 'stats') return json(estatisticas());
-    if (p.action === 'health') {
-      return json({ ok: true, aba: NOME_ABA, linhas: getAba().getLastRow(), agora: new Date().toISOString() });
-    }
-    return json({ ok: true, dica: 'use action=stats' });
+    return json({ ok: true, dica: 'use POST com action=stats/health e a chave de admin no corpo' });
   } catch (err) {
-    return json({ ok: false, erro: String(err) });
+    Logger.log('Erro interno no GET: ' + err);
+    return json({ ok: false, erro: 'nao foi possivel concluir a operacao agora' });
   }
 }
 
