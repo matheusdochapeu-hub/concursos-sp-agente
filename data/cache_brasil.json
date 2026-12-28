@@ -16527,5 +16527,44 @@
   "faixa_salarial": "Consultar edital",
   "salario_min": null,
   "salario_max": null
+ },
+ "https://www.pciconcursos.com.br/noticias/sanemar-rj-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior": {
+  "cargos_li": [
+   "Técnico Administrativo (6 vagas)",
+   "Técnico de Segurança do Trabalho (1 vaga)",
+   "Técnico Químico (1 vaga)",
+   "Administrador (1 vaga)",
+   "Analista de Controle Interno (2 vagas)",
+   "Analista de Recursos Humanos (2 vagas)",
+   "Contador (2 vagas)",
+   "Engenheiro Civil (2 vagas)",
+   "Engenheiro Sanitarista (1 vaga)"
+  ],
+  "data_prova": "11/04/2027",
+  "regime": "Consultar edital",
+  "beneficios": "Auxílio-transporte e alimentação · Auxílio alimentação de 650 mumbucas, moeda social de Maricá, e auxílio transporte",
+  "beneficios_total": 0.0,
+  "jornada": "40 horas semanais",
+  "isencao": "Candidatos inscritos no CadÚnico que atendam ao critério de renda do edital poderão solicitar isenção das 12h de 26 de janeiro de 2027 às 12h de 29 de janeiro de 2027.",
+  "taxa_inscricao": "Consultar edital",
+  "taxa_min": null,
+  "taxa_max": null,
+  "etapas_prova": "Prova Objetiva",
+  "cargos_salarios": {
+   "cargos de niveis medio e superior concurso oferece 18 vagas e cadastro de r": 6800.0,
+   "analista de controle interno": 6800.0,
+   "analista de recursos humanos": 6800.0,
+   "contador": 6800.0,
+   "engenheiro civil": 6800.0,
+   "engenheiro sanitarista": 6800.0
+  },
+  "nome_banca": null,
+  "link_banca": null,
+  "arquivos_edital": [
+   "EDITAL SANEMAR Nº 1, DE 22 DE DEZEMBRO DE 2026"
+  ],
+  "faixa_salarial": "R$ 2.400,00 a R$ 6.800,00",
+  "salario_min": 2400.0,
+  "salario_max": 6800.0
  }
 }
