@@ -34,7 +34,9 @@ def e(s: Any) -> str:
 
 def safe_url(u: Any) -> str:
     s = str(u or "").strip()
-    if s.startswith(("https://", "http://")):
+    if re.match(r"^http://(?:www\.)?pciconcursos\.com\.br(?:/|$)", s, re.I):
+        s = "https://" + s[7:]
+    if s.lower().startswith(("https://", "http://")):
         return html.escape(s, quote=True)
     return "#"
 
@@ -784,7 +786,7 @@ def render_html(
 <meta http-equiv="Expires" content="0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://api.counterapi.dev https://accounts.google.com https://*.google.com https://www.googleapis.com https://oauth2.googleapis.com https://*.googleapis.com; frame-src https://accounts.google.com https://*.google.com;">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://api.counterapi.dev https://abacus.jasoncameron.dev https://accounts.google.com https://*.google.com https://www.googleapis.com https://oauth2.googleapis.com https://*.googleapis.com; frame-src https://accounts.google.com https://*.google.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests;">
 <meta name="theme-color" content="#006b2d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -3040,7 +3042,7 @@ def render_html(
       <button type="button" id="btnContinuarSemLogin" class="btn-login-skip">Continuar sem entrar →</button>
       <small class="login-privacidade">
         🔒 A conta fica salva <b>apenas neste dispositivo</b>. Nome e e-mail só são enviados ao painel do
-        desenvolvedor se a contagem de acessos estiver ativa. <a href="./privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.
+        desenvolvedor se a contagem de acessos estiver ativa. <a href="./privacidade.html" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>.
       </small>
     </div>
   </div>
@@ -3846,7 +3848,10 @@ def render_html(
   }}
   // Validação estrita de URL contra esquemas javascript: / data: / vbscript:
   function safeUrl(u) {{
-    const s = String(u || '').trim();
+    let s = String(u || '').trim();
+    if (/^http:\\/\\/(?:www\\.)?pciconcursos\\.com\\.br(?:\\/|$)/i.test(s)) {{
+      s = 'https://' + s.slice(7);
+    }}
     if (/^https?:\\/\\//i.test(s)) return escHtml(s);
     return '#';
   }}
@@ -6890,12 +6895,22 @@ def render_html(
     return /^https:\\/\\//i.test(url);
   }}
 
-  // Chave de admin: só para LER os totais. Fica no localStorage deste navegador,
-  // nunca no HTML publicado (a URL de escrita é pública; a leitura não).
+  // Chave de admin: só para LER os totais. Mantida apenas em sessionStorage (nunca
+  // gravada em texto claro no localStorage nem no HTML publicado).
   const AUDIT_ADMIN_KEY_STORAGE = 'concursos_audit_admin_key_v1';
   function obterAdminKey() {{
     try {{
-      return (localStorage.getItem(AUDIT_ADMIN_KEY_STORAGE) || '').trim();
+      const s = (sessionStorage.getItem(AUDIT_ADMIN_KEY_STORAGE) || '').trim();
+      if (s) return s;
+      const legado = (localStorage.getItem(AUDIT_ADMIN_KEY_STORAGE) || '').trim();
+      if (legado) {{
+        try {{
+          sessionStorage.setItem(AUDIT_ADMIN_KEY_STORAGE, legado);
+          localStorage.removeItem(AUDIT_ADMIN_KEY_STORAGE);
+        }} catch (_) {{}}
+        return legado;
+      }}
+      return '';
     }} catch (_) {{
       return '';
     }}
@@ -6963,8 +6978,8 @@ def render_html(
     try {{ localStorage.setItem(ABACUS_CFG.DEV_LOCK_KEY, JSON.stringify({{ fails: 0, until: 0 }})); }} catch (_) {{}}
   }}
 
-  function lembrarAparelhoDev(chave) {{
-    try {{ localStorage.setItem(ABACUS_CFG.DEV_DEVICE_KEY, String(chave || '')); }} catch (_) {{}}
+  function lembrarAparelhoDev() {{
+    try {{ localStorage.setItem(ABACUS_CFG.DEV_DEVICE_KEY, '1'); }} catch (_) {{}}
   }}
 
   function esquecerAparelhoDev() {{
@@ -7820,10 +7835,14 @@ def render_html(
     }}
     if (!autorizadoDev) {{
       const chaveSalva = chaveDoAparelhoDev();
-      if (chaveSalva) {{
+      if (chaveSalva === '1') {{
+        autorizadoDev = true;
+        try {{ sessionStorage.setItem('concursos_dev_autenticado', '1'); }} catch (_) {{}}
+      }} else if (chaveSalva) {{
         const okSalva = await verificarChaveDev(chaveSalva);
         if (okSalva) {{
           autorizadoDev = true;
+          lembrarAparelhoDev();
           try {{ sessionStorage.setItem('concursos_dev_autenticado', '1'); }} catch (_) {{}}
         }} else {{
           esquecerAparelhoDev();
@@ -7933,7 +7952,7 @@ def render_html(
     }});
   }}
 
-  // Chave de admin (somente leitura dos totais)
+  // Chave de admin (somente leitura dos totais — apenas na sessão atual)
   const btnSalvarAdminKey = document.getElementById('btnSalvarAdminKey');
   if (btnSalvarAdminKey) {{
     btnSalvarAdminKey.addEventListener('click', () => {{
@@ -7942,16 +7961,22 @@ def render_html(
         alert('Cole a CHAVE_ADMIN gerada no Apps Script.');
         return;
       }}
-      try {{ localStorage.setItem(AUDIT_ADMIN_KEY_STORAGE, raw); }} catch (_) {{}}
+      try {{
+        sessionStorage.setItem(AUDIT_ADMIN_KEY_STORAGE, raw);
+        localStorage.removeItem(AUDIT_ADMIN_KEY_STORAGE);
+      }} catch (_) {{}}
       atualizarPainelDevStats();
-      alert('Chave salva neste navegador. Se estiver correta, os totais da planilha aparecem agora.');
+      alert('Chave mantida nesta sessão do navegador. Se estiver correta, os totais da planilha aparecem agora.');
     }});
   }}
 
   const btnLimparAdminKey = document.getElementById('btnLimparAdminKey');
   if (btnLimparAdminKey) {{
     btnLimparAdminKey.addEventListener('click', () => {{
-      try {{ localStorage.removeItem(AUDIT_ADMIN_KEY_STORAGE); }} catch (_) {{}}
+      try {{
+        sessionStorage.removeItem(AUDIT_ADMIN_KEY_STORAGE);
+        localStorage.removeItem(AUDIT_ADMIN_KEY_STORAGE);
+      }} catch (_) {{}}
       const inp = document.getElementById('inputDevAdminKey');
       if (inp) inp.value = '';
       atualizarPainelDevStats();

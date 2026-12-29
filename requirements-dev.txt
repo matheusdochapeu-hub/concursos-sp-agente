@@ -1,0 +1,3 @@
+-r requirements.txt
+# Usado apenas manualmente em build_icons.py para regenerar ícones/assets da loja
+Pillow==13.0.0

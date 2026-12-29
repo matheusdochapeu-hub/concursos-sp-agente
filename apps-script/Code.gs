@@ -61,7 +61,8 @@ const CHAVE_ADMIN = lerChave(PROP_ADMIN, 'COLE_AQUI_A_CHAVE_ADMIN');       // s�
 const NOME_ABA = 'Acessos';
 const MAX_LOGS_RESPOSTA = 100;      // itens devolvidos ao painel
 const MAX_CARACTERES_CORPO = 2000;  // proteção contra payload gigante
-const MAX_WRITES_PER_MINUTE = 300;  // limite global para o endpoint público de escrita
+const MAX_WRITES_PER_MINUTE = 300;      // limite global para o endpoint público de escrita
+const MAX_ADMIN_FAILS_PER_MINUTE = 10; // limite contra força bruta na CHAVE_ADMIN
 
 function permitirEscrita_() {
   try {
@@ -74,6 +75,29 @@ function permitirEscrita_() {
     return true;
   } catch (err) {
     return true;
+  }
+}
+
+function adminBloqueado_() {
+  try {
+    const cache = CacheService.getScriptCache();
+    if (!cache) return false;
+    const chave = 'admin_fail_rl_' + Math.floor(Date.now() / 60000);
+    return Number(cache.get(chave) || '0') >= MAX_ADMIN_FAILS_PER_MINUTE;
+  } catch (err) {
+    return false;
+  }
+}
+
+function registrarFalhaAdmin_() {
+  try {
+    const cache = CacheService.getScriptCache();
+    if (!cache) return;
+    const chave = 'admin_fail_rl_' + Math.floor(Date.now() / 60000);
+    const atual = Number(cache.get(chave) || '0');
+    cache.put(chave, String(atual + 1), 120);
+  } catch (err) {
+    // ignora indisponibilidade de cache
   }
 }
 
@@ -271,7 +295,11 @@ function doPost(e) {
 
     // Estatísticas administrativas: a chave de admin vai no corpo, nunca na URL.
     if (dados.action === 'stats' || dados.action === 'health') {
+      if (adminBloqueado_()) {
+        return json({ ok: false, erro: 'muitas tentativas invalidas; tente novamente em instantes' });
+      }
       if (dados.admin !== CHAVE_ADMIN) {
+        registrarFalhaAdmin_();
         return json({ ok: false, erro: 'sem permissao: informe a chave de admin' });
       }
       if (dados.action === 'health') {
