@@ -11242,42 +11242,6 @@
    "salario_max_texto": 3511.9
   }
  },
- "https://www.pciconcursos.com.br/noticias/camara-de-natividade-da-serra-sp-abre-concurso-para-controlador-interno": {
-  "first_seen": "2026-12-15",
-  "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "acdaebceba15",
-  "fisio_linhas": [],
-  "salario_max_texto": 2889.0,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Controlador(a) Interno(a) (1 vaga)"
-   ],
-   "arquivos_edital": [
-    "EDITAL DE CONCURSO PÚBLICO"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "17/01/2027",
-   "regime": "CLT (Celetista)",
-   "beneficios": "Auxílio-alimentação e reembolso de saúde · Auxílio-alimentação de R$ 739,17 e reembolso de até R$ 458,69 para assistência à saúde suplementar",
-   "beneficios_total": 1197.86,
-   "jornada": "22 horas semanais",
-   "isencao": "A isenção pode ser solicitada durante o período de inscrições por candidatos de família de baixa renda inscritos no CadÚnico e por doadores de medula óssea que atendam aos critérios do edital.",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {
-    "controlador interno": 2889.0
-   },
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/usp-ifsc-sp-instituto-abre-vaga-para-professor-titular-com-salario-acima-de-25-mil": {
   "first_seen": "2026-12-15",
   "first_seen_ts": "2026-12-15T04:31:04.568519-03:00",
@@ -16454,153 +16418,6 @@
   },
   "ia_model": "gemini-3.5-flash-lite"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-poa-sp-abre-processo-seletivo-para-professores-substitutos-com-salarios-de-ate-31-por-hora": {
-  "first_seen": "2026-12-22",
-  "first_seen_ts": "2026-12-22T14:28:55.003583-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "a0ac0b004691",
-  "fisio_linhas": [],
-  "salario_max_texto": null,
-  "tem_medio": true,
-  "detalhes": {
-   "cargos_li": [
-    "Professor de Educação Básica I",
-    "Professor de Educação Especial",
-    "Professor de Educação Básica II Arte",
-    "Professor de Educação Básica II Ciências",
-    "Professor de Educação Básica II Educação Física",
-    "Professor de Educação Básica II Geografia",
-    "Professor de Educação Básica II História",
-    "Professor de Educação Básica II Língua Portuguesa",
-    "Professor de Educação Básica II Matemática",
-    "Professor de Educação Básica II Inglês"
-   ],
-   "arquivos_edital": [
-    "EDITAL Nº 001/2026",
-    "RETIFICAÇÃO Nº 01"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Processo Seletivo / Temporário",
-   "beneficios": "Consultar edital",
-   "beneficios_total": 0.0,
-   "jornada": "Consultar edital",
-   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
-   "taxa_inscricao": "Consultar edital",
-   "taxa_min": null,
-   "taxa_max": null,
-   "etapas_prova": "Prova Objetiva · Avaliação de Títulos",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  },
-  "ia": {
-   "cidade": "Poá",
-   "banca": null,
-   "data_prova": null,
-   "regime_geral": "Temporário",
-   "beneficios": null,
-   "isencao": null,
-   "jornada_geral": null,
-   "resumo_conteudo_fisio": null,
-   "cargos": [
-    {
-     "nome": "Professor de Educação Básica I",
-     "escolaridade": "medio",
-     "vagas": "CR",
-     "salario": 26.39,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Ensino médio na modalidade magistério"
-    },
-    {
-     "nome": "Professor de Educação Especial",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II Arte",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II Ciências",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II Educação Física",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II Geografia",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II História",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II Língua Portuguesa",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II Matemática",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    },
-    {
-     "nome": "Professor de Educação Básica II Inglês",
-     "escolaridade": "superior",
-     "vagas": "CR",
-     "salario": 31.66,
-     "carga_horaria": null,
-     "regime": "Temporário",
-     "requisitos": "Nível superior"
-    }
-   ]
-  },
-  "ia_model": "gemini-3.5-flash-lite"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-abre-selecao-para-todos-os-niveis-de-escolaridade": {
   "first_seen": "2026-12-22",
   "first_seen_ts": "2026-12-22T14:28:55.003583-03:00",
@@ -21319,66 +21136,6 @@
    "salario_max_texto": null
   }
  },
- "https://www.pciconcursos.com.br/noticias/ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior": {
-  "first_seen": "2026-12-28",
-  "first_seen_ts": "2026-12-28T17:43:05.558744-03:00",
-  "is_baseline": false,
-  "schema_version": 5,
-  "hash": "c8fe14d0d968",
-  "fisio_linhas": [],
-  "salario_max_texto": 1500.0,
-  "tem_medio": false,
-  "detalhes": {
-   "cargos_li": [
-    "Estagiário de Administração de Empresas",
-    "Estagiário de Administração Pública",
-    "Estagiário de Análise e Desenvolvimento de Sistemas",
-    "Estagiário de Arquitetura e Urbanismo",
-    "Estagiário de Biologia",
-    "Estagiário de Ciências Contábeis",
-    "Estagiário de Ciências da Computação",
-    "Estagiário de Ciências de Dados",
-    "Estagiário de Ciências Sociais",
-    "Estagiário de Comunicação Social",
-    "Estagiário de Comunicação Social Jornalismo",
-    "Estagiário de Comunicação Social Publicidade e Propaganda",
-    "Estagiário de Comunicação Social Relações Públicas",
-    "Estagiário de Design Gráfico",
-    "Estagiário de Direito",
-    "Estagiário de Economia",
-    "Estagiário de Engenharia de Produção",
-    "Estagiário de Geografia",
-    "Estagiário de Gestão Ambiental",
-    "Estagiário de Gestão de Políticas Públicas",
-    "Estagiário de Gestão de Recursos Humanos",
-    "Estagiário de Planejamento Territorial",
-    "Estagiário de Psicologia",
-    "Estagiário de Relações Internacionais",
-    "Estagiário de Sistemas de Informação",
-    "Estagiário de Tecnologia em Design Gráfico"
-   ],
-   "arquivos_edital": [
-    "COMUNICADO DE SELEÇÃO PARA HABILITAÇÃO",
-    "ANEXO I - EXTRATO QUADRO DE VAGAS"
-   ],
-   "link_banca": null,
-   "nome_banca": null,
-   "data_prova": "Consultar edital",
-   "regime": "Processo Seletivo / Temporário",
-   "beneficios": "Auxílio-transporte de R$ 10,00 por dia de estágio, auxílio-refeição mensal de R$ 709,28 e auxílio-alimentação men",
-   "beneficios_total": 929.28,
-   "jornada": "30 horas semanais",
-   "isencao": "Não haverá cobrança de taxa de inscrição.",
-   "taxa_inscricao": "Gratuita (sem taxa de inscrição)",
-   "taxa_min": 0.0,
-   "taxa_max": 0.0,
-   "etapas_prova": "Prova Objetiva",
-   "cargos_salarios": {},
-   "faixa_salarial": "Consultar edital",
-   "salario_min_texto": null,
-   "salario_max_texto": null
-  }
- },
  "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-na-eeferp-ribeirao-preto": {
   "first_seen": "2026-12-28",
   "first_seen_ts": "2026-12-28T17:43:05.558744-03:00",
@@ -23178,6 +22935,362 @@
      "carga_horaria": "120 a 200 horas mensais",
      "regime": "CLT (Celetista)",
      "requisitos": "Ensino superior"
+    }
+   ]
+  },
+  "ia_model": "gemini-3.5-flash-lite"
+ },
+ "https://www.pciconcursos.com.br/noticias/camara-de-natividade-da-serra-sp-prorroga-inscricoes-de-concurso-para-controlador-interno": {
+  "first_seen": "2027-01-01",
+  "first_seen_ts": "2027-01-01T15:04:27.971558-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "4bf9053fa559",
+  "fisio_linhas": [],
+  "salario_max_texto": 2889.0,
+  "tem_medio": false,
+  "detalhes": {
+   "cargos_li": [
+    "Controlador(a) Interno(a) (1 vaga)"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO",
+    "RETIFICAÇÃO Nº 01 DO EDITAL DE ABERTURA",
+    "EDITAL DE ABERTURA RETIFICADO"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "Consultar edital",
+   "regime": "Consultar edital",
+   "beneficios": "Auxílio-alimentação e reembolso de saúde · Auxílio-alimentação de R$ 739,17 e reembolso de até R$ 458,69 para assistência à saúde suplementar",
+   "beneficios_total": 1197.86,
+   "jornada": "22 horas semanais",
+   "isencao": "A isenção pode ser solicitada durante o período de inscrições por candidatos de família de baixa renda inscritos no CadÚnico e por doadores de medula óssea que atendam aos critérios do edital.",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva",
+   "cargos_salarios": {
+    "controlador interno pra": 2889.0
+   },
+   "faixa_salarial": "Consultar edital",
+   "salario_min_texto": null,
+   "salario_max_texto": null
+  }
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-reserva-em-diversos-niveis": {
+  "first_seen": "2027-01-01",
+  "first_seen_ts": "2027-01-01T15:04:27.971558-03:00",
+  "is_baseline": false,
+  "schema_version": 5,
+  "hash": "ef62afeb3cdd",
+  "fisio_linhas": [],
+  "salario_max_texto": 5130.63,
+  "tem_medio": true,
+  "detalhes": {
+   "cargos_li": [
+    "Analista de Tecnologia da Informação",
+    "Assistente Social",
+    "Contador",
+    "Engenheiro Ambiental",
+    "Farmacêuticos(as)",
+    "Fonoaudiólogos",
+    "Psicólogo",
+    "Psicopedagogas",
+    "Diretores",
+    "Professor Adjunto",
+    "Professores de Educação Especial AEE",
+    "Agente Comunitário de Saúde (Bairro São Sebastião; exige residência no bairro desde a publicação do edital)",
+    "Agente de Combate a Endemias",
+    "Agente de Fiscalização Municipal de Meio Ambiente",
+    "Agente de Saneamento",
+    "Auxiliar Administrativo",
+    "Auxiliar de Farmácia",
+    "Auxiliares de Saúde Bucal",
+    "Fiscal Municipal",
+    "Inspetor de Alunos",
+    "Lançador",
+    "Monitores de Transporte Escolar",
+    "Motorista",
+    "Operador de Maquinas Pesadas",
+    "Recepcionista",
+    "Tratorista"
+   ],
+   "arquivos_edital": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
+   ],
+   "link_banca": null,
+   "nome_banca": null,
+   "data_prova": "14/02/2027",
+   "regime": "Estatutário",
+   "beneficios": "Auxílio alimentação de R$ 800,00. Seleção contará com provas objetivas, redação e exames práticos para diversos ca · Cartão alimentação mensal de R$ 800,00.",
+   "beneficios_total": 800.0,
+   "jornada": "20 a 40 horas semanais",
+   "isencao": "Consultar edital para valores de taxa e requisitos de isenção (CadÚnico, doadores de sangue/medula ou lei municipal/estadual).",
+   "taxa_inscricao": "Consultar edital",
+   "taxa_min": null,
+   "taxa_max": null,
+   "etapas_prova": "Prova Objetiva · Prova Prática · Prova Discursiva/Redação · Avaliação de Títulos",
+   "cargos_salarios": {
+    "formacao de cadastro reserva em diversos niveis oportunid": 5130.63,
+    "analista de tecnologia da informacao": 5130.63,
+    "contador": 5130.63,
+    "engenheiro ambiental": 5130.63,
+    "psicologo": 5130.63,
+    "auxiliar administrativo": 1757.71,
+    "auxiliar de farmacia": 1757.71,
+    "fiscal municipal": 5130.63,
+    "motorista": 1757.71,
+    "operador de maquinas pesadas": 1757.71,
+    "tratorista": 1757.71
+   },
+   "faixa_salarial": "R$ 1.757,71 a R$ 5.130,63",
+   "salario_min_texto": 1757.71,
+   "salario_max_texto": 5130.63
+  },
+  "ia": {
+   "cidade": "Regente Feijó",
+   "banca": "CONSEP",
+   "data_prova": "14/02/2027",
+   "regime_geral": "Estatutário",
+   "beneficios": "Cartão alimentação mensal de R$ 800,00",
+   "isencao": "Taxas de inscrição de R$ 50,00 para nível fundamental, R$ 60,00 para níveis médio e técnico e R$ 80,00 para nível superior. Verifique no edital completo as regras de isenção.",
+   "jornada_geral": "20 a 40 horas semanais",
+   "resumo_conteudo_fisio": null,
+   "cargos": [
+    {
+     "nome": "Analista de Tecnologia da Informação",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior na área de Tecnologia da Informação"
+    },
+    {
+     "nome": "Assistente Social",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Serviço Social e registro no conselho de classe"
+    },
+    {
+     "nome": "Contador",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Ciências Contábeis e registro no CRC"
+    },
+    {
+     "nome": "Engenheiro Ambiental",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Engenharia Ambiental e registro no CREA"
+    },
+    {
+     "nome": "Farmacêuticos(as)",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Farmácia e registro no CRF"
+    },
+    {
+     "nome": "Fonoaudiólogos",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Fonoaudiologia e registro no conselho"
+    },
+    {
+     "nome": "Psicólogo",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Psicologia e registro no CRP"
+    },
+    {
+     "nome": "Psicopedagogas",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior com habilitação em Psicopedagogia"
+    },
+    {
+     "nome": "Diretores",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior na área de Educação com requisitos exigidos para magistério/direção"
+    },
+    {
+     "nome": "Professor Adjunto",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior na área de Educação"
+    },
+    {
+     "nome": "Professores de Educação Especial AEE",
+     "escolaridade": "superior",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Superior em Pedagogia com especialização em Educação Especial/AEE"
+    },
+    {
+     "nome": "Agente Comunitário de Saúde",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo e residência no Bairro São Sebastião desde a publicação do edital"
+    },
+    {
+     "nome": "Agente de Combate a Endemias",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Agente de Fiscalização Municipal de Meio Ambiente",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Agente de Saneamento",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Auxiliar Administrativo",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Auxiliar de Farmácia",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Auxiliares de Saúde Bucal",
+     "escolaridade": "tecnico",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Curso Técnico em Saúde Bucal e registro no CRO"
+    },
+    {
+     "nome": "Fiscal Municipal",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Inspetor de Alunos",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Lançador",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Monitores de Transporte Escolar",
+     "escolaridade": "medio",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino Médio completo"
+    },
+    {
+     "nome": "Motorista",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental e CNH compatível"
+    },
+    {
+     "nome": "Operador de Maquinas Pesadas",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental e CNH compatível com máquinas pesadas"
+    },
+    {
+     "nome": "Recepcionista",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental"
+    },
+    {
+     "nome": "Tratorista",
+     "escolaridade": "fundamental",
+     "vagas": "CR",
+     "salario": null,
+     "carga_horaria": "20 a 40 horas semanais",
+     "regime": "Estatutário",
+     "requisitos": "Ensino fundamental e CNH compatível"
     }
    ]
   },
